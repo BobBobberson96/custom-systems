@@ -1,0 +1,93 @@
+* { box-sizing: border-box; }
+
+:root {
+  --bg: #04050b;
+  --text: #e8ecf5;
+  --muted: #8a93a8;
+  --panel: rgba(16, 20, 34, 0.92);
+  --border: rgba(255, 255, 255, 0.12);
+  --accent: #9fb4ff;
+}
+
+html, body {
+  margin: 0;
+  min-height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+#starfield {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+.home {
+  position: relative;
+  z-index: 1;
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 3rem 1rem;
+}
+
+.home h1 {
+  margin: 0 0 0.5rem;
+  text-align: center;
+  font-size: clamp(1.4rem, 5vw, 2.4rem);
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.home .subtitle {
+  margin: 0 0 2rem;
+  text-align: center;
+  font-size: clamp(0.9rem, 3vw, 1.1rem);
+  letter-spacing: 0.05em;
+  opacity: 0.75;
+}
+
+.sections {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: 1rem;
+}
+
+.sections a {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 1.1rem 1.25rem;
+  background: var(--panel);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  text-decoration: none;
+  transition: border-color 0.15s, transform 0.15s;
+}
+.sections a:hover,
+.sections a:focus-visible {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+  outline: none;
+}
+.sections strong { font-size: 1.1rem; font-weight: 600; }
+.sections span { color: var(--muted); font-size: 0.9rem; }
+
+.downloads {
+  margin-top: 3rem;
+  padding: 1.5rem;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+}
+.downloads h2 { margin: 0 0 0.75rem; font-size: 1.3rem; font-weight: 500; }
+.downloads h3 { margin: 1.75rem 0 0.5rem; font-size: 1.05rem; font-weight: 500; }
+.downloads p, .downloads li { color: var(--muted); line-height: 1.5; }
+.downloads p > a, .downloads li > a { color: var(--accent); }
+.downloads code { color: var(--text); }
+.downloads .sections { margin-top: 1rem; grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr)); }
+.downloads .note { font-size: 0.85rem; }

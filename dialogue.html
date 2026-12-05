@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Songs</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="page.css">
+  <link rel="stylesheet" href="dialogue.css">
+</head>
+<body class="page">
+  <canvas id="starfield" aria-hidden="true"></canvas>
+
+  <header class="top-bar">
+    <a href="index.html" class="back-btn home-link">Home</a>
+    <a href="#" id="back-btn" class="back-btn home-link" hidden>&larr; All songs</a>
+    <h1 id="view-title">Songs</h1>
+  </header>
+
+  <!-- The prompt buttons, or one prompt's dialogue, are rendered in here -->
+  <main id="content" class="page-content"></main>
+
+  <script src="dialogues.js"></script>
+  <script src="songs.js"></script>
+  <script src="mod-art.js"></script>
+  <script src="notes.js"></script>
+  <script src="home.js"></script>
+  <script src="dialogue.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aurvandillian System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="starfield" aria-hidden="true"></canvas>
+
+  <header class="top-bar">
+    <a href="index.html" class="back-btn home-link">Home</a>
+    <button id="back-btn" class="back-btn" hidden>&larr; Back</button>
+    <h1 id="view-title">Aurvandillian System</h1>
+    <button id="style-btn" class="style-btn">Change to FNF style</button>
+  </header>
+
+  <!-- The current view is rendered in here -->
+  <main id="stage" class="stage"></main>
+
+  <!-- Popup menu shown when an object is clicked -->
+  <div id="menu" class="menu" role="menu" hidden>
+    <div id="menu-title" class="menu-title"></div>
+    <button role="menuitem" data-action="info">Info</button>
+    <button role="menuitem" data-action="zoom">Zoom in</button>
+  </div>
+
+  <!-- Info panel -->
+  <div id="info-backdrop" class="info-backdrop" hidden>
+    <aside id="info-panel" class="info-panel" role="dialog" aria-modal="true" aria-labelledby="info-name">
+      <button id="info-close" class="info-close" aria-label="Close">&times;</button>
+      <div class="info-head">
+        <span id="info-swatch" class="info-swatch"></span>
+        <div>
+          <h2 id="info-name"></h2>
+          <p id="info-type" class="info-type"></p>
+          <p id="info-class" class="info-class" title="Class in SpaceEngine's classification"></p>
+        </div>
+      </div>
+      <dl id="info-stats" class="info-stats"></dl>
+      <div id="info-bio" class="info-bio"></div>
+      <p id="info-desc" class="info-desc"></p>
+    </aside>
+  </div>
+
+  <script src="bodies.js"></script>
+  <script src="system.js"></script>
+  <script src="other-systems.js"></script>
+  <script src="bios.js"></script>
+  <script src="classes.js"></script>
+  <script src="icons.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

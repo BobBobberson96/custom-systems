@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Art</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="page.css">
+  <link rel="stylesheet" href="art.css">
+</head>
+<body class="page">
+  <canvas id="starfield" aria-hidden="true"></canvas>
+
+  <header class="top-bar">
+    <a href="index.html" class="back-btn home-link">Home</a>
+    <h1>Art</h1>
+  </header>
+
+  <!-- One section per folder in art-data.js -->
+  <main id="content" class="page-content art-content"></main>
+
+  <!-- Zoom viewer, opened by clicking a drawing -->
+  <div id="viewer" class="viewer" role="dialog" aria-modal="true" aria-label="Drawing viewer" hidden>
+    <div id="viewer-stage" class="viewer-stage">
+      <img id="viewer-img" alt="" draggable="false">
+    </div>
+    <div class="viewer-top">
+      <div class="viewer-caption">
+        <strong id="viewer-name"></strong>
+        <span id="viewer-folder"></span>
+      </div>
+      <button id="viewer-close" class="viewer-btn" aria-label="Close">&times;</button>
+    </div>
+    <button id="viewer-prev" class="viewer-btn viewer-nav prev" aria-label="Previous drawing">&larr;</button>
+    <button id="viewer-next" class="viewer-btn viewer-nav next" aria-label="Next drawing">&rarr;</button>
+    <div class="viewer-tools">
+      <button id="zoom-out" class="viewer-btn" aria-label="Zoom out">&minus;</button>
+      <span id="zoom-level" class="zoom-level">100%</span>
+      <button id="zoom-in" class="viewer-btn" aria-label="Zoom in">+</button>
+      <button id="zoom-fit" class="viewer-btn wide">Fit</button>
+      <button id="zoom-full" class="viewer-btn wide">100%</button>
+    </div>
+  </div>
+
+  <script src="art-data.js"></script>
+  <script src="anim-data.js"></script>
+  <script src="home.js"></script>
+  <script src="art.js"></script>
+</body>
+</html>

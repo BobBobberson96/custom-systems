@@ -5,12 +5,18 @@ const BIOS = {
     "personality": "Energetic, yet sort of ignorant",
     "microphone": "Dark orange, thin",
     "relationships": [
-      "All the Planets (Planets)"
+      "Gilean (Binary partner)",
+      "All the Planets (Children)",
+      "Ixtlilton (Captured planet)"
     ],
     "aliases": "Aurvy",
     "trivia": [
       {
         "text": "He holds a grudge against Aestuan for killing / ejecting multiple proto-planets",
+        "details": []
+      },
+      {
+        "text": "He is named after a figure in Germanic mythology",
         "details": []
       }
     ]
@@ -19,9 +25,9 @@ const BIOS = {
     "personality": "Secluded, but energetic around friends",
     "microphone": "Pale Purple",
     "relationships": [
-      "Sethlans (Moon)",
-      "Aurvandill (Star)",
-      "Cheimon (Best Friend)"
+      "Sethlans (Moon, son)",
+      "Aurvandill (Parent)",
+      "Murugan, Bunzi, Tudigong, Akna, Ocasta, Patecatl, Cheimon (Siblings)"
     ],
     "aliases": "Aurvandill B",
     "trivia": [
@@ -32,6 +38,14 @@ const BIOS = {
       {
         "text": "The destruction from her migration period makes her pretty introverted from the other planets",
         "details": []
+      },
+      {
+        "text": "She was the first custom planet the creator of the mod has made",
+        "details": []
+      },
+      {
+        "text": "Her name is based off the latin term for “he/she/it is boiling”",
+        "details": []
       }
     ]
   },
@@ -39,7 +53,7 @@ const BIOS = {
     "personality": "Serious, Calm",
     "microphone": "Melting Grey",
     "relationships": [
-      "Aestuan (Planet)",
+      "Aestuan (Parent)",
       "Cheimon & Ullr (Friends)"
     ],
     "aliases": "Aestuan I",
@@ -51,6 +65,10 @@ const BIOS = {
       {
         "text": "He acts as a sort of therapist for Aestuan to help her with her grief",
         "details": []
+      },
+      {
+        "text": "He is named after the god of fire and craftsmanship in Etruscan mythology",
+        "details": []
       }
     ]
   },
@@ -58,14 +76,20 @@ const BIOS = {
     "personality": "Arrogant, aggressive",
     "microphone": "Mic ball tied to a long cord",
     "relationships": [
-      "Shiva & Parvati (Moons)",
+      "Shiva & Parvati (Moons, Children)",
       "Mercury (Enemy)",
-      "Aestuan (Mortal Enemy)"
+      "Aestuan (Mortal Enemy)",
+      "Aestuan, Bunzi, Tudigong, Akna, Ocasta, Patecatl, Cheimon (Siblings)",
+      "Aurvandill (Parent)"
     ],
     "aliases": "Aurvandill C",
     "trivia": [
       {
         "text": "He despises Aestuan as she caused the formation of his crater and axial tilt",
+        "details": []
+      },
+      {
+        "text": "He is named after the Hindu god of victory and war",
         "details": []
       }
     ]
@@ -74,13 +98,17 @@ const BIOS = {
     "personality": "Chill",
     "microphone": "None",
     "relationships": [
-      "Parvati (Fellow Moon)",
-      "Murugan (Planet)"
+      "Parvati (Sister)",
+      "Murugan (Parent)"
     ],
     "aliases": "Murugan I",
     "trivia": [
       {
         "text": "He was formed by the ancient collision with Murugan",
+        "details": []
+      },
+      {
+        "text": "He is named after the Hindu god of time, yoga, meditation, and the arts",
         "details": []
       }
     ]
@@ -89,13 +117,17 @@ const BIOS = {
     "personality": "Chill",
     "microphone": "None",
     "relationships": [
-      "Shiva (Fellow Moon)",
-      "Murugan (Planet)"
+      "Shiva (Brother)",
+      "Murugan (Parent)"
     ],
     "aliases": "Murugan II",
     "trivia": [
       {
         "text": "She was formed from the ancient collision with Murugan",
+        "details": []
+      },
+      {
+        "text": "She is named after the Hindu goddess of power, love, beauty, and others.",
         "details": []
       }
     ]
@@ -104,7 +136,9 @@ const BIOS = {
     "personality": "Cheerful, Crafty",
     "microphone": "Green with the logo of the Bunzian Space Agency",
     "relationships": [
-      "Kalulu & Koyo (Moons)",
+      "Kalulu & Koyo (Moons, Child [Kalulu])",
+      "Aestuan, Murugan, Tudigong, Akna, Ocasta, Patecatl, Cheimon (Siblings)",
+      "Aurvandill (Parent)",
       "Earth (Enemy)",
       "Hacker (Enemy)"
     ],
@@ -121,6 +155,10 @@ const BIOS = {
       {
         "text": "She has an intense obsession with the Solar system, with nearly every object in the Aurvandillian system named by her based on a figure in mythology on Earth.",
         "details": []
+      },
+      {
+        "text": "She is named after the Kongo goddess of rain",
+        "details": []
       }
     ]
   },
@@ -129,7 +167,7 @@ const BIOS = {
     "microphone": "None",
     "relationships": [
       "Koyo (Fellow Moon)",
-      "Bunzi (Planet)"
+      "Bunzi (Parent)"
     ],
     "aliases": "Bunzi I",
     "trivia": [
@@ -139,6 +177,10 @@ const BIOS = {
       },
       {
         "text": "He has been colonized by some of the life on Bunzi and currently has a space kingdom ruling him",
+        "details": []
+      },
+      {
+        "text": "He is named after a trickster in Bantu mythology",
         "details": []
       }
     ]
@@ -158,7 +200,7 @@ const BIOS = {
         "details": []
       },
       {
-        "text": "He also acts as a ISS equivalent but for the Bunzians",
+        "text": "It also acts as a ISS equivalent but for the Bunzians",
         "details": []
       }
     ]
@@ -167,8 +209,8 @@ const BIOS = {
     "personality": "Secluded, Fighter",
     "microphone": "Grey with significant Rust",
     "relationships": [
-      "Tudi Shen (Moon)",
-      "Akna (Protoplanet he takes care of)",
+      "Tudi Shen (Moon, son)",
+      "Aestuan, Murugan, Bunzi, Akna, Ocasta, Patecatl, Cheimon (Siblings)",
       "Venus & Mars (Enemies)"
     ],
     "aliases": "Aurvandill E, Tudi (By Ullr & Cheimon)",
@@ -184,6 +226,10 @@ const BIOS = {
       {
         "text": "He’s usually always stressed and tired from Akna",
         "details": []
+      },
+      {
+        "text": "He is named after a guardian spirit in Chinese mythology",
+        "details": []
       }
     ]
   },
@@ -191,12 +237,16 @@ const BIOS = {
     "personality": "Mysterious, Fighter",
     "microphone": "None",
     "relationships": [
-      "Tudigong (Planet)"
+      "Tudigong (Parent)"
     ],
     "aliases": "Tudigong I",
     "trivia": [
       {
         "text": "He was the one who convinced Tudigong to buy his sword",
+        "details": []
+      },
+      {
+        "text": "His name is an alternate spelling of Tudigong",
         "details": []
       }
     ]
@@ -205,7 +255,8 @@ const BIOS = {
     "personality": "Baby-like",
     "microphone": "None",
     "relationships": [
-      "Tudigong (Caretaker)"
+      "Aestuan, Murugan, Bunzi, Tudigong, Ocasta, Patecatl, Cheimon (Siblings)",
+      "Aurvandill (Parent)"
     ],
     "aliases": "Aurvandill F",
     "trivia": [
@@ -220,6 +271,10 @@ const BIOS = {
       {
         "text": "Due to being larger than Tudigong, she likes to pretend to be an older sibling, despite being billions of years younger",
         "details": []
+      },
+      {
+        "text": "She is named after the goddess of fertility in Inuit mythology",
+        "details": []
       }
     ]
   },
@@ -227,7 +282,8 @@ const BIOS = {
     "personality": "Outgoing, Friendly",
     "microphone": "None",
     "relationships": [
-      "Athos, Asase Yaa, Nomhoyi, Geb (Asteroid Friends)"
+      "Athos, Asase Yaa, Nomhoyi, Geb (Friends)",
+      "Akna (Enemy)"
     ],
     "aliases": "1 Ala",
     "trivia": [
@@ -244,6 +300,10 @@ const BIOS = {
             ]
           }
         ]
+      },
+      {
+        "text": "She is named after the Alusi of Earth, fertility, and mortality in Igbo mythology",
+        "details": []
       }
     ]
   },
@@ -257,6 +317,10 @@ const BIOS = {
     "trivia": [
       {
         "text": "He taught the asteroids how to play blackjack",
+        "details": []
+      },
+      {
+        "text": "He is named after a giant in Greek mythology",
         "details": []
       }
     ]
@@ -272,6 +336,10 @@ const BIOS = {
       {
         "text": "She only plays blackjack with the asteroids because Asase Yaa blackmailed her",
         "details": []
+      },
+      {
+        "text": "She is named after the Zulu moon goddess",
+        "details": []
       }
     ]
   },
@@ -286,6 +354,10 @@ const BIOS = {
       {
         "text": "His rings and inclined orbit was caused by an ancient collision with an asteroid similar in size to Asase Yaa",
         "details": []
+      },
+      {
+        "text": "He is named after the Egyptian god of Earth",
+        "details": []
       }
     ]
   },
@@ -295,10 +367,14 @@ const BIOS = {
     "relationships": [
       "Ala, Athos, Nomhoyi, Geb (Friends)"
     ],
-    "aliases": "10 Asase Yaa",
+    "aliases": "10 Asase Yaa, Afua",
     "trivia": [
       {
         "text": "She blackmailed Nomhoyi to play blackjack with the others because… why not",
+        "details": []
+      },
+      {
+        "text": "She is named after the Akan goddess of Earth",
         "details": []
       }
     ]
@@ -307,8 +383,9 @@ const BIOS = {
     "personality": "Egotistical, yet chill",
     "microphone": "Silver",
     "relationships": [
-      "Kane, Lono, Shu, Nanaue, Renenet, Kanaloa, Taweret, Skadi, Pali’ahu, Kupua (Moons)",
-      "Ixtlilton (Friend)",
+      "Kane, Lono, Shu, Nanaue, Renenet, Kanaloa, Taweret, Skadi, Pali’ahu, Kupua (Moons, Children)",
+      "Aestuan, Murugan, Bunzi, Tudigong, Akna, Patecatl, Cheimon (Siblings)",
+      "Aurvandill (Parent)",
       "Jupiter (Enemy)"
     ],
     "aliases": "Aurvandill G",
@@ -324,6 +401,10 @@ const BIOS = {
       {
         "text": "He was the one who came up with the “Gas Dwarf” nickname for Cheimon",
         "details": []
+      },
+      {
+        "text": "He is named after a figure in Cherokee mythology",
+        "details": []
       }
     ]
   },
@@ -331,13 +412,17 @@ const BIOS = {
     "personality": "Chill",
     "microphone": "None",
     "relationships": [
-      "Shu, Lono, Kanaloa, Renenet, Nanaue, Taweret, Skadi, Pali’ahu, Kupua (Fellow moons)",
-      "Ocasta (Planet)"
+      "Shu, Lono, Kanaloa, Renenet, Nanaue, Taweret, Skadi, Pali’ahu, Kupua (Siblings)",
+      "Ocasta (Parent)"
     ],
     "aliases": "Ocasta I",
     "trivia": [
       {
         "text": "He plays trombone",
+        "details": []
+      },
+      {
+        "text": "He is named after a creator god in Hawaiian mythology",
         "details": []
       }
     ]
@@ -346,8 +431,8 @@ const BIOS = {
     "personality": "Cheery & Friendly",
     "microphone": "Purple",
     "relationships": [
-      "Kane, Shu, Renenet, Nanaue, Kanaloa, Taweret, Skadi, Pali’ahu, & Kupua (Fellow Moons)",
-      "Ocasta (Planet)"
+      "Kane, Shu, Renenet, Nanaue, Kanaloa, Taweret, Skadi, Pali’ahu, & Kupua (Siblings)",
+      "Ocasta (Parent)"
     ],
     "aliases": "Ocasta II",
     "trivia": [
@@ -356,8 +441,13 @@ const BIOS = {
         "details": []
       },
       {
-        "text": "Despite being named after a male god, she is female",
-        "details": []
+        "text": "She is named after the Hawaiian god of fertility, music, peace, etc.",
+        "details": [
+          {
+            "text": "Despite being named after a male god, she is female",
+            "details": []
+          }
+        ]
       },
       {
         "text": "Her and Shu get into trouble often",
@@ -373,8 +463,8 @@ const BIOS = {
     "personality": "Cocky, but Friendly",
     "microphone": "Bright Orange",
     "relationships": [
-      "Kane, Lono, Nanaue, Renenet, Kanaloa, Taweret, Skadi, Pali’ahu, & Kupua (Fellow Moons)",
-      "Ocasta (Planet)",
+      "Kane, Lono, Nanaue, Renenet, Kanaloa, Taweret, Skadi, Pali’ahu, & Kupua (Siblings)",
+      "Ocasta (Parent)",
       "Ullr (Friend)"
     ],
     "aliases": "Ocasta III",
@@ -394,6 +484,10 @@ const BIOS = {
       {
         "text": "He plays the electric guitar",
         "details": []
+      },
+      {
+        "text": "He is named after the Egyptian god of wind",
+        "details": []
       }
     ]
   },
@@ -401,8 +495,8 @@ const BIOS = {
     "personality": "Chill, Friendly",
     "microphone": "None",
     "relationships": [
-      "Kane, Lono, Shu, Renenet, Kanaloa, Taweret, Skadi, Pali’ahu, & Kupua (Fellow Moons)",
-      "Ocasta (Planet)"
+      "Kane, Lono, Shu, Renenet, Kanaloa, Taweret, Skadi, Pali’ahu, & Kupua (Siblings)",
+      "Ocasta (Parent)"
     ],
     "aliases": "Ocasta IV",
     "trivia": [
@@ -413,6 +507,15 @@ const BIOS = {
       {
         "text": "She plays the flute",
         "details": []
+      },
+      {
+        "text": "She is named after a Hawaiian demigod",
+        "details": [
+          {
+            "text": "Like Lono, she is also named after a male deity, despite being female",
+            "details": []
+          }
+        ]
       }
     ]
   },
@@ -420,10 +523,10 @@ const BIOS = {
     "personality": "Chill, Friendly",
     "microphone": "None",
     "relationships": [
-      "Kane, Lono, Shu, Nanaue, Kanaloa, Taweret, Skadi, Pali’ahu, & Kupua (Fellow Moons)",
-      "Ocasta (Planet)"
+      "Kane, Lono, Shu, Nanaue, Kanaloa, Taweret, Skadi, Pali’ahu, & Kupua (Siblings)",
+      "Ocasta (Parent)"
     ],
-    "aliases": "Ocasta V",
+    "aliases": "Ocasta V, Renenutet",
     "trivia": [
       {
         "text": "She plays the Oboe & Clarinet",
@@ -432,6 +535,10 @@ const BIOS = {
       {
         "text": "She usually boasts about her rings",
         "details": []
+      },
+      {
+        "text": "She is named after the Egyptian goddess of grain",
+        "details": []
       }
     ]
   },
@@ -439,8 +546,8 @@ const BIOS = {
     "personality": "Mysterious, Chill",
     "microphone": "None",
     "relationships": [
-      "Kane, Lono, Shu, Nanaue, Renenet, Taweret, Skadi, Pali’ahu, & Kupua (Fellow Moons)",
-      "Ocasta (Planet)"
+      "Kane, Lono, Shu, Nanaue, Renenet, Taweret, Skadi, Pali’ahu, & Kupua (Siblings)",
+      "Ocasta (Parent)"
     ],
     "aliases": "Ocasta VI",
     "trivia": [
@@ -455,6 +562,10 @@ const BIOS = {
       {
         "text": "His brass knuckles are plastic, he couldn’t afford real ones",
         "details": []
+      },
+      {
+        "text": "He is named after a god in Hawaiian mythology associated with the ocean and/or underworld",
+        "details": []
       }
     ]
   },
@@ -462,8 +573,8 @@ const BIOS = {
     "personality": "Baby-Like",
     "microphone": "None, she uses a xylophone",
     "relationships": [
-      "Kane, Lono, Shu, Nanaue, Renenet, Kanaloa, Skadi, Pali’ahu, & Kupua (Fellow Moons)",
-      "Ocasta (Planet)"
+      "Kane, Lono, Shu, Nanaue, Renenet, Kanaloa, Skadi, Pali’ahu, & Kupua (Siblings)",
+      "Ocasta (Parent)"
     ],
     "aliases": "Ocasta VII",
     "trivia": [
@@ -509,6 +620,10 @@ const BIOS = {
             "details": []
           }
         ]
+      },
+      {
+        "text": "She is named after the Egyptian goddess of fertility",
+        "details": []
       }
     ]
   },
@@ -516,8 +631,8 @@ const BIOS = {
     "personality": "Friendly, Caring",
     "microphone": "Light Blue",
     "relationships": [
-      "Kane, Lono, Shu, Nanaue, Renenet, Kanaloa, Taweret, Pali’ahu, & Kupua (Fellow Moons)",
-      "Ocasta (Planet)"
+      "Kane, Lono, Shu, Nanaue, Renenet, Kanaloa, Taweret, Pali’ahu, & Kupua (Siblings)",
+      "Ocasta (Parent)"
     ],
     "aliases": "Ocasta VIII",
     "trivia": [
@@ -536,6 +651,10 @@ const BIOS = {
       {
         "text": "She loves archery, and she owns a crossbow",
         "details": []
+      },
+      {
+        "text": "She is named after the Norse goddess of bowhunting, skiing, and winter",
+        "details": []
       }
     ]
   },
@@ -543,8 +662,8 @@ const BIOS = {
     "personality": "Chill",
     "microphone": "None",
     "relationships": [
-      "Kane, Lono, Shu, Nanaue, Renenet, Kanaloa, Taweret, Skadi, & Kupua (Fellow Moons)",
-      "Ocasta (Planet)"
+      "Kane, Lono, Shu, Nanaue, Renenet, Kanaloa, Taweret, Skadi, & Kupua (Siblings)",
+      "Ocasta (Parents)"
     ],
     "aliases": "Ocasta IX",
     "trivia": [
@@ -555,6 +674,10 @@ const BIOS = {
       {
         "text": "She plays the Trumpet & French Horn",
         "details": []
+      },
+      {
+        "text": "She is named after the Hawaiian goddess of snow and cold",
+        "details": []
       }
     ]
   },
@@ -562,8 +685,8 @@ const BIOS = {
     "personality": "One side secluded and chill, other side Outgoing and friendly",
     "microphone": "None",
     "relationships": [
-      "Kane, Lono, Shu, Nanaue, Renenet, Kanaloa, Taweret, Skadi, & Pali’ahu (Fellow Moons)",
-      "Ocasta (Planet)"
+      "Kane, Lono, Shu, Nanaue, Renenet, Kanaloa, Taweret, Skadi, & Pali’ahu (Siblings)",
+      "Ocasta (Parent)"
     ],
     "aliases": "Ocasta X",
     "trivia": [
@@ -574,6 +697,10 @@ const BIOS = {
       {
         "text": "The two sides dislike each other",
         "details": []
+      },
+      {
+        "text": "They are named after a group of entities in Hawaiian mythology",
+        "details": []
       }
     ]
   },
@@ -582,11 +709,11 @@ const BIOS = {
     "microphone": "Golden",
     "relationships": [
       "Ixtlilton (Husband)",
-      "Cuaxolotl, Totec, Inanna (Direct Moons)",
-      "Mahakala, Tezcatlipoca, Xiuhtotontli (Indirect Moons)",
+      "Cuaxolotl, Totec, Inanna (Direct Moons, Children)",
+      "Mahakala, Tezcatlipoca, Xiuhtotontli (Indirect Moons, Children)",
       "Kala (Indirect Submoon)"
     ],
-    "aliases": "Aurvandill Ha, Lovebird (By Cheimon), Mom (By Inanna)",
+    "aliases": "Aurvandill Ha, Lovebird (By Cheimon)",
     "trivia": [
       {
         "text": "Her and Ixtlilton are engaged",
@@ -600,6 +727,15 @@ const BIOS = {
       {
         "text": "She’s pretty strict with her moons",
         "details": []
+      },
+      {
+        "text": "She is named after a god of healing and fertility in Aztec mythology",
+        "details": [
+          {
+            "text": "Like Lono and Nanaue, she is named after a male god, despite being female",
+            "details": []
+          }
+        ]
       }
     ]
   },
@@ -608,9 +744,9 @@ const BIOS = {
     "microphone": "Golden",
     "relationships": [
       "Patecatl (Wife)",
-      "Mahakala, Tezcatlipoca, Xiuhtotontli (Direct Moons)",
+      "Mahakala, Tezcatlipoca, Xiuhtotontli (Direct Moons, children)",
       "Kala (Submoon)",
-      "Cuaxolotl, Totec, Inanna (Indirect Moons)"
+      "Cuaxolotl, Totec, Inanna (Indirect Moons, children)"
     ],
     "aliases": "Aurvandill Hb, Ix (By Multiple)",
     "trivia": [
@@ -622,6 +758,14 @@ const BIOS = {
             "details": []
           }
         ]
+      },
+      {
+        "text": "Ixtlilton was originally a rogue planet, before being captured by Aurvandill",
+        "details": []
+      },
+      {
+        "text": "He is named after an Aztec god of medicine and healing",
+        "details": []
       }
     ]
   },
@@ -629,15 +773,18 @@ const BIOS = {
     "personality": "Chill",
     "microphone": "None",
     "relationships": [
-      "Inanna, Totec (Fellow Direct Moons)",
-      "Mahakala, Tezcatlipoca, Xiuhtotontli (Fellow Indirect Moons)",
+      "Inanna, Totec, Mahakala, Tezcatlipoca, Xiuhtotontli (Siblings)",
       "Kala (Fellow Indirect Submoon)",
-      "Patecatl & Ixtlilton (Parent Planets)"
+      "Patecatl & Ixtlilton (Parents)"
     ],
     "aliases": "Patecatl I",
     "trivia": [
       {
         "text": "She’s usually the one to defuse the conflicts between Totec and Inanna",
+        "details": []
+      },
+      {
+        "text": "She is named after the female counterpart of the Aztec god Xolotl",
         "details": []
       }
     ]
@@ -646,12 +793,11 @@ const BIOS = {
     "personality": "Secluded, Grumpy",
     "microphone": "None",
     "relationships": [
-      "Cuaxolotl, Inanna (Fellow Direct Moons)",
-      "Mahakala, Tezcatlipoca, Xiuhtotontli (Fellow Indirect Moons)",
+      "Cuaxolotl, Inanna, Mahakala, Tezcatlipoca, Xiuhtotontli (Siblings)",
       "Kala (Fellow Indirect Submoon)",
-      "Patecatl & Ixtlilton (Parent Planets)"
+      "Patecatl & Ixtlilton (Parents)"
     ],
-    "aliases": "Patecatl II",
+    "aliases": "Patecatl II, Xipetotec",
     "trivia": [
       {
         "text": "He’s the darkest object in the system",
@@ -664,6 +810,10 @@ const BIOS = {
       {
         "text": "He absolutely despises Inanna",
         "details": []
+      },
+      {
+        "text": "He is named after the Aztec god of agriculture, warfare, etc.",
+        "details": []
       }
     ]
   },
@@ -671,12 +821,11 @@ const BIOS = {
     "personality": "Girly, Grumpy",
     "microphone": "None",
     "relationships": [
-      "Cuaxolotl, Totec (Fellow Direct Moons)",
-      "Mahakala, Tezcatlipoca, Xiuhtotontli (Fellow Indirect Moons)",
+      "Cuaxolotl, Totec, Mahakala, Tezcatlipoca, Xiuhtotontli (Siblings)",
       "Kala (Fellow Indirect Submoon)",
-      "Patecatl & Ixtlilton (Parent Planets)"
+      "Patecatl & Ixtlilton (Parents)"
     ],
-    "aliases": "Patecatl III, Innie (By Totec)",
+    "aliases": "Patecatl III, Innie (By Totec), Ishtar",
     "trivia": [
       {
         "text": "Her surface isn’t actually pink, she colors it with makeup",
@@ -698,6 +847,10 @@ const BIOS = {
       {
         "text": "She has a short temper",
         "details": []
+      },
+      {
+        "text": "She is named after the Mesopotamian goddess of war, love, and fertility",
+        "details": []
       }
     ]
   },
@@ -705,10 +858,9 @@ const BIOS = {
     "personality": "Differs between contact binary bodies",
     "microphone": "None",
     "relationships": [
-      "Xiuhtotontli, Mahakala (Fellow Direct Moons)",
-      "Cuaxolotl, Totec, Inanna (Fellow Indirect Moons)",
+      "Xiuhtotontli, Mahakala, Cuaxolotl, Totec, Inanna (Siblings)",
       "Kala (Fellow Direct Submoon)",
-      "Patecatl & Ixtlilton (Parent Planets)"
+      "Patecatl & Ixtlilton (Parents)"
     ],
     "aliases": "Ixtlilton I, Tez (By Xiuhtotontli)",
     "trivia": [
@@ -732,6 +884,10 @@ const BIOS = {
             "details": []
           }
         ]
+      },
+      {
+        "text": "They are named after the group of four major Aztec gods",
+        "details": []
       }
     ]
   },
@@ -739,10 +895,9 @@ const BIOS = {
     "personality": "Chill",
     "microphone": "None",
     "relationships": [
-      "Tezcatlipoca, Mahakala (Fellow Direct Moons)",
-      "Cuaxolotl, Totec, Inanna (Fellow Indirect Moons)",
+      "Tezcatlipoca, Mahakala, Cuaxolotl, Totec, Inanna (Siblings)",
       "Kala (Fellow Direct Submoon)",
-      "Patecatl & Ixtlilton (Parent Planets)",
+      "Patecatl & Ixtlilton (Parents)",
       "Ullr (Friend)"
     ],
     "aliases": "Ixtlilton II, Xiu (By Ullr)",
@@ -763,6 +918,10 @@ const BIOS = {
             "details": []
           }
         ]
+      },
+      {
+        "text": "He is named after a group of Aztec gods that are forms of the god of fire",
+        "details": []
       }
     ]
   },
@@ -770,10 +929,9 @@ const BIOS = {
     "personality": "Chill",
     "microphone": "None",
     "relationships": [
-      "Tezcatlipoca, Xiuhtotontli (Fellow Direct Moons)",
-      "Cuaxolotl, Totec, Inanna (Fellow Indirect Moons)",
+      "Tezcatlipoca, Xiuhtotontli, Cuaxolotl, Totec, Inanna (Siblings)",
       "Kala (Submoon of Mahakala)",
-      "Patecatl & Ixtlilton (Parent Planets)"
+      "Patecatl & Ixtlilton (Parents)"
     ],
     "aliases": "Ixtlilton III",
     "trivia": [
@@ -784,6 +942,10 @@ const BIOS = {
       {
         "text": "He tries to act tough, but is actually quite childish",
         "details": []
+      },
+      {
+        "text": "He is named after the Hindu/Buddhist god of time",
+        "details": []
       }
     ]
   },
@@ -793,8 +955,7 @@ const BIOS = {
     "relationships": [
       "Tezcatlipoca, Xiuhtotontli (Fellow Direct Moons)",
       "Cuaxolotl, Totec, Inanna (Fellow Indirect Moons)",
-      "Mahakala (Moon Kala Orbits)",
-      "Patecatl & Ixtlilton (Parent Planets)"
+      "Mahakala (Moon Kala Orbits)"
     ],
     "aliases": "Mahakala I",
     "trivia": [
@@ -824,6 +985,14 @@ const BIOS = {
       {
         "text": "She is pretty mature, usually having to control Hippolyta",
         "details": []
+      },
+      {
+        "text": "She is named after a centaur in Greek mythology",
+        "details": []
+      },
+      {
+        "text": "She is not related to 10370 Hylonome in the Solar System",
+        "details": []
       }
     ]
   },
@@ -847,6 +1016,10 @@ const BIOS = {
       {
         "text": "Despite being larger, she’s not very mature",
         "details": []
+      },
+      {
+        "text": "She is named after the Queen of the Amazons in Greek mythology",
+        "details": []
       }
     ]
   },
@@ -856,14 +1029,14 @@ const BIOS = {
     "relationships": [
       "Hylonome & Hippolyta (Friends)"
     ],
-    "aliases": "1634 Hastur",
+    "aliases": "1483 Hastur",
     "trivia": [
       {
-        "text": "His atmosphere has traces of mustard gas",
+        "text": "His atmosphere has traces of mustard gas, making it the most toxic object in the system",
         "details": []
       },
       {
-        "text": "He is the only major object within the outer belt, leading him to feel lonely",
+        "text": "He is named after the King in Yellow in Cthulhu Mythos",
         "details": []
       }
     ]
@@ -872,11 +1045,10 @@ const BIOS = {
     "personality": "Chill",
     "microphone": "Generic Grey",
     "relationships": [
-      "Ullr (Moon)",
-      "Aestuan (Best Friend)",
+      "Ullr (Moon, son)",
       "Sethlans (Friend)",
       "Aurvandill (Star)",
-      "Murugan, Bunzi, Akna, Tudigong, Ocasta, Patecatl, Ixtlilton (Fellow Planets)"
+      "Aestuan, Murugan, Bunzi, Akna, Tudigong, Ocasta, Patecatl (Siblings)"
     ],
     "aliases": "Aurvandill I, Gas Dwarf (By Multiple), Chei (By Multiple), Chei Chei (By Aestuan)",
     "trivia": [
@@ -901,6 +1073,10 @@ const BIOS = {
       {
         "text": "She loves to sing",
         "details": []
+      },
+      {
+        "text": "She is named after the Greek personification of winter",
+        "details": []
       }
     ]
   },
@@ -908,9 +1084,8 @@ const BIOS = {
     "personality": "Chill",
     "microphone": "Blue",
     "relationships": [
-      "Cheimon (Planet)",
-      "Xiuhtotontli (Friend)",
-      "Shu (Friend)"
+      "Cheimon (Parent)",
+      "Xiuhtotontli, Shu, Sethlans (Friends)"
     ],
     "aliases": "Cheimon I, Mood Killer (By Ocasta)",
     "trivia": [
@@ -921,6 +1096,10 @@ const BIOS = {
       {
         "text": "After he got an earpiece, he gave his old microphone to Taweret when she was cool enough to not melt it",
         "details": []
+      },
+      {
+        "text": "He is named after a Norse god associated with snow, bows, and hunting",
+        "details": []
       }
     ]
   },
@@ -928,9 +1107,9 @@ const BIOS = {
     "personality": "Cheery, Friendly",
     "microphone": "None",
     "relationships": [
-      "Mawu, Ala, Tyr, Dosojin, Aulanerk, Malina, Ankou (Fellow Dwarves)"
+      "Mawu, Ala, Tyr, Dosojin, Aulanerk, Malina, Ankou, Hastur (Fellow Dwarves)"
     ],
-    "aliases": "10293 Anahita",
+    "aliases": "8563 Anahita",
     "trivia": [
       {
         "text": "She’s easily manipulated by cute things",
@@ -944,6 +1123,10 @@ const BIOS = {
             "details": []
           }
         ]
+      },
+      {
+        "text": "She is named after the Iranian goddess of water",
+        "details": []
       }
     ]
   },
@@ -952,10 +1135,10 @@ const BIOS = {
     "microphone": "None",
     "relationships": [
       "Aulanerk (Binary Partner, Brother)",
-      "Mawu, Anahita, Ala, Tyr, Dosojin, Ankou (Fellow Dwarves)",
-      "Cheimon (Enemy)"
+      "Mawu, Anahita, Ala, Tyr, Dosojin, Ankou, Hastur (Fellow Dwarves)",
+      "Cheimon (Sort of Enemy)"
     ],
-    "aliases": "10482 Malina",
+    "aliases": "5842 Malina",
     "trivia": [
       {
         "text": "She used to be a separate dwarf before she captured Aulanerk shortly after he formed",
@@ -968,6 +1151,10 @@ const BIOS = {
       {
         "text": "She hates Cheimon for harming Aulanerk one time",
         "details": []
+      },
+      {
+        "text": "She is named after the sister in the Sun and Moon legend in Inuit folklore",
+        "details": []
       }
     ]
   },
@@ -975,10 +1162,10 @@ const BIOS = {
     "personality": "Baby-Like",
     "microphone": "None",
     "relationships": [
-      "Malina (Binary Partner)",
-      "Mawu, Anahita, Ala, Tyr, Dosojin, Ankou (Fellow Dwarves)"
+      "Malina (Binary Partner, Sister)",
+      "Mawu, Anahita, Ala, Tyr, Dosojin, Ankou, Hastur (Fellow Dwarves)"
     ],
-    "aliases": "17483 Aulanerk",
+    "aliases": "5843 Aulanerk, Aningaat",
     "trivia": [
       {
         "text": "He is pretty reckless and mischievous, often fleeing from Malina’s sight",
@@ -1001,6 +1188,10 @@ const BIOS = {
             "details": []
           }
         ]
+      },
+      {
+        "text": "His common name is from an Inuit sea god",
+        "details": []
       }
     ]
   },
@@ -1008,11 +1199,11 @@ const BIOS = {
     "personality": "Chill, Usually Friendly",
     "microphone": "None",
     "relationships": [
-      "Anahita, Ala, Tyr, Dosojin, Malina, Aulanerk (Fellow Dwarves)",
-      "Lisa (Moon)",
+      "Anahita, Ala, Tyr, Dosojin, Malina, Aulanerk, Hastur (Fellow Dwarves)",
+      "Lisa (Moon, Daughter)",
       "Ankou, Donn (Rivals)"
     ],
-    "aliases": "10684 Mawu",
+    "aliases": "3857 Mawu",
     "trivia": [
       {
         "text": "She’s sometimes pretty bossy, being the largest of the dwarves",
@@ -1021,6 +1212,10 @@ const BIOS = {
       {
         "text": "Her and Anahita are best friends",
         "details": []
+      },
+      {
+        "text": "She is named after a creator deity in Gbe mythology",
+        "details": []
       }
     ]
   },
@@ -1028,13 +1223,17 @@ const BIOS = {
     "personality": "Chill, Friendly",
     "microphone": "None",
     "relationships": [
-      "Mawu (Dwarf Planet)",
+      "Mawu (Parent)",
       "Ankou, Donn (Rivals)"
     ],
     "aliases": "Mawu I",
     "trivia": [
       {
         "text": "She’s usually pestered by the proto-dwarves",
+        "details": []
+      },
+      {
+        "text": "She is named after the same deity as Mawu",
         "details": []
       }
     ]
@@ -1045,7 +1244,7 @@ const BIOS = {
     "relationships": [
       "Ala, Anahita, Tyr, Mawu, Aulanerk, Malina, Ankou (Fellow Dwarves)"
     ],
-    "aliases": "48392 Dosojin",
+    "aliases": "14827 Dosojin",
     "trivia": [
       {
         "text": "He’s the youngest object in the system",
@@ -1058,6 +1257,10 @@ const BIOS = {
       {
         "text": "He’s one of 2 characters who has no dialogue",
         "details": []
+      },
+      {
+        "text": "He is named after a minor Shinto deity",
+        "details": []
       }
     ]
   },
@@ -1066,9 +1269,9 @@ const BIOS = {
     "microphone": "None",
     "relationships": [
       "Mawu, Ala, Anahita, Malina, Aulanerk, Dosojin, Ankou (Fellow Dwarves)",
-      "Tyr I (Moon)"
+      "Tyr I (Moon, Son)"
     ],
-    "aliases": "12837 Tyr",
+    "aliases": "7957 Tyr",
     "trivia": [
       {
         "text": "He’s the closest to Dosojin, so he decided to volunteer to take care of Dosojin",
@@ -1085,16 +1288,16 @@ const BIOS = {
     "personality": "Chill",
     "microphone": "None",
     "relationships": [
-      "Tyr (Dwarf Planet)"
+      "Tyr (Parent)"
     ],
-    "aliases": "None, Really",
+    "aliases": "Garmr, Fenrir",
     "trivia": [
       {
         "text": "He’s one of only 2 characters to have no dialogue",
         "details": []
       },
       {
-        "text": "He never received an official name",
+        "text": "He never received an official name, but is commonly called either Garmr or Fenrir",
         "details": []
       }
     ]
@@ -1105,7 +1308,7 @@ const BIOS = {
     "relationships": [
       "Anahita, Ala, Tyr, Dosojin, Aulanerk, Malina (Fellow Dwarves)",
       "Mawu, Lisa (Rivals)",
-      "Donn (Moon)"
+      "Donn (Moon, Son)"
     ],
     "aliases": "28394 Ankou",
     "trivia": [
@@ -1117,6 +1320,10 @@ const BIOS = {
             "details": []
           }
         ]
+      },
+      {
+        "text": "He is named after a Celtic servant of death",
+        "details": []
       }
     ]
   },
@@ -1124,13 +1331,17 @@ const BIOS = {
     "personality": "Hating",
     "microphone": "None",
     "relationships": [
-      "Ankou (Dwarf Planet)",
+      "Ankou (Parent)",
       "Mawu, Lisa (Rivals)"
     ],
     "aliases": "Ankou I",
     "trivia": [
       {
         "text": "Like his parent dwarf, he also despises Mawu and the dwarves, especially Lisa",
+        "details": []
+      },
+      {
+        "text": "He is named after an Irish god of the dead",
         "details": []
       }
     ]
@@ -1168,7 +1379,7 @@ const BIOS = {
     "microphone": "None",
     "relationships": [
       "Aurvandill (Binary Partner)",
-      "Oizys (Captured Planet)"
+      "Oizys (Adoptive Son)"
     ],
     "aliases": "None, Really",
     "trivia": [
@@ -1183,6 +1394,10 @@ const BIOS = {
       {
         "text": "He’s the only character with a mouth",
         "details": []
+      },
+      {
+        "text": "He is named after a neutral god in Dragonlance",
+        "details": []
       }
     ]
   },
@@ -1195,11 +1410,15 @@ const BIOS = {
     "aliases": "Gilean B",
     "trivia": [
       {
-        "text": "He is constantly depressed, missing when he used to orbit Aurvandill before being ejected by Aestuan",
+        "text": "She is constantly depressed, missing when she used to orbit Aurvandill before being ejected by Aestuan",
         "details": []
       },
       {
-        "text": "While being flown out of the system, he captured a moon, which eventually crossed his roche limit, forming his thin rings",
+        "text": "While being flown out of the system, she captured a moon, which eventually crossed her roche limit, forming her thin rings",
+        "details": []
+      },
+      {
+        "text": "She is named after the Greek personification of pain",
         "details": []
       }
     ]
@@ -1209,7 +1428,7 @@ const BIOS = {
     "microphone": "None",
     "relationships": [
       "Uru (Binary Partner)",
-      "Ora, Fatia, Bardha (Planets)"
+      "Ora, Fatia, Bardha (Children)"
     ],
     "aliases": "None, really",
     "trivia": [
@@ -1220,6 +1439,10 @@ const BIOS = {
       {
         "text": "Uru got her a matching microphone with him but she ended up never using it",
         "details": []
+      },
+      {
+        "text": "She is named after the daughter of Agni in Hindu mythology",
+        "details": []
       }
     ]
   },
@@ -1227,8 +1450,8 @@ const BIOS = {
     "personality": "Chill",
     "microphone": "Green",
     "relationships": [
-      "Agneya (Star)",
-      "Ora, Fatia (Fellow Planets)"
+      "Agneya (Parent)",
+      "Ora, Fatia (Siblings)"
     ],
     "aliases": "Agneya B",
     "trivia": [
@@ -1238,6 +1461,10 @@ const BIOS = {
       },
       {
         "text": "She has a chance of having life under her surface",
+        "details": []
+      },
+      {
+        "text": "She is named after a deity in Albanian mythology",
         "details": []
       }
     ]
@@ -1258,6 +1485,10 @@ const BIOS = {
       {
         "text": "Despite being bigger than Perun, she is still terrified of him",
         "details": []
+      },
+      {
+        "text": "She is named after an Albanian destiny deity",
+        "details": []
       }
     ]
   },
@@ -1273,6 +1504,10 @@ const BIOS = {
       {
         "text": "She’s always wanted a moon",
         "details": []
+      },
+      {
+        "text": "She is named after an Albanian deity of destiny",
+        "details": []
       }
     ]
   },
@@ -1281,13 +1516,22 @@ const BIOS = {
     "microphone": "Dual golden",
     "relationships": [
       "Agneya (Binary Partner)",
-      "Perun (Planet)"
+      "Perun (Son)"
     ],
     "aliases": "None",
     "trivia": [
       {
         "text": "He got matching microphones for him and Agneya, but since Agneya never ended up using it, he just ended up using both of them",
         "details": []
+      },
+      {
+        "text": "He is named after the wife of Agneya in Hindu mythology",
+        "details": [
+          {
+            "text": "Despite this, he isn’t engaged with Agneya",
+            "details": []
+          }
+        ]
       }
     ]
   },
@@ -1295,7 +1539,7 @@ const BIOS = {
     "personality": "Sociopathic",
     "microphone": "None, he has a knife",
     "relationships": [
-      "Uru (Star)"
+      "Uru (Parent)"
     ],
     "aliases": "Uru B",
     "trivia": [
@@ -1311,6 +1555,10 @@ const BIOS = {
       {
         "text": "He is covered in multiple strong storms",
         "details": []
+      },
+      {
+        "text": "He is named after the slavic god of storms",
+        "details": []
       }
     ]
   },
@@ -1318,12 +1566,16 @@ const BIOS = {
     "personality": "Chill",
     "microphone": "Blue",
     "relationships": [
-      "Ishum, Oya (Planets)"
+      "Ishum, Oya (Children)"
     ],
     "aliases": "None",
     "trivia": [
       {
-        "text": "She is the largest character I’ve made",
+        "text": "She is the largest character in the mod",
+        "details": []
+      },
+      {
+        "text": "She is named after a Buddhist deity associated with the sun",
         "details": []
       }
     ]
@@ -1332,8 +1584,8 @@ const BIOS = {
     "personality": "Aggressive",
     "microphone": "Orange",
     "relationships": [
-      "Marici (Star)",
-      "Oya (Fellow Planet)"
+      "Marici (Parent)",
+      "Oya (Sister)"
     ],
     "aliases": "Marici B",
     "trivia": [
@@ -1354,6 +1606,10 @@ const BIOS = {
             "details": []
           }
         ]
+      },
+      {
+        "text": "He is named after an Akkadian god",
+        "details": []
       }
     ]
   },
@@ -1361,8 +1617,8 @@ const BIOS = {
     "personality": "Chill",
     "microphone": "None",
     "relationships": [
-      "Marici (Star)",
-      "Ishum (Fellow Planet)"
+      "Marici (Parent)",
+      "Ishum (Brother)"
     ],
     "aliases": "Marici C",
     "trivia": [
@@ -1373,6 +1629,10 @@ const BIOS = {
       {
         "text": "Her atmosphere is thick, with storms being frequent",
         "details": []
+      },
+      {
+        "text": "She is named after the Yoruba goddess of storms",
+        "details": []
       }
     ]
   },
@@ -1380,12 +1640,16 @@ const BIOS = {
     "personality": "Childish",
     "microphone": "None",
     "relationships": [
-      "Asherah, Gede, Rauni, Deng (Planets)"
+      "Asherah, Gede, Rauni, Deng (Children)"
     ],
     "aliases": "None",
     "trivia": [
       {
         "text": "Her system is relatively young, with every object being hot and in a proto-stage",
+        "details": []
+      },
+      {
+        "text": "She is named after a fertility goddess in Australian Aboriginal mythology",
         "details": []
       }
     ]
@@ -1394,13 +1658,17 @@ const BIOS = {
     "personality": "Baby-Like",
     "microphone": "None",
     "relationships": [
-      "Anjea (Star)",
-      "Gede, Rauni, Deng (Fellow Planets)"
+      "Anjea (Parent)",
+      "Gede, Rauni, Deng (Siblings)"
     ],
     "aliases": "Anjea B",
     "trivia": [
       {
         "text": "She personally knows Akna, but they almost never see each other",
+        "details": []
+      },
+      {
+        "text": "She is named after a Semitic goddess of fertility",
         "details": []
       }
     ]
@@ -1409,13 +1677,17 @@ const BIOS = {
     "personality": "Baby-Like, Timid",
     "microphone": "None",
     "relationships": [
-      "Anjea (Star)",
-      "Asherah, Rauni, Deng (Fellow Planets)"
+      "Anjea (Parent)",
+      "Asherah, Rauni, Deng (Siblings)"
     ],
     "aliases": "Anjea C",
     "trivia": [
       {
         "text": "He’s easily startled, especially by planets larger than him",
+        "details": []
+      },
+      {
+        "text": "He is named after a deity of death and fertility in Haitian Vodou",
         "details": []
       }
     ]
@@ -1424,8 +1696,8 @@ const BIOS = {
     "personality": "Baby-like, Curious",
     "microphone": "None",
     "relationships": [
-      "Anjea (Star)",
-      "Asherah, Gede, Deng (Fellow Planets)"
+      "Anjea (Parent)",
+      "Asherah, Gede, Deng (Siblings)"
     ],
     "aliases": "Anjea D",
     "trivia": [
@@ -1437,6 +1709,10 @@ const BIOS = {
             "details": []
           }
         ]
+      },
+      {
+        "text": "She is named after a Finnish goddess of fertility",
+        "details": []
       }
     ]
   },
@@ -1456,6 +1732,10 @@ const BIOS = {
       {
         "text": "He’s always wanted a gas planet in the system like him",
         "details": []
+      },
+      {
+        "text": "He is named after the Dinka god of fertility",
+        "details": []
       }
     ]
   },
@@ -1473,6 +1753,10 @@ const BIOS = {
       },
       {
         "text": "He knows almost every star nearby",
+        "details": []
+      },
+      {
+        "text": "He is named after the Mesopotamian god of war and death",
         "details": []
       }
     ]
@@ -1496,6 +1780,10 @@ const BIOS = {
             "details": []
           }
         ]
+      },
+      {
+        "text": "She is named after a Polish spirit of the wind",
+        "details": []
       }
     ]
   },
@@ -1515,6 +1803,10 @@ const BIOS = {
       {
         "text": "He’s a sore loser",
         "details": []
+      },
+      {
+        "text": "He is named after an Egyptian god",
+        "details": []
       }
     ]
   },
@@ -1531,6 +1823,10 @@ const BIOS = {
     "trivia": [
       {
         "text": "She has a short temper",
+        "details": []
+      },
+      {
+        "text": "She is named after a Hindu goddess of, ironically, love",
         "details": []
       }
     ]
@@ -1555,6 +1851,10 @@ const BIOS = {
       {
         "text": "She gets embarrassed easily",
         "details": []
+      },
+      {
+        "text": "She is named after the Vedic personification of the dawn",
+        "details": []
       }
     ]
   },
@@ -1573,6 +1873,10 @@ const BIOS = {
       },
       {
         "text": "He argues with Ushas often",
+        "details": []
+      },
+      {
+        "text": "He is named after a deity in Romanian mythology",
         "details": []
       }
     ]

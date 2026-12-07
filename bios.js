@@ -200,7 +200,7 @@ const BIOS = {
         "details": []
       },
       {
-        "text": "It also acts as a ISS equivalent but for the Bunzians",
+        "text": "He also acts as a ISS equivalent but for the Bunzians",
         "details": []
       }
     ]
@@ -1029,10 +1029,14 @@ const BIOS = {
     "relationships": [
       "Hylonome & Hippolyta (Friends)"
     ],
-    "aliases": "1483 Hastur",
+    "aliases": "1634 Hastur",
     "trivia": [
       {
         "text": "His atmosphere has traces of mustard gas, making it the most toxic object in the system",
+        "details": []
+      },
+      {
+        "text": "He is the only major object within the outer belt, leading him to feel lonely",
         "details": []
       },
       {
@@ -1379,7 +1383,7 @@ const BIOS = {
     "microphone": "None",
     "relationships": [
       "Aurvandill (Binary Partner)",
-      "Oizys (Adoptive Son)"
+      "Oizys (Adoptive Daughter)"
     ],
     "aliases": "None, Really",
     "trivia": [

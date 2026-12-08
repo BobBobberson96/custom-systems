@@ -71,7 +71,7 @@ const SE_CLASSES = {
   "rauni": "Hot airless subterra",
   "deng": "Hot neptune",
   "ugur": "Black hole (class X)",
-  "radha": "T7 brown dwarf",
+  "radha": "L8 brown dwarf",
   "ushas": "Cold desertic subterra",
   "ursitoare": "Cold desertic subterra",
   "dogoda": "DA2 white dwarf",

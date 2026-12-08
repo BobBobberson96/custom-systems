@@ -1914,7 +1914,7 @@ const BIOS = {
       "Eostre, Maia, Februa, Strenua (Fellow planets, siblings)",
       "Elpis, Mabon, Lamashtu, Phosop, Berchta (Cousins)"
     ],
-    "aliases": "None",
+    "aliases": "Danu b",
     "trivia": [
       {
         "text": "She is based off the month of March",
@@ -1935,7 +1935,7 @@ const BIOS = {
       "Ostara, Maia, Februa, Strenua (Fellow planets, siblings)",
       "Elpis, Mabon, Lamashtu, Phosop, Berchta (Cousins)"
     ],
-    "aliases": "None",
+    "aliases": "Danu c",
     "trivia": [
       {
         "text": "She is based off the month of April",
@@ -1960,7 +1960,7 @@ const BIOS = {
       "Ostara, Eostre, Februa, Strenua (Fellow planets, siblings)",
       "Elpis, Mabon, Lamashtu, Phosop, Berchta (Cousins)"
     ],
-    "aliases": "None",
+    "aliases": "Danu d",
     "trivia": [
       {
         "text": "She is based off the month of May",
@@ -1985,7 +1985,7 @@ const BIOS = {
       "Ostara, Eostre, Maia, Strenua (Fellow planets, siblings)",
       "Elpis, Mabon, Lamashtu, Phosop, Berchta (Cousins)"
     ],
-    "aliases": "None",
+    "aliases": "Danu e",
     "trivia": [
       {
         "text": "She is based off the month of February",
@@ -2006,7 +2006,7 @@ const BIOS = {
       "Ostara, Eostre, Maia, Februa (Fellow planets, siblings)",
       "Elpis, Mabon, Lamashtu, Phosop, Berchta (Cousins)"
     ],
-    "aliases": "None",
+    "aliases": "Danu f",
     "trivia": [
       {
         "text": "She is based off the month of January",
@@ -2047,7 +2047,7 @@ const BIOS = {
       "Mabon, Lamashtu, Phosop, Berchta (Fellow planets, siblings)",
       "Ostara, Eostre, Maia, Februa, Strenua (Cousins)"
     ],
-    "aliases": "None",
+    "aliases": "Aine b",
     "trivia": [
       {
         "text": "She is based off the month of August",
@@ -2068,7 +2068,7 @@ const BIOS = {
       "Elpis, Lamashtu, Phosop, Berchta (Fellow planets, siblings)",
       "Ostara, Eostre, Maia, Februa, Strenua (Cousins)"
     ],
-    "aliases": "None",
+    "aliases": "Aine c",
     "trivia": [
       {
         "text": "He is based off the month of September",
@@ -2089,7 +2089,7 @@ const BIOS = {
       "Elpis, Mabon, Phosop, Berchta (Fellow planets, siblings)",
       "Ostara, Eostre, Maia, Februa, Strenua (Cousins)"
     ],
-    "aliases": "Lama",
+    "aliases": "Aine d, Lama",
     "trivia": [
       {
         "text": "She is based off the month of October",
@@ -2115,7 +2115,7 @@ const BIOS = {
       "Elpis, Mabon, Lamashtu, Berchta (Fellow planets, siblings)",
       "Ostara, Eostre, Maia, Februa, Strenua (Cousins)"
     ],
-    "aliases": "None",
+    "aliases": "Aine e",
     "trivia": [
       {
         "text": "He is based off the month of November",
@@ -2136,7 +2136,7 @@ const BIOS = {
       "Elpis, Mabon, Lamashtu, Phosop (Fellow planets, siblings)",
       "Ostara, Eostre, Maia, Februa, Strenua (Cousins)"
     ],
-    "aliases": "None",
+    "aliases": "Aine f",
     "trivia": [
       {
         "text": "She is based off the month of December",

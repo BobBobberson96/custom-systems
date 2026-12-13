@@ -28,15 +28,28 @@ const OTHER_SYSTEMS = {
   "Agneya-Uru": {
     separation: roughly(BODIES.agneya.stats["Binary separation"]),
     roots: [
-      { body: "agneya", children: ["bardha", "fatia", "ora"] },
-      { body: "uru", children: ["perun"] },
+      {
+        body: "agneya",
+        children: [
+          { body: "bardha", children: ["bolla", "drangue", "dielli", "zana", "hena"] },
+          { body: "fatia", children: ["urd", "ker"] },
+          "ora",
+        ],
+      },
+      { body: "uru", children: [{ body: "perun", children: ["volos"] }] },
     ],
   },
   Marici: {
-    roots: [{ body: "marici", children: ["ishum", "oya"] }],
+    roots: [{ body: "marici", children: ["ishum", { body: "oya", children: ["shango"] }] }],
   },
   Anjea: {
-    roots: [{ body: "anjea", children: ["asherah", "gede", "rauni", "deng"] }],
+    roots: [{
+      body: "anjea",
+      children: [
+        { body: "asherah", children: ["anat"] }, "gede", "rauni",
+        { body: "deng", children: ["garang", "abuk"] },
+      ],
+    }],
   },
   Ugur: {
     roots: [
@@ -47,9 +60,9 @@ const OTHER_SYSTEMS = {
             // Ursitoare sits between the two: his orbit alternates between them.
             group: "radha-dogoda", label: "Radha-Dogoda", style: "binary",
             members: [
-              { body: "radha", children: ["ushas"] },
+              { body: "radha", children: [{ body: "ushas", children: ["aruna"] }] },
               "ursitoare",
-              { body: "dogoda", children: ["sobek"] },
+              { body: "dogoda", children: [{ body: "sobek", children: ["ticktock"] }] },
             ],
           },
         ],
@@ -60,8 +73,23 @@ const OTHER_SYSTEMS = {
   "Danu-Aine": {
     separation: roughly(BODIES.danu.stats["Binary separation"]),
     roots: [
-      { body: "danu", children: ["ostara", "eostre", "maia", "februa", "strenua"] },
-      { body: "aine", children: ["elpis", "mabon", "lamashtu", "phosop", "berchta"] },
+      {
+        body: "danu",
+        children: [
+          { body: "ostara", children: ["leveret", "crocus"] },
+          { body: "eostre", children: ["kolga", "manannan", "nehalennia"] },
+          { body: "maia", children: ["arcadia"] },
+          "februa",
+          { body: "strenua", children: ["robur", "honos", "perseverantia"] },
+        ],
+      },
+      {
+        body: "aine",
+        children: [
+          "elpis", { body: "mabon", children: ["modron", "culhwch"] }, "lamashtu", "phosop",
+          { body: "berchta", children: ["holle"] },
+        ],
+      },
     ],
   },
 };

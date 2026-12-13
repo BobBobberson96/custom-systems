@@ -79,18 +79,21 @@ const SYSTEM = [
       },
       {
         body: "ocasta",
-        children: ["kane", "lono", "shu", "nanaue", "renenet", "kanaloa", "taweret", "skadi", "paliahu", "kupua"],
+        children: [
+          "kane", "satet", "lono", "shu", "maui", "nanaue", "tawhaki", "renenet", "kanaloa", "kapo",
+          "taweret", "skadi", "paliahu", "kupua", "nekhbet", "mafdet", "lilinoe",
+        ],
       },
       {
         group: "patecatl-ixtlilton", label: "Patecatl-Ixtlilton", style: "binary",
         members: [
-          { body: "patecatl", children: ["cuaxolotl", "totec", "inanna"] },
-          { body: "ixtlilton", children: ["tezcatlipoca", "xiuhtotontli", { body: "mahakala", children: ["kala"] }] },
+          { body: "patecatl", children: ["cuaxolotl", "mayahuel", "totec", "itzamna", "inanna", "supay", "ixchel", "xochiquetzal"] },
+          { body: "ixtlilton", children: ["tezcatlipoca", "xiuhtotontli", { body: "mahakala", children: ["kala"] }, "gula", "panacea", "meditrina"] },
         ],
       },
       { group: "centaurs", label: "Centaurs", style: "cluster", members: ["hippolyta", "hylonome"] },
       { group: "outer-belt", label: "Outer belt", style: "belt", members: ["hastur"] },
-      { body: "cheimon", children: ["ullr"] },
+      { body: "cheimon", children: ["hrimthurs", "boreas", "ullr", "morozko", "yukionna", "chione", "pinga", "marzanna", "tuonetar"] },
       {
         group: "dwarves-and-comets", label: "Dwarves and comets", style: "arrow",
         members: [

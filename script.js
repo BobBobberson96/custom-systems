@@ -513,7 +513,7 @@ function showInfo(node) {
   const b = node.body;
   $("info-name").textContent = b.name;
   $("info-type").textContent = b.type || "";
-  const seClass = typeof SE_CLASSES !== "undefined" && SE_CLASSES[node.id];
+  const seClass = (typeof SE_CLASSES !== "undefined" && SE_CLASSES[node.id]) || MOON_CLASSES[node.id];
   $("info-class").textContent = seClass ? `SpaceEngine class: ${seClass}` : "";
   $("info-class").hidden = !seClass;
   $("info-desc").textContent = b.description || "";
@@ -545,7 +545,7 @@ function showInfo(node) {
 }
 
 function renderBio(bio, stats, box) {
-  for (const [label, key] of [["Personality", "personality"], ["Microphone", "microphone"], ["Aliases", "aliases"]]) {
+  for (const [label, key] of [["Gender", "gender"], ["Personality", "personality"], ["Microphone", "microphone"], ["Aliases", "aliases"]]) {
     if (bio[key]) stats.append(el("dt", "", label), el("dd", "", bio[key]));
   }
   if (bio.relationships && bio.relationships.length) {

@@ -1726,15 +1726,15 @@ const ART = [
     "name": "Garang",
     "full": "images/art/moon-drawings/garang.png",
     "thumb": "images/art/moon-drawings/thumbs/garang.png",
-    "w": 982,
-    "h": 1125
+    "w": 1094,
+    "h": 1218
    },
    {
     "name": "Abuk",
     "full": "images/art/moon-drawings/abuk.png",
     "thumb": "images/art/moon-drawings/thumbs/abuk.png",
-    "w": 1094,
-    "h": 1218
+    "w": 982,
+    "h": 1125
    }
   ]
  },

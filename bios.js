@@ -2357,8 +2357,9 @@ const BIOS = {
   "mayahuel": {
     "gender": "Female (she/her)",
     "relationships": [
-      "Cuaxolotl, Totec, Itzamna, Inanna, Supay, Ixchel, Xochiquetzal (Siblings, Fellow moons)",
-      "Patecatl (Parent)"
+      "Cuaxolotl, Totec, Itzamna, Inanna, Supay, Ixchel, Xochiquetzal, Tezcatlipoca, Xiuhtotontli, Mahakala, Gula, Panacea, Meditrina (Siblings, Fellow moons)",
+      "Kala (Fellow Indirect Submoon)",
+      "Patecatl & Ixtlilton (Parents)"
     ],
     "aliases": "Patecatl II",
     "trivia": [
@@ -2371,8 +2372,9 @@ const BIOS = {
   "itzamna": {
     "gender": "Male (he/him)",
     "relationships": [
-      "Cuaxolotl, Mayahuel, Totec, Inanna, Supay, Ixchel, Xochiquetzal (Siblings, Fellow moons)",
-      "Patecatl (Parent)"
+      "Cuaxolotl, Mayahuel, Totec, Inanna, Supay, Ixchel, Xochiquetzal, Tezcatlipoca, Xiuhtotontli, Mahakala, Gula, Panacea, Meditrina (Siblings, Fellow moons)",
+      "Kala (Fellow Indirect Submoon)",
+      "Patecatl & Ixtlilton (Parents)"
     ],
     "aliases": "Patecatl VI",
     "trivia": [
@@ -2385,8 +2387,9 @@ const BIOS = {
   "supay": {
     "gender": "Male (he/him)",
     "relationships": [
-      "Cuaxolotl, Mayahuel, Totec, Itzamna, Inanna, Ixchel, Xochiquetzal (Siblings, Fellow moons)",
-      "Patecatl (Parent)"
+      "Cuaxolotl, Mayahuel, Totec, Itzamna, Inanna, Ixchel, Xochiquetzal, Tezcatlipoca, Xiuhtotontli, Mahakala, Gula, Panacea, Meditrina (Siblings, Fellow moons)",
+      "Kala (Fellow Indirect Submoon)",
+      "Patecatl & Ixtlilton (Parents)"
     ],
     "aliases": "Patecatl IX",
     "trivia": [
@@ -2399,8 +2402,9 @@ const BIOS = {
   "ixchel": {
     "gender": "Female (she/her)",
     "relationships": [
-      "Cuaxolotl, Mayahuel, Totec, Itzamna, Inanna, Supay, Xochiquetzal (Siblings, Fellow moons)",
-      "Patecatl (Parent)"
+      "Cuaxolotl, Mayahuel, Totec, Itzamna, Inanna, Supay, Xochiquetzal, Tezcatlipoca, Xiuhtotontli, Mahakala, Gula, Panacea, Meditrina (Siblings, Fellow moons)",
+      "Kala (Fellow Indirect Submoon)",
+      "Patecatl & Ixtlilton (Parents)"
     ],
     "aliases": "Patecatl XII",
     "trivia": [
@@ -2413,8 +2417,9 @@ const BIOS = {
   "xochiquetzal": {
     "gender": "Female (she/her)",
     "relationships": [
-      "Cuaxolotl, Mayahuel, Totec, Itzamna, Inanna, Supay, Ixchel (Siblings, Fellow moons)",
-      "Patecatl (Parent)"
+      "Cuaxolotl, Mayahuel, Totec, Itzamna, Inanna, Supay, Ixchel, Tezcatlipoca, Xiuhtotontli, Mahakala, Gula, Panacea, Meditrina (Siblings, Fellow moons)",
+      "Kala (Fellow Indirect Submoon)",
+      "Patecatl & Ixtlilton (Parents)"
     ],
     "aliases": "Patecatl XIII",
     "trivia": [
@@ -2427,8 +2432,9 @@ const BIOS = {
   "gula": {
     "gender": "Female (she/her)",
     "relationships": [
-      "Tezcatlipoca, Xiuhtotontli, Mahakala, Panacea, Meditrina (Siblings, Fellow moons)",
-      "Ixtlilton (Parent)"
+      "Cuaxolotl, Mayahuel, Totec, Itzamna, Inanna, Supay, Ixchel, Xochiquetzal, Tezcatlipoca, Xiuhtotontli, Mahakala, Panacea, Meditrina (Siblings, Fellow moons)",
+      "Kala (Fellow Direct Submoon)",
+      "Patecatl & Ixtlilton (Parents)"
     ],
     "aliases": "Ixtlilton VII",
     "trivia": [
@@ -2441,8 +2447,9 @@ const BIOS = {
   "panacea": {
     "gender": "Female (she/her)",
     "relationships": [
-      "Tezcatlipoca, Xiuhtotontli, Mahakala, Gula, Meditrina (Siblings, Fellow moons)",
-      "Ixtlilton (Parent)"
+      "Cuaxolotl, Mayahuel, Totec, Itzamna, Inanna, Supay, Ixchel, Xochiquetzal, Tezcatlipoca, Xiuhtotontli, Mahakala, Gula, Meditrina (Siblings, Fellow moons)",
+      "Kala (Fellow Direct Submoon)",
+      "Patecatl & Ixtlilton (Parents)"
     ],
     "aliases": "Ixtlilton VIII",
     "trivia": [
@@ -2455,8 +2462,9 @@ const BIOS = {
   "meditrina": {
     "gender": "Female (she/her)",
     "relationships": [
-      "Tezcatlipoca, Xiuhtotontli, Mahakala, Gula, Panacea (Siblings, Fellow moons)",
-      "Ixtlilton (Parent)"
+      "Cuaxolotl, Mayahuel, Totec, Itzamna, Inanna, Supay, Ixchel, Xochiquetzal, Tezcatlipoca, Xiuhtotontli, Mahakala, Gula, Panacea (Siblings, Fellow moons)",
+      "Kala (Fellow Direct Submoon)",
+      "Patecatl & Ixtlilton (Parents)"
     ],
     "aliases": "Ixtlilton IX",
     "trivia": [

@@ -431,7 +431,7 @@ const BIOS = {
     "personality": "Chill",
     "microphone": "None",
     "relationships": [
-      "Shu, Lono, Kanaloa, Renenet, Nanaue, Taweret, Skadi, Pali’ahu, Kupua (Siblings)",
+      "Satet, Lono, Shu, Maui, Nanaue, Tawhaki, Renenet, Kanaloa, Kapo, Taweret, Skadi, Pali’ahu, Kupua, Nekhbet, Mafdet, Lilinoe (Siblings)",
       "Ocasta (Parent)"
     ],
     "aliases": "Ocasta I",
@@ -451,7 +451,7 @@ const BIOS = {
     "personality": "Cheery & Friendly",
     "microphone": "Purple",
     "relationships": [
-      "Kane, Shu, Renenet, Nanaue, Kanaloa, Taweret, Skadi, Pali’ahu, & Kupua (Siblings)",
+      "Kane, Satet, Shu, Maui, Nanaue, Tawhaki, Renenet, Kanaloa, Kapo, Taweret, Skadi, Pali’ahu, Kupua, Nekhbet, Mafdet, & Lilinoe (Siblings)",
       "Ocasta (Parent)"
     ],
     "aliases": "Ocasta V",
@@ -484,7 +484,7 @@ const BIOS = {
     "personality": "Cocky, but Friendly",
     "microphone": "Bright Orange",
     "relationships": [
-      "Kane, Lono, Nanaue, Renenet, Kanaloa, Taweret, Skadi, Pali’ahu, & Kupua (Siblings)",
+      "Kane, Satet, Lono, Maui, Nanaue, Tawhaki, Renenet, Kanaloa, Kapo, Taweret, Skadi, Pali’ahu, Kupua, Nekhbet, Mafdet, & Lilinoe (Siblings)",
       "Ocasta (Parent)",
       "Ullr (Friend)"
     ],
@@ -517,7 +517,7 @@ const BIOS = {
     "personality": "Chill, Friendly",
     "microphone": "None",
     "relationships": [
-      "Kane, Lono, Shu, Renenet, Kanaloa, Taweret, Skadi, Pali’ahu, & Kupua (Siblings)",
+      "Kane, Satet, Lono, Shu, Maui, Tawhaki, Renenet, Kanaloa, Kapo, Taweret, Skadi, Pali’ahu, Kupua, Nekhbet, Mafdet, & Lilinoe (Siblings)",
       "Ocasta (Parent)"
     ],
     "aliases": "Ocasta IX",
@@ -546,7 +546,7 @@ const BIOS = {
     "personality": "Chill, Friendly",
     "microphone": "None",
     "relationships": [
-      "Kane, Lono, Shu, Nanaue, Kanaloa, Taweret, Skadi, Pali’ahu, & Kupua (Siblings)",
+      "Kane, Satet, Lono, Shu, Maui, Nanaue, Tawhaki, Kanaloa, Kapo, Taweret, Skadi, Pali’ahu, Kupua, Nekhbet, Mafdet, & Lilinoe (Siblings)",
       "Ocasta (Parent)"
     ],
     "aliases": "Ocasta XIII, Renenutet",
@@ -570,7 +570,7 @@ const BIOS = {
     "personality": "Mysterious, Chill",
     "microphone": "None",
     "relationships": [
-      "Kane, Lono, Shu, Nanaue, Renenet, Taweret, Skadi, Pali’ahu, & Kupua (Siblings)",
+      "Kane, Satet, Lono, Shu, Maui, Nanaue, Tawhaki, Renenet, Kapo, Taweret, Skadi, Pali’ahu, Kupua, Nekhbet, Mafdet, & Lilinoe (Siblings)",
       "Ocasta (Parent)"
     ],
     "aliases": "Ocasta XV",
@@ -598,7 +598,7 @@ const BIOS = {
     "personality": "Baby-Like",
     "microphone": "None, she uses a xylophone",
     "relationships": [
-      "Kane, Lono, Shu, Nanaue, Renenet, Kanaloa, Skadi, Pali’ahu, & Kupua (Siblings)",
+      "Kane, Satet, Lono, Shu, Maui, Nanaue, Tawhaki, Renenet, Kanaloa, Kapo, Skadi, Pali’ahu, Kupua, Nekhbet, Mafdet, & Lilinoe (Siblings)",
       "Ocasta (Parent)"
     ],
     "aliases": "Ocasta XVII",
@@ -657,7 +657,7 @@ const BIOS = {
     "personality": "Friendly, Caring",
     "microphone": "Light Blue",
     "relationships": [
-      "Kane, Lono, Shu, Nanaue, Renenet, Kanaloa, Taweret, Pali’ahu, & Kupua (Siblings)",
+      "Kane, Satet, Lono, Shu, Maui, Nanaue, Tawhaki, Renenet, Kanaloa, Kapo, Taweret, Pali’ahu, Kupua, Nekhbet, Mafdet, & Lilinoe (Siblings)",
       "Ocasta (Parent)"
     ],
     "aliases": "Ocasta XVIII",
@@ -689,7 +689,7 @@ const BIOS = {
     "personality": "Chill",
     "microphone": "None",
     "relationships": [
-      "Kane, Lono, Shu, Nanaue, Renenet, Kanaloa, Taweret, Skadi, & Kupua (Siblings)",
+      "Kane, Satet, Lono, Shu, Maui, Nanaue, Tawhaki, Renenet, Kanaloa, Kapo, Taweret, Skadi, Kupua, Nekhbet, Mafdet, & Lilinoe (Siblings)",
       "Ocasta (Parents)"
     ],
     "aliases": "Ocasta XIX",
@@ -713,7 +713,7 @@ const BIOS = {
     "personality": "One side secluded and chill, other side Outgoing and friendly",
     "microphone": "None",
     "relationships": [
-      "Kane, Lono, Shu, Nanaue, Renenet, Kanaloa, Taweret, Skadi, & Pali’ahu (Siblings)",
+      "Kane, Satet, Lono, Shu, Maui, Nanaue, Tawhaki, Renenet, Kanaloa, Kapo, Taweret, Skadi, Pali’ahu, Nekhbet, Mafdet, & Lilinoe (Siblings)",
       "Ocasta (Parent)"
     ],
     "aliases": "Ocasta XX",
@@ -804,7 +804,7 @@ const BIOS = {
     "personality": "Chill",
     "microphone": "None",
     "relationships": [
-      "Inanna, Totec, Mahakala, Tezcatlipoca, Xiuhtotontli (Siblings)",
+      "Inanna, Totec, Mahakala, Tezcatlipoca, Xiuhtotontli, Mayahuel, Itzamna, Supay, Ixchel, Xochiquetzal, Gula, Panacea, Meditrina (Siblings)",
       "Kala (Fellow Indirect Submoon)",
       "Patecatl & Ixtlilton (Parents)"
     ],
@@ -825,7 +825,7 @@ const BIOS = {
     "personality": "Secluded, Grumpy",
     "microphone": "None",
     "relationships": [
-      "Cuaxolotl, Inanna, Mahakala, Tezcatlipoca, Xiuhtotontli (Siblings)",
+      "Cuaxolotl, Inanna, Mahakala, Tezcatlipoca, Xiuhtotontli, Mayahuel, Itzamna, Supay, Ixchel, Xochiquetzal, Gula, Panacea, Meditrina (Siblings)",
       "Kala (Fellow Indirect Submoon)",
       "Patecatl & Ixtlilton (Parents)"
     ],
@@ -854,7 +854,7 @@ const BIOS = {
     "personality": "Girly, Grumpy",
     "microphone": "None",
     "relationships": [
-      "Cuaxolotl, Totec, Mahakala, Tezcatlipoca, Xiuhtotontli (Siblings)",
+      "Cuaxolotl, Totec, Mahakala, Tezcatlipoca, Xiuhtotontli, Mayahuel, Itzamna, Supay, Ixchel, Xochiquetzal, Gula, Panacea, Meditrina (Siblings)",
       "Kala (Fellow Indirect Submoon)",
       "Patecatl & Ixtlilton (Parents)"
     ],
@@ -892,7 +892,7 @@ const BIOS = {
     "personality": "Differs between contact binary bodies",
     "microphone": "None",
     "relationships": [
-      "Xiuhtotontli, Mahakala, Cuaxolotl, Totec, Inanna (Siblings)",
+      "Xiuhtotontli, Mahakala, Cuaxolotl, Totec, Inanna, Mayahuel, Itzamna, Supay, Ixchel, Xochiquetzal, Gula, Panacea, Meditrina (Siblings)",
       "Kala (Fellow Direct Submoon)",
       "Patecatl & Ixtlilton (Parents)"
     ],
@@ -930,7 +930,7 @@ const BIOS = {
     "personality": "Chill",
     "microphone": "None",
     "relationships": [
-      "Tezcatlipoca, Mahakala, Cuaxolotl, Totec, Inanna (Siblings)",
+      "Tezcatlipoca, Mahakala, Cuaxolotl, Totec, Inanna, Mayahuel, Itzamna, Supay, Ixchel, Xochiquetzal, Gula, Panacea, Meditrina (Siblings)",
       "Kala (Fellow Direct Submoon)",
       "Patecatl & Ixtlilton (Parents)",
       "Ullr (Friend)"
@@ -965,7 +965,7 @@ const BIOS = {
     "personality": "Chill",
     "microphone": "None",
     "relationships": [
-      "Tezcatlipoca, Xiuhtotontli, Cuaxolotl, Totec, Inanna (Siblings)",
+      "Tezcatlipoca, Xiuhtotontli, Cuaxolotl, Totec, Inanna, Mayahuel, Itzamna, Supay, Ixchel, Xochiquetzal, Gula, Panacea, Meditrina (Siblings)",
       "Kala (Submoon of Mahakala)",
       "Patecatl & Ixtlilton (Parents)"
     ],
@@ -990,8 +990,8 @@ const BIOS = {
     "personality": "Chill",
     "microphone": "None",
     "relationships": [
-      "Tezcatlipoca, Xiuhtotontli (Fellow Direct Moons)",
-      "Cuaxolotl, Totec, Inanna (Fellow Indirect Moons)",
+      "Tezcatlipoca, Xiuhtotontli, Gula, Panacea, Meditrina (Fellow Direct Moons)",
+      "Cuaxolotl, Totec, Inanna, Mayahuel, Itzamna, Supay, Ixchel, Xochiquetzal (Fellow Indirect Moons)",
       "Mahakala (Moon Kala Orbits)"
     ],
     "aliases": "Mahakala I",
@@ -1131,6 +1131,7 @@ const BIOS = {
     "personality": "Chill",
     "microphone": "Blue",
     "relationships": [
+      "Hrimthurs, Boreas, Morozko, Yukionna, Chione, Pinga, Marzanna, Tuonetar (Siblings, Fellow moons)",
       "Cheimon (Parent)",
       "Xiuhtotontli, Shu, Sethlans (Friends)"
     ],

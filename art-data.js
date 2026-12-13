@@ -80,7 +80,7 @@ const ART = [
     "name": "Cluster",
     "full": "images/art/fnf-song-drawings/cluster.png",
     "thumb": "images/art/fnf-song-drawings/thumbs/cluster.png",
-    "w": 2056,
+    "w": 1728,
     "h": 1245
    },
    {
@@ -277,7 +277,7 @@ const ART = [
     "full": "images/art/fnf-song-drawings/proto-system.png",
     "thumb": "images/art/fnf-song-drawings/thumbs/proto-system.png",
     "w": 2386,
-    "h": 1005
+    "h": 952
    },
    {
     "name": "Proximity",
@@ -354,7 +354,7 @@ const ART = [
     "full": "images/art/fnf-song-drawings/winter-wonderland.png",
     "thumb": "images/art/fnf-song-drawings/thumbs/winter-wonderland.png",
     "w": 1814,
-    "h": 961
+    "h": 909
    }
   ]
  },
@@ -1425,6 +1425,462 @@ const ART = [
     "thumb": "images/art/misc-fnf-drawings/thumbs/berchtamisc.png",
     "w": 4096,
     "h": 2783
+   }
+  ]
+ },
+ {
+  "folder": "Moon Drawings",
+  "depth": 0,
+  "items": []
+ },
+ {
+  "folder": "Moons of Ocasta",
+  "depth": 1,
+  "items": [
+   {
+    "name": "Satet",
+    "full": "images/art/moon-drawings/satet.png",
+    "thumb": "images/art/moon-drawings/thumbs/satet.png",
+    "w": 54,
+    "h": 53
+   },
+   {
+    "name": "Maui",
+    "full": "images/art/moon-drawings/maui.png",
+    "thumb": "images/art/moon-drawings/thumbs/maui.png",
+    "w": 87,
+    "h": 79
+   },
+   {
+    "name": "Tawhaki",
+    "full": "images/art/moon-drawings/tawhaki.png",
+    "thumb": "images/art/moon-drawings/thumbs/tawhaki.png",
+    "w": 56,
+    "h": 76
+   },
+   {
+    "name": "Kapo",
+    "full": "images/art/moon-drawings/kapo.png",
+    "thumb": "images/art/moon-drawings/thumbs/kapo.png",
+    "w": 58,
+    "h": 82
+   },
+   {
+    "name": "Nekhbet",
+    "full": "images/art/moon-drawings/nekhbet.png",
+    "thumb": "images/art/moon-drawings/thumbs/nekhbet.png",
+    "w": 57,
+    "h": 84
+   },
+   {
+    "name": "Mafdet",
+    "full": "images/art/moon-drawings/mafdet.png",
+    "thumb": "images/art/moon-drawings/thumbs/mafdet.png",
+    "w": 71,
+    "h": 67
+   },
+   {
+    "name": "Lilinoe",
+    "full": "images/art/moon-drawings/lilinoe.png",
+    "thumb": "images/art/moon-drawings/thumbs/lilinoe.png",
+    "w": 58,
+    "h": 68
+   }
+  ]
+ },
+ {
+  "folder": "Moons of Patecatl",
+  "depth": 1,
+  "items": [
+   {
+    "name": "Mayahuel",
+    "full": "images/art/moon-drawings/mayahuel.png",
+    "thumb": "images/art/moon-drawings/thumbs/mayahuel.png",
+    "w": 81,
+    "h": 75
+   },
+   {
+    "name": "Itzamna",
+    "full": "images/art/moon-drawings/itzamna.png",
+    "thumb": "images/art/moon-drawings/thumbs/itzamna.png",
+    "w": 121,
+    "h": 131
+   },
+   {
+    "name": "Supay",
+    "full": "images/art/moon-drawings/supay.png",
+    "thumb": "images/art/moon-drawings/thumbs/supay.png",
+    "w": 63,
+    "h": 77
+   },
+   {
+    "name": "Ixchel",
+    "full": "images/art/moon-drawings/ixchel.png",
+    "thumb": "images/art/moon-drawings/thumbs/ixchel.png",
+    "w": 58,
+    "h": 76
+   },
+   {
+    "name": "Xochiquetzal",
+    "full": "images/art/moon-drawings/xochiquetzal.png",
+    "thumb": "images/art/moon-drawings/thumbs/xochiquetzal.png",
+    "w": 75,
+    "h": 70
+   }
+  ]
+ },
+ {
+  "folder": "Moons of Ixtlilton",
+  "depth": 1,
+  "items": [
+   {
+    "name": "Gula",
+    "full": "images/art/moon-drawings/gula.png",
+    "thumb": "images/art/moon-drawings/thumbs/gula.png",
+    "w": 79,
+    "h": 83
+   },
+   {
+    "name": "Panacea",
+    "full": "images/art/moon-drawings/panacea.png",
+    "thumb": "images/art/moon-drawings/thumbs/panacea.png",
+    "w": 187,
+    "h": 193
+   },
+   {
+    "name": "Meditrina",
+    "full": "images/art/moon-drawings/meditrina.png",
+    "thumb": "images/art/moon-drawings/thumbs/meditrina.png",
+    "w": 133,
+    "h": 143
+   }
+  ]
+ },
+ {
+  "folder": "Moons of Cheimon",
+  "depth": 1,
+  "items": [
+   {
+    "name": "Hrimthurs",
+    "full": "images/art/moon-drawings/hrimthurs.png",
+    "thumb": "images/art/moon-drawings/thumbs/hrimthurs.png",
+    "w": 74,
+    "h": 97
+   },
+   {
+    "name": "Boreas",
+    "full": "images/art/moon-drawings/boreas.png",
+    "thumb": "images/art/moon-drawings/thumbs/boreas.png",
+    "w": 64,
+    "h": 70
+   },
+   {
+    "name": "Morozko",
+    "full": "images/art/moon-drawings/morozko.png",
+    "thumb": "images/art/moon-drawings/thumbs/morozko.png",
+    "w": 85,
+    "h": 125
+   },
+   {
+    "name": "Yukionna",
+    "full": "images/art/moon-drawings/yukionna.png",
+    "thumb": "images/art/moon-drawings/thumbs/yukionna.png",
+    "w": 28,
+    "h": 34
+   },
+   {
+    "name": "Chione",
+    "full": "images/art/moon-drawings/chione.png",
+    "thumb": "images/art/moon-drawings/thumbs/chione.png",
+    "w": 34,
+    "h": 33
+   },
+   {
+    "name": "Pinga",
+    "full": "images/art/moon-drawings/pinga.png",
+    "thumb": "images/art/moon-drawings/thumbs/pinga.png",
+    "w": 43,
+    "h": 49
+   },
+   {
+    "name": "Marzanna",
+    "full": "images/art/moon-drawings/marzanna.png",
+    "thumb": "images/art/moon-drawings/thumbs/marzanna.png",
+    "w": 49,
+    "h": 60
+   },
+   {
+    "name": "Tuonetar",
+    "full": "images/art/moon-drawings/tuonetar.png",
+    "thumb": "images/art/moon-drawings/thumbs/tuonetar.png",
+    "w": 42,
+    "h": 34
+   }
+  ]
+ },
+ {
+  "folder": "Moons of Bardha",
+  "depth": 1,
+  "items": [
+   {
+    "name": "Bolla",
+    "full": "images/art/moon-drawings/bolla.png",
+    "thumb": "images/art/moon-drawings/thumbs/bolla.png",
+    "w": 28,
+    "h": 37
+   },
+   {
+    "name": "Drangue",
+    "full": "images/art/moon-drawings/drangue.png",
+    "thumb": "images/art/moon-drawings/thumbs/drangue.png",
+    "w": 134,
+    "h": 153
+   },
+   {
+    "name": "Dielli",
+    "full": "images/art/moon-drawings/dielli.png",
+    "thumb": "images/art/moon-drawings/thumbs/dielli.png",
+    "w": 51,
+    "h": 61
+   },
+   {
+    "name": "Zana",
+    "full": "images/art/moon-drawings/zana.png",
+    "thumb": "images/art/moon-drawings/thumbs/zana.png",
+    "w": 79,
+    "h": 97
+   },
+   {
+    "name": "Hena",
+    "full": "images/art/moon-drawings/hena.png",
+    "thumb": "images/art/moon-drawings/thumbs/hena.png",
+    "w": 74,
+    "h": 72
+   }
+  ]
+ },
+ {
+  "folder": "Moons of Fatia",
+  "depth": 1,
+  "items": [
+   {
+    "name": "Urd",
+    "full": "images/art/moon-drawings/urd.png",
+    "thumb": "images/art/moon-drawings/thumbs/urd.png",
+    "w": 395,
+    "h": 488
+   },
+   {
+    "name": "Ker",
+    "full": "images/art/moon-drawings/ker.png",
+    "thumb": "images/art/moon-drawings/thumbs/ker.png",
+    "w": 590,
+    "h": 645
+   }
+  ]
+ },
+ {
+  "folder": "Moons of Perun",
+  "depth": 1,
+  "items": [
+   {
+    "name": "Volos",
+    "full": "images/art/moon-drawings/volos.png",
+    "thumb": "images/art/moon-drawings/thumbs/volos.png",
+    "w": 553,
+    "h": 592
+   }
+  ]
+ },
+ {
+  "folder": "Moons of Oya",
+  "depth": 1,
+  "items": [
+   {
+    "name": "Shango",
+    "full": "images/art/moon-drawings/shango.png",
+    "thumb": "images/art/moon-drawings/thumbs/shango.png",
+    "w": 167,
+    "h": 203
+   }
+  ]
+ },
+ {
+  "folder": "Moons of Asherah",
+  "depth": 1,
+  "items": [
+   {
+    "name": "Anat",
+    "full": "images/art/moon-drawings/anat.png",
+    "thumb": "images/art/moon-drawings/thumbs/anat.png",
+    "w": 797,
+    "h": 929
+   }
+  ]
+ },
+ {
+  "folder": "Moons of Deng",
+  "depth": 1,
+  "items": [
+   {
+    "name": "Garang",
+    "full": "images/art/moon-drawings/garang.png",
+    "thumb": "images/art/moon-drawings/thumbs/garang.png",
+    "w": 982,
+    "h": 1125
+   },
+   {
+    "name": "Abuk",
+    "full": "images/art/moon-drawings/abuk.png",
+    "thumb": "images/art/moon-drawings/thumbs/abuk.png",
+    "w": 1094,
+    "h": 1218
+   }
+  ]
+ },
+ {
+  "folder": "Moons of Sobek",
+  "depth": 1,
+  "items": [
+   {
+    "name": "Ticktock",
+    "full": "images/art/moon-drawings/ticktock.png",
+    "thumb": "images/art/moon-drawings/thumbs/ticktock.png",
+    "w": 218,
+    "h": 250
+   }
+  ]
+ },
+ {
+  "folder": "Moons of Ushas",
+  "depth": 1,
+  "items": [
+   {
+    "name": "Aruna",
+    "full": "images/art/moon-drawings/aruna.png",
+    "thumb": "images/art/moon-drawings/thumbs/aruna.png",
+    "w": 247,
+    "h": 325
+   }
+  ]
+ },
+ {
+  "folder": "Moons of Ostara",
+  "depth": 1,
+  "items": [
+   {
+    "name": "Leveret",
+    "full": "images/art/moon-drawings/leveret.png",
+    "thumb": "images/art/moon-drawings/thumbs/leveret.png",
+    "w": 299,
+    "h": 343
+   },
+   {
+    "name": "Crocus",
+    "full": "images/art/moon-drawings/crocus.png",
+    "thumb": "images/art/moon-drawings/thumbs/crocus.png",
+    "w": 128,
+    "h": 141
+   }
+  ]
+ },
+ {
+  "folder": "Moons of Eostre",
+  "depth": 1,
+  "items": [
+   {
+    "name": "Kolga",
+    "full": "images/art/moon-drawings/kolga.png",
+    "thumb": "images/art/moon-drawings/thumbs/kolga.png",
+    "w": 338,
+    "h": 332
+   },
+   {
+    "name": "Manannan",
+    "full": "images/art/moon-drawings/manannan.png",
+    "thumb": "images/art/moon-drawings/thumbs/manannan.png",
+    "w": 124,
+    "h": 131
+   },
+   {
+    "name": "Nehalennia",
+    "full": "images/art/moon-drawings/nehalennia.png",
+    "thumb": "images/art/moon-drawings/thumbs/nehalennia.png",
+    "w": 245,
+    "h": 300
+   }
+  ]
+ },
+ {
+  "folder": "Moons of Maia",
+  "depth": 1,
+  "items": [
+   {
+    "name": "Arcadia",
+    "full": "images/art/moon-drawings/arcadia.png",
+    "thumb": "images/art/moon-drawings/thumbs/arcadia.png",
+    "w": 453,
+    "h": 496
+   }
+  ]
+ },
+ {
+  "folder": "Moons of Strenua",
+  "depth": 1,
+  "items": [
+   {
+    "name": "Robur",
+    "full": "images/art/moon-drawings/robur.png",
+    "thumb": "images/art/moon-drawings/thumbs/robur.png",
+    "w": 104,
+    "h": 105
+   },
+   {
+    "name": "Honos",
+    "full": "images/art/moon-drawings/honos.png",
+    "thumb": "images/art/moon-drawings/thumbs/honos.png",
+    "w": 166,
+    "h": 202
+   },
+   {
+    "name": "Perseverantia",
+    "full": "images/art/moon-drawings/perseverantia.png",
+    "thumb": "images/art/moon-drawings/thumbs/perseverantia.png",
+    "w": 302,
+    "h": 291
+   }
+  ]
+ },
+ {
+  "folder": "Moons of Mabon",
+  "depth": 1,
+  "items": [
+   {
+    "name": "Modron",
+    "full": "images/art/moon-drawings/modron.png",
+    "thumb": "images/art/moon-drawings/thumbs/modron.png",
+    "w": 243,
+    "h": 158
+   },
+   {
+    "name": "Culhwch",
+    "full": "images/art/moon-drawings/culhwch.png",
+    "thumb": "images/art/moon-drawings/thumbs/culhwch.png",
+    "w": 324,
+    "h": 386
+   }
+  ]
+ },
+ {
+  "folder": "Moons of Berchta",
+  "depth": 1,
+  "items": [
+   {
+    "name": "Holle",
+    "full": "images/art/moon-drawings/holle.png",
+    "thumb": "images/art/moon-drawings/thumbs/holle.png",
+    "w": 997,
+    "h": 935
    }
   ]
  },

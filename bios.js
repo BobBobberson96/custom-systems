@@ -1878,7 +1878,7 @@ const BIOS = {
     "relationships": [
       "Dogoda (Star)",
       "Ursitoare (Fellow Planet)",
-      "Ticktock (Moon, Son)"
+      "Khonsu (Moon, Son)"
     ],
     "aliases": "Dogoda B",
     "trivia": [
@@ -2751,7 +2751,7 @@ const BIOS = {
       }
     ]
   },
-  "ticktock": {
+  "khonsu": {
     "gender": "Male (he/him)",
     "relationships": [
       "Sobek (Parent)"

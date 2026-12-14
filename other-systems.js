@@ -62,7 +62,7 @@ const OTHER_SYSTEMS = {
             members: [
               { body: "radha", children: [{ body: "ushas", children: ["aruna"] }] },
               "ursitoare",
-              { body: "dogoda", children: [{ body: "sobek", children: ["ticktock"] }] },
+              { body: "dogoda", children: [{ body: "sobek", children: ["khonsu"] }] },
             ],
           },
         ],

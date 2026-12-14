@@ -563,8 +563,8 @@ const MOONS = {
     },
     "description": "Abuk is the 9th moon from Deng."
   },
-  "ticktock": {
-    "name": "Ticktock",
+  "khonsu": {
+    "name": "Khonsu",
     "type": "Moon of Sobek",
     "radiusKm": 156.495,
     "tint": "#d7cdd9",
@@ -577,7 +577,7 @@ const MOONS = {
       "Surface temp.": "94.5 K (-178.61 °C)",
       "Aliases": "Sobek I"
     },
-    "description": "Ticktock is the only moon of Sobek."
+    "description": "Khonsu is the only moon of Sobek."
   },
   "aruna": {
     "name": "Aruna",
@@ -828,7 +828,7 @@ const MOON_CLASSES = {
   "anat": "Torrid Airless Microterra",
   "garang": "Torrid Airless Subterra",
   "abuk": "Torrid Airless Miniterra",
-  "ticktock": "Cold Dwarf Moon",
+  "khonsu": "Cold Dwarf Moon",
   "aruna": "Cold Dwarf Moon",
   "leveret": "Temperate Dwarf Moon",
   "crocus": "Temperate Dwarf Moon",

@@ -1743,9 +1743,9 @@ const ART = [
   "depth": 1,
   "items": [
    {
-    "name": "Ticktock",
-    "full": "images/art/moon-drawings/ticktock.png",
-    "thumb": "images/art/moon-drawings/thumbs/ticktock.png",
+    "name": "Khonsu",
+    "full": "images/art/moon-drawings/khonsu.png",
+    "thumb": "images/art/moon-drawings/thumbs/khonsu.png",
     "w": 218,
     "h": 250
    }

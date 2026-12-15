@@ -819,7 +819,7 @@ const DIALOGUES = [
       { speaker: "Ullr", text: "Oh really? Want me to say more?", pose: "ullr-3" },
       { speaker: "Rhea", text: "Please don’t", pose: "rhea-1" },
       { speaker: "Ullr", text: "SKIBIDI RIZZLER OHIO GYATT FANU-", pose: "ullr-12", box: "angry" },
-      { speaker: "Tethys", text: "BRO SHUT UP.", box: "angry" },
+      { speaker: "Tethys", text: "BRO SHUT UP.", pose: "tethys-1", box: "angry" },
       { speaker: "Ullr", text: "….", pose: "ullr-8", speed: 0.15 },
       { speaker: "Ullr", text: "I’m cringing from saying that now.", pose: "ullr-8" },
       { speaker: "Dione", text: "Exactly. Point Proven.", pose: "dione-1" },

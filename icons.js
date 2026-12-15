@@ -22,22 +22,11 @@ let svgUid = 0;
 
 function iconMarkup(id, body) {
   const f = FEATURES[id] || {};
-  if (!body.image) {
-    // the moons from moons.js have no Universe Sandbox render: a plain shaded sphere in the drawing's colour
-    const u = ++svgUid;
-    return `<svg viewBox="-60 -60 120 120" aria-hidden="true"><defs>
-      <radialGradient id="sphere${u}" cx="0.35" cy="0.3" r="0.8">
-        <stop offset="0" stop-color="#fff" stop-opacity="0.45"/>
-        <stop offset="0.35" stop-color="${body.tint}"/>
-        <stop offset="1" stop-color="#000" stop-opacity="0.55"/>
-      </radialGradient></defs>
-      <circle r="34" fill="${body.tint}"/><circle r="34" fill="url(#sphere${u})"/></svg>`;
-  }
-  if (!f.ring && !f.tail && !f.overlay) {
+  if (body.image && !f.ring && !f.tail && !f.overlay) {
     return `<img src="${body.image}" alt="" draggable="false">`;
   }
   const u = ++svgUid;
-  let back = "", front = "", tail = "";
+  let back = "", front = "", tail = "", defs = "";
   if (f.ring) {
     const { tilt = 0, rx = 55, ry = 15, color = "#777", width = 3, front: frontColor } = f.ring;
     back = `<g transform="rotate(${tilt})"><path d="M ${-rx} 0 A ${rx} ${ry} 0 0 1 ${rx} 0"
@@ -54,8 +43,20 @@ function iconMarkup(id, body) {
       <g transform="rotate(${angle})"><path d="M 0 -26 Q ${length * 0.45} -22 ${length} -5
         L ${length} 5 Q ${length * 0.45} 22 0 26 Z" fill="url(#tail${u})"/></g>`;
   }
+  let core;
+  if (body.image) {
+    core = `<image href="${body.image}" x="-34" y="-34" width="68" height="68"/>`;
+  } else {
+    // the objects from moons.js and asteroids.js have no Universe Sandbox render: a plain shaded sphere in the
+    // drawing's colour
+    defs = `<defs><radialGradient id="sphere${u}" cx="0.35" cy="0.3" r="0.8">
+        <stop offset="0" stop-color="#fff" stop-opacity="0.45"/>
+        <stop offset="0.35" stop-color="${body.tint}"/>
+        <stop offset="1" stop-color="#000" stop-opacity="0.55"/>
+      </radialGradient></defs>`;
+    core = `<circle r="34" fill="${body.tint}"/><circle r="34" fill="url(#sphere${u})"/>`;
+  }
   const overlay = f.overlay ? OVERLAYS[f.overlay](u) : "";
-  return `<svg viewBox="-60 -60 120 120" aria-hidden="true">${tail}${back}
-    <image href="${body.image}" x="-34" y="-34" width="68" height="68"/>${overlay}${front}</svg>`;
+  return `<svg viewBox="-60 -60 120 120" aria-hidden="true">${defs}${tail}${back}${core}${overlay}${front}</svg>`;
 }
 

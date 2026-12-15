@@ -2942,5 +2942,166 @@ const BIOS = {
         "details": []
       }
     ]
+  },
+  "massa": {
+    "gender": "Female (she/her)",
+    "relationships": [
+      "Hundun (Moon, Child)"
+    ],
+    "trivia": [
+      {
+        "text": "She is a metal asteroid, the bare iron core of a shattered protoplanet",
+        "details": []
+      },
+      {
+        "text": "She is named after the Latin word for a lump or mass",
+        "details": []
+      }
+    ]
+  },
+  "hundun": {
+    "gender": "Male (he/him)",
+    "relationships": [
+      "Massa (Parent)"
+    ],
+    "trivia": [
+      {
+        "text": "He is named after the faceless being of primordial chaos in Chinese myth",
+        "details": []
+      }
+    ]
+  },
+  "embera": {
+    "gender": "Female (she/her)",
+    "trivia": [
+      {
+        "text": "She was hit by another rock not long ago and is still molten from the impact",
+        "details": []
+      },
+      {
+        "text": "Her name is a pun on \"ember\"",
+        "details": []
+      }
+    ]
+  },
+  "redrum": {
+    "gender": "Male (he/him)",
+    "trivia": [
+      {
+        "text": "He is stained blood-red",
+        "details": []
+      },
+      {
+        "text": "His name is \"murder\" spelled backwards",
+        "details": []
+      }
+    ]
+  },
+  "ferrari": {
+    "gender": "Female (she/her)",
+    "trivia": [
+      {
+        "text": "She is the fastest spinner in the system, turning once every 90 seconds",
+        "details": []
+      },
+      {
+        "text": "She is named after the Italian racing car",
+        "details": []
+      }
+    ]
+  },
+  "coaltrane": {
+    "gender": "Male (he/him)",
+    "trivia": [
+      {
+        "text": "He is the darkest object in the system",
+        "details": []
+      },
+      {
+        "text": "His name is a pun on coal and the jazz saxophonist John Coltrane",
+        "details": []
+      }
+    ]
+  },
+  "luminara": {
+    "gender": "Female (she/her)",
+    "trivia": [
+      {
+        "text": "She is a ringed asteroid",
+        "details": []
+      },
+      {
+        "text": "Her name is a pun on \"luminous\"",
+        "details": []
+      }
+    ]
+  },
+  "glinta": {
+    "gender": "Female (she/her)",
+    "trivia": [
+      {
+        "text": "She is covered in fresh ice like a mirror, the brightest object in the outer belt",
+        "details": []
+      },
+      {
+        "text": "Her name is a pun on \"glint\"",
+        "details": []
+      }
+    ]
+  },
+  "pudicitia": {
+    "gender": "Female (she/her)",
+    "relationships": [
+      "Steamium, Ebisu (Moons, Children)"
+    ],
+    "trivia": [
+      {
+        "text": "She is a triple asteroid: two small moons circle her",
+        "details": []
+      },
+      {
+        "text": "She is named after the Roman goddess of modesty",
+        "details": []
+      }
+    ]
+  },
+  "steamium": {
+    "gender": "Male (he/him)",
+    "relationships": [
+      "Ebisu (Sibling, Fellow moon)",
+      "Pudicitia (Parent)"
+    ],
+    "trivia": [
+      {
+        "text": "His name is a pun on \"steam\"",
+        "details": []
+      }
+    ]
+  },
+  "ebisu": {
+    "gender": "Male (he/him)",
+    "relationships": [
+      "Steamium (Sibling, Fellow moon)",
+      "Pudicitia (Parent)"
+    ],
+    "trivia": [
+      {
+        "text": "He is named after the Japanese god of fishermen and good luck",
+        "details": []
+      }
+    ]
+  },
+  "xiwangmu": {
+    "gender": "Female (she/her)",
+    "trivia": [
+      {
+        "text": "She is a ringed asteroid",
+        "details": []
+      },
+      {
+        "text": "She is named after the Queen Mother of the West, a Chinese goddess",
+        "details": []
+      }
+    ]
   }
 };

@@ -51,6 +51,9 @@ const FEATURES = {
   renenet: { ring: { tilt: -15, rx: 54, ry: 13, color: "#bdbdbd" } },
   hippolyta: { ring: { tilt: 20, rx: 58, ry: 14, color: "#3c3c3c", width: 3.5 } },
   hylonome: { ring: { tilt: 20, rx: 56, ry: 13, color: "#5c5c5c", width: 3.5 } },
+  // the drawn asteroids (asteroids.js): their rings slope about 7° down to the right
+  luminara: { ring: { tilt: 7, rx: 58, ry: 10, color: "#8d8d96", width: 3 } },
+  xiwangmu: { ring: { tilt: 7, rx: 58, ry: 9, color: "#8d8d96", width: 2.5 } },
   aestuan: { tail: { angle: -55, length: 110, color: "#e9cf9f" } },
   "comet-ashley": { tail: { angle: -8, length: 230, color: "#e6e6e6" } },
   "janets-comet": { tail: { angle: 8, length: 230, color: "#f2f2f2" } },
@@ -75,7 +78,10 @@ const SYSTEM = [
       "akna",
       {
         group: "asteroid-belt", label: "Asteroid belt", style: "belt",
-        members: ["athos", "ala", "asase-yaa", "nomhoyi", "geb"],
+        members: [
+          "coaltrane", "athos", "redrum", "ala", "asase-yaa", "nomhoyi", "ferrari", "geb", "embera",
+          { body: "massa", children: ["hundun"] },
+        ],
       },
       {
         body: "ocasta",
@@ -92,7 +98,10 @@ const SYSTEM = [
         ],
       },
       { group: "centaurs", label: "Centaurs", style: "cluster", members: ["hippolyta", "hylonome"] },
-      { group: "outer-belt", label: "Outer belt", style: "belt", members: ["hastur"] },
+      {
+        group: "outer-belt", label: "Outer belt", style: "belt",
+        members: [{ body: "pudicitia", children: ["steamium", "ebisu"] }, "glinta", "luminara", "hastur", "xiwangmu"],
+      },
       { body: "cheimon", children: ["hrimthurs", "boreas", "ullr", "morozko", "yukionna", "chione", "pinga", "marzanna", "tuonetar"] },
       {
         group: "dwarves-and-comets", label: "Dwarves and comets", style: "arrow",

@@ -9,6 +9,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Ocasta",
       "Classification": "Cold Dwarf Moon",
+      "Radius": "20.765 km",
       "Diameter": "41.53 km",
       "Position": "2nd from Ocasta",
       "Composition": "Silicate, Iron",
@@ -25,6 +26,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Ocasta",
       "Classification": "Cold Asteroid",
+      "Radius": "41.64 km",
       "Diameter": "83.28 km",
       "Position": "8th from Ocasta",
       "Composition": "Silicate, Iron",
@@ -40,6 +42,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Ocasta",
       "Classification": "Cold Dwarf Moon",
+      "Radius": "22.565 km",
       "Diameter": "45.13 km",
       "Position": "10th from Ocasta",
       "Composition": "Silicate, Iron",
@@ -56,6 +59,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Ocasta",
       "Classification": "Cold Dwarf Moon",
+      "Radius": "30.74 km",
       "Diameter": "61.48 km",
       "Position": "16th from Ocasta",
       "Composition": "Silicate, Iron",
@@ -72,6 +76,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Ocasta",
       "Classification": "Cold Dwarf Moon",
+      "Radius": "33.37 km",
       "Diameter": "66.74 km",
       "Position": "21st from Ocasta",
       "Composition": "Silicate, Iron",
@@ -88,6 +93,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Ocasta",
       "Classification": "Cold Dwarf Moon",
+      "Radius": "20.09 km",
       "Diameter": "40.18 km",
       "Position": "22nd from Ocasta",
       "Composition": "Silicate, Iron",
@@ -104,6 +110,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Ocasta",
       "Classification": "Cold Dwarf Moon",
+      "Radius": "18.41 km",
       "Diameter": "36.82 km",
       "Position": "23rd from Ocasta",
       "Composition": "Silicate, Iron",
@@ -120,6 +127,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Patecatl",
       "Classification": "Cold Dwarf Moon",
+      "Radius": "7.48 km",
       "Diameter": "14.96 km",
       "Position": "2nd from Patecatl",
       "Composition": "Silicate, Iron",
@@ -136,6 +144,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Patecatl",
       "Classification": "Cold Dwarf Moon",
+      "Radius": "48.89 km",
       "Diameter": "97.78 km",
       "Position": "6th from Patecatl",
       "Composition": "Silicate, Iron",
@@ -152,6 +161,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Patecatl",
       "Classification": "Cold Dwarf Moon",
+      "Radius": "23.41 km",
       "Diameter": "46.82 km",
       "Position": "9th from Patecatl",
       "Composition": "Silicate, Iron",
@@ -168,6 +178,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Patecatl",
       "Classification": "Cold Dwarf Moon",
+      "Radius": "20.7 km",
       "Diameter": "41.4 km",
       "Position": "12th from Patecatl",
       "Composition": "Silicate, Iron",
@@ -183,6 +194,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Patecatl",
       "Classification": "Cold Dwarf Moon",
+      "Radius": "11.475 km",
       "Diameter": "22.95 km",
       "Position": "13th from Patecatl",
       "Composition": "Silicate, Iron",
@@ -199,6 +211,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Ixtlilton",
       "Classification": "Cold Dwarf Moon",
+      "Radius": "9.405 km",
       "Diameter": "18.81 km",
       "Position": "7th from Ixtlilton",
       "Composition": "Silicate, Iron",
@@ -215,6 +228,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Ixtlilton",
       "Classification": "Cold Dwarf Moon",
+      "Radius": "39.61 km",
       "Diameter": "79.22 km",
       "Position": "8th from Ixtlilton",
       "Composition": "Silicate, Iron",
@@ -231,6 +245,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Ixtlilton",
       "Classification": "Cold Dwarf Moon",
+      "Radius": "37.51 km",
       "Diameter": "75.02 km",
       "Position": "9th from Ixtlilton",
       "Composition": "Silicate, Iron",
@@ -247,6 +262,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Cheimon",
       "Classification": "Frigid Dwarf Moon",
+      "Radius": "18.755 km",
       "Diameter": "37.51 km",
       "Position": "Closest to Cheimon",
       "Composition": "Silicate, Iron",
@@ -262,6 +278,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Cheimon",
       "Classification": "Frigid Dwarf Moon",
+      "Radius": "11.255 km",
       "Diameter": "22.51 km",
       "Position": "2nd from Cheimon",
       "Composition": "Silicate, Iron",
@@ -278,6 +295,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Cheimon",
       "Classification": "Frigid Dwarf Moon",
+      "Radius": "23.865 km",
       "Diameter": "47.73 km",
       "Position": "4th from Cheimon",
       "Composition": "Silicate, Iron",
@@ -294,6 +312,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Cheimon",
       "Classification": "Frigid Dwarf Moon",
+      "Radius": "4.89 km",
       "Diameter": "9.78 km",
       "Position": "5th from Cheimon",
       "Composition": "Silicate, Iron",
@@ -310,6 +329,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Cheimon",
       "Classification": "Frigid Dwarf Moon",
+      "Radius": "3.89 km",
       "Diameter": "7.78 km",
       "Position": "6th from Cheimon",
       "Composition": "Silicate, Iron",
@@ -326,6 +346,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Cheimon",
       "Classification": "Frigid Dwarf Moon",
+      "Radius": "6.01 km",
       "Diameter": "12.02 km",
       "Position": "7th from Cheimon",
       "Composition": "Silicate, Iron",
@@ -342,6 +363,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Cheimon",
       "Classification": "Frigid Dwarf Moon",
+      "Radius": "8.62 km",
       "Diameter": "17.24 km",
       "Position": "8th from Cheimon",
       "Composition": "Silicate, Iron",
@@ -358,6 +380,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Cheimon",
       "Classification": "Frigid Dwarf Moon",
+      "Radius": "3.195 km",
       "Diameter": "6.39 km",
       "Position": "9th from Cheimon",
       "Composition": "Silicate, Iron",
@@ -374,6 +397,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Bardha",
       "Classification": "Temperate Dwarf Moon",
+      "Radius": "4.86 km",
       "Diameter": "9.72 km",
       "Position": "Closest moon to Bardha",
       "Composition": "Silicate, Iron",
@@ -390,6 +414,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Bardha",
       "Classification": "Temperate Dwarf Moon",
+      "Radius": "45.38 km",
       "Diameter": "90.76 km",
       "Position": "2nd from Bardha",
       "Composition": "Silicate, Iron",
@@ -406,6 +431,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Bardha",
       "Classification": "Temperate Dwarf Moon",
+      "Radius": "10.505 km",
       "Diameter": "21.01 km",
       "Position": "3rd from Bardha",
       "Composition": "Silicate, Iron",
@@ -422,6 +448,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Bardha",
       "Classification": "Temperate Dwarf Moon",
+      "Radius": "31.7 km",
       "Diameter": "63.4 km",
       "Position": "4th from Bardha",
       "Composition": "Silicate, Iron",
@@ -438,6 +465,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Bardha",
       "Classification": "Temperate Dwarf Moon",
+      "Radius": "6.195 km",
       "Diameter": "12.39 km",
       "Position": "5th from Bardha",
       "Composition": "Silicate, Iron",
@@ -454,6 +482,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Fatia",
       "Classification": "Cool Airless Miniterra",
+      "Radius": "1448.06 km",
       "Diameter": "2896.11 km",
       "Position": "13th moon from Fatia",
       "Mass": "4.08 × 10²² kg (0.55622 lunar masses)",
@@ -471,6 +500,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Fatia",
       "Classification": "Cool Airless Subterra",
+      "Radius": "2148.24 km",
       "Diameter": "4296.47 km",
       "Position": "16th moon from Fatia",
       "Mass": "1.33 × 10²³ kg (1.8132 lunar masses)",
@@ -488,6 +518,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Perun",
       "Classification": "Cool Airless Miniterra",
+      "Radius": "1798.48 km",
       "Diameter": "3596.97 km",
       "Position": "10th moon from Perun",
       "Mass": "7.81 × 10²² kg (1.064 lunar masses)",
@@ -505,6 +536,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Oya",
       "Classification": "Hot Dwarf Moon",
+      "Radius": "165.115 km",
       "Diameter": "330.23 km",
       "Position": "Only moon of Oya",
       "Composition": "Silicate, Iron",
@@ -521,6 +553,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Asherah",
       "Classification": "Torrid Airless Microterra",
+      "Radius": "790 km",
       "Diameter": "1580 km",
       "Position": "Only moon of Asherah",
       "Mass": "6.60 × 10²¹ kg (0.089954 lunar masses)",
@@ -538,6 +571,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Deng",
       "Classification": "Torrid Airless Subterra",
+      "Radius": "2245.89 km",
       "Diameter": "4491.79 km",
       "Position": "Closest moon of Deng",
       "Mass": "1.53 × 10²³ kg (2.0782 lunar masses)",
@@ -551,10 +585,11 @@ const MOONS = {
     "name": "Abuk",
     "type": "Moon of Deng",
     "radiusKm": 1650.0,
-    "tint": "#e68551",
+    "tint": "#e78551",
     "stats": {
       "Orbits": "Deng",
       "Classification": "Torrid Airless Miniterra",
+      "Radius": "1650 km",
       "Diameter": "3300 km",
       "Position": "9th moon from Deng",
       "Mass": "6.02 × 10²² kg (0.81959 lunar masses)",
@@ -571,6 +606,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Sobek",
       "Classification": "Cold Dwarf Moon",
+      "Radius": "156.495 km",
       "Diameter": "312.99 km",
       "Position": "Only moon of Sobek",
       "Composition": "Silicate, Iron",
@@ -587,6 +623,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Ushas",
       "Classification": "Cold Dwarf Moon",
+      "Radius": "102.405 km",
       "Diameter": "204.81 km",
       "Position": "Only moon of Ushas",
       "Composition": "Silicate, Iron",
@@ -603,6 +640,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Ostara",
       "Classification": "Temperate Dwarf Moon",
+      "Radius": "46.115 km",
       "Diameter": "92.23 km",
       "Position": "Closest moon of Ostara",
       "Composition": "Silicate, Iron",
@@ -619,6 +657,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Ostara",
       "Classification": "Temperate Dwarf Moon",
+      "Radius": "6.195 km",
       "Diameter": "12.39 km",
       "Position": "Furthest moon of Ostara",
       "Composition": "Silicate, Iron",
@@ -635,6 +674,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Eostre",
       "Classification": "Temperate Dwarf Moon",
+      "Radius": "32.815 km",
       "Diameter": "65.63 km",
       "Position": "Closest moon of Eostre",
       "Composition": "Silicate, Iron",
@@ -651,6 +691,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Eostre",
       "Classification": "Temperate Dwarf Moon",
+      "Radius": "4.49 km",
       "Diameter": "8.98 km",
       "Position": "2nd from Eostre",
       "Composition": "Silicate, Iron",
@@ -667,6 +708,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Eostre",
       "Classification": "Temperate Dwarf Moon",
+      "Radius": "30.21 km",
       "Diameter": "60.42 km",
       "Position": "3rd from Eostre",
       "Composition": "Silicate, Iron",
@@ -683,6 +725,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Maia",
       "Classification": "Temperate Airless Miniterra",
+      "Radius": "1700 km",
       "Diameter": "3400 km",
       "Position": "Only moon of Maia",
       "Mass": "6.58 × 10²² kg (0.89637 lunar masses)",
@@ -700,6 +743,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Strenua",
       "Classification": "Cool Dwarf Moon",
+      "Radius": "6.105 km",
       "Diameter": "12.21 km",
       "Position": "Closest moon of Strenua",
       "Composition": "Silicate, Iron",
@@ -716,6 +760,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Strenua",
       "Classification": "Cool Dwarf Moon",
+      "Radius": "24.52 km",
       "Diameter": "49.04 km",
       "Position": "3rd moon from Strenua",
       "Composition": "Silicate, Iron",
@@ -732,6 +777,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Strenua",
       "Classification": "Cool Dwarf Moon",
+      "Radius": "32.23 km",
       "Diameter": "64.46 km",
       "Position": "6th moon from Strenua",
       "Composition": "Silicate, Iron",
@@ -748,6 +794,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Mabon",
       "Classification": "Cool Dwarf Moon",
+      "Radius": "13.67 km",
       "Diameter": "27.34 km",
       "Position": "Closest moon of Mabon",
       "Composition": "Silicate, Iron",
@@ -764,6 +811,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Mabon",
       "Classification": "Cool Dwarf Moon",
+      "Radius": "4.395 km",
       "Diameter": "8.79 km",
       "Position": "Furthest Moon from Mabon",
       "Composition": "Silicate, Iron",
@@ -780,6 +828,7 @@ const MOONS = {
     "stats": {
       "Orbits": "Berchta",
       "Classification": "Cold Airless Miniterra",
+      "Radius": "1550 km",
       "Diameter": "3100 km",
       "Position": "3rd moon of Berchta",
       "Mass": "4.99 × 10²² kg (0.67942 lunar masses)",

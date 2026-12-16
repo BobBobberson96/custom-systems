@@ -34,6 +34,7 @@ BODIES.gilean = {
   stats: {
     "Class": "Neutron star",
     "Radius": "10 km",
+    "Diameter": "20 km",
     "Color": "#effffe",
   },
   description:

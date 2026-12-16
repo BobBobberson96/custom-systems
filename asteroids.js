@@ -6,6 +6,7 @@ const ASTEROIDS = {
     "type": "Asteroid",
     "radiusKm": 90.0,
     "tint": "#cdcdc6",
+    "image": "images/massa.png",
     "stats": {
       "Orbits": "Aurvandill",
       "Semi-major axis": "3.97 AU (594 million km)",

@@ -238,6 +238,7 @@ const MOONS = {
     "type": "Moon of Ixtlilton",
     "radiusKm": 39.61,
     "tint": "#c0c0c0",
+    "image": "images/panacea.png",
     "stats": {
       "Orbits": "Ixtlilton",
       "Classification": "Cold Dwarf Moon",

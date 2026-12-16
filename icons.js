@@ -47,7 +47,7 @@ function iconMarkup(id, body) {
   if (body.image) {
     core = `<image href="${body.image}" x="-34" y="-34" width="68" height="68"/>`;
   } else {
-    // the objects from moons.js and asteroids.js have no Universe Sandbox render: a plain shaded sphere in the
+    // no Universe Sandbox render yet (tools/import_renders.py lists them): a plain shaded sphere in the
     // drawing's colour
     defs = `<defs><radialGradient id="sphere${u}" cx="0.35" cy="0.3" r="0.8">
         <stop offset="0" stop-color="#fff" stop-opacity="0.45"/>

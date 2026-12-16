@@ -6,6 +6,7 @@ const MOONS = {
     "type": "Moon of Ocasta",
     "radiusKm": 20.765,
     "tint": "#9d9d99",
+    "image": "images/satet.png",
     "stats": {
       "Orbits": "Ocasta",
       "Classification": "Cold Dwarf Moon",
@@ -23,6 +24,7 @@ const MOONS = {
     "type": "Moon of Ocasta",
     "radiusKm": 41.64,
     "tint": "#d8e0de",
+    "image": "images/maui.png",
     "stats": {
       "Orbits": "Ocasta",
       "Classification": "Cold Asteroid",
@@ -39,6 +41,7 @@ const MOONS = {
     "type": "Moon of Ocasta",
     "radiusKm": 22.565,
     "tint": "#9a9a96",
+    "image": "images/tawhaki.png",
     "stats": {
       "Orbits": "Ocasta",
       "Classification": "Cold Dwarf Moon",
@@ -56,6 +59,7 @@ const MOONS = {
     "type": "Moon of Ocasta",
     "radiusKm": 30.74,
     "tint": "#88887e",
+    "image": "images/kapo.png",
     "stats": {
       "Orbits": "Ocasta",
       "Classification": "Cold Dwarf Moon",
@@ -73,6 +77,7 @@ const MOONS = {
     "type": "Moon of Ocasta",
     "radiusKm": 33.37,
     "tint": "#999995",
+    "image": "images/nekhbet.png",
     "stats": {
       "Orbits": "Ocasta",
       "Classification": "Cold Dwarf Moon",
@@ -90,6 +95,7 @@ const MOONS = {
     "type": "Moon of Ocasta",
     "radiusKm": 20.09,
     "tint": "#d5dcda",
+    "image": "images/mafdet.png",
     "stats": {
       "Orbits": "Ocasta",
       "Classification": "Cold Dwarf Moon",
@@ -107,6 +113,7 @@ const MOONS = {
     "type": "Moon of Ocasta",
     "radiusKm": 18.41,
     "tint": "#87877e",
+    "image": "images/lilinoe.png",
     "stats": {
       "Orbits": "Ocasta",
       "Classification": "Cold Dwarf Moon",
@@ -124,6 +131,7 @@ const MOONS = {
     "type": "Moon of Patecatl",
     "radiusKm": 7.48,
     "tint": "#92928e",
+    "image": "images/mayahuel.png",
     "stats": {
       "Orbits": "Patecatl",
       "Classification": "Cold Dwarf Moon",
@@ -141,6 +149,7 @@ const MOONS = {
     "type": "Moon of Patecatl",
     "radiusKm": 48.89,
     "tint": "#bebebe",
+    "image": "images/itzamna.png",
     "stats": {
       "Orbits": "Patecatl",
       "Classification": "Cold Dwarf Moon",
@@ -158,6 +167,7 @@ const MOONS = {
     "type": "Moon of Patecatl",
     "radiusKm": 23.41,
     "tint": "#666c6c",
+    "image": "images/supay.png",
     "stats": {
       "Orbits": "Patecatl",
       "Classification": "Cold Dwarf Moon",
@@ -175,6 +185,7 @@ const MOONS = {
     "type": "Moon of Patecatl",
     "radiusKm": 20.7,
     "tint": "#c0c1bd",
+    "image": "images/ixchel.png",
     "stats": {
       "Orbits": "Patecatl",
       "Classification": "Cold Dwarf Moon",
@@ -191,6 +202,7 @@ const MOONS = {
     "type": "Moon of Patecatl",
     "radiusKm": 11.475,
     "tint": "#a0a29b",
+    "image": "images/xochiquetzal.png",
     "stats": {
       "Orbits": "Patecatl",
       "Classification": "Cold Dwarf Moon",
@@ -208,6 +220,7 @@ const MOONS = {
     "type": "Moon of Ixtlilton",
     "radiusKm": 9.405,
     "tint": "#949494",
+    "image": "images/gula.png",
     "stats": {
       "Orbits": "Ixtlilton",
       "Classification": "Cold Dwarf Moon",
@@ -242,6 +255,7 @@ const MOONS = {
     "type": "Moon of Ixtlilton",
     "radiusKm": 37.51,
     "tint": "#a4a595",
+    "image": "images/meditrina.png",
     "stats": {
       "Orbits": "Ixtlilton",
       "Classification": "Cold Dwarf Moon",
@@ -259,6 +273,7 @@ const MOONS = {
     "type": "Moon of Cheimon",
     "radiusKm": 18.755,
     "tint": "#c1c1c1",
+    "image": "images/hrimthurs.png",
     "stats": {
       "Orbits": "Cheimon",
       "Classification": "Frigid Dwarf Moon",
@@ -275,6 +290,7 @@ const MOONS = {
     "type": "Moon of Cheimon",
     "radiusKm": 11.255,
     "tint": "#b0b0a7",
+    "image": "images/boreas.png",
     "stats": {
       "Orbits": "Cheimon",
       "Classification": "Frigid Dwarf Moon",
@@ -292,6 +308,7 @@ const MOONS = {
     "type": "Moon of Cheimon",
     "radiusKm": 23.865,
     "tint": "#c0c0c0",
+    "image": "images/morozko.png",
     "stats": {
       "Orbits": "Cheimon",
       "Classification": "Frigid Dwarf Moon",
@@ -309,6 +326,7 @@ const MOONS = {
     "type": "Moon of Cheimon",
     "radiusKm": 4.89,
     "tint": "#c1c1c1",
+    "image": "images/yukionna.png",
     "stats": {
       "Orbits": "Cheimon",
       "Classification": "Frigid Dwarf Moon",
@@ -326,6 +344,7 @@ const MOONS = {
     "type": "Moon of Cheimon",
     "radiusKm": 3.89,
     "tint": "#c1c1c1",
+    "image": "images/chione.png",
     "stats": {
       "Orbits": "Cheimon",
       "Classification": "Frigid Dwarf Moon",
@@ -343,6 +362,7 @@ const MOONS = {
     "type": "Moon of Cheimon",
     "radiusKm": 6.01,
     "tint": "#bfbfbf",
+    "image": "images/pinga.png",
     "stats": {
       "Orbits": "Cheimon",
       "Classification": "Frigid Dwarf Moon",
@@ -360,6 +380,7 @@ const MOONS = {
     "type": "Moon of Cheimon",
     "radiusKm": 8.62,
     "tint": "#bbbbbb",
+    "image": "images/marzanna.png",
     "stats": {
       "Orbits": "Cheimon",
       "Classification": "Frigid Dwarf Moon",
@@ -377,6 +398,7 @@ const MOONS = {
     "type": "Moon of Cheimon",
     "radiusKm": 3.195,
     "tint": "#bababa",
+    "image": "images/tuonetar.png",
     "stats": {
       "Orbits": "Cheimon",
       "Classification": "Frigid Dwarf Moon",
@@ -394,6 +416,7 @@ const MOONS = {
     "type": "Moon of Bardha",
     "radiusKm": 4.86,
     "tint": "#9e9b9b",
+    "image": "images/bolla.png",
     "stats": {
       "Orbits": "Bardha",
       "Classification": "Temperate Dwarf Moon",
@@ -411,6 +434,7 @@ const MOONS = {
     "type": "Moon of Bardha",
     "radiusKm": 45.38,
     "tint": "#b7b0a0",
+    "image": "images/drangue.png",
     "stats": {
       "Orbits": "Bardha",
       "Classification": "Temperate Dwarf Moon",
@@ -428,6 +452,7 @@ const MOONS = {
     "type": "Moon of Bardha",
     "radiusKm": 10.505,
     "tint": "#9e9b9b",
+    "image": "images/dielli.png",
     "stats": {
       "Orbits": "Bardha",
       "Classification": "Temperate Dwarf Moon",
@@ -445,6 +470,7 @@ const MOONS = {
     "type": "Moon of Bardha",
     "radiusKm": 31.7,
     "tint": "#9e9b9b",
+    "image": "images/zana.png",
     "stats": {
       "Orbits": "Bardha",
       "Classification": "Temperate Dwarf Moon",
@@ -462,6 +488,7 @@ const MOONS = {
     "type": "Moon of Bardha",
     "radiusKm": 6.195,
     "tint": "#b8b0a1",
+    "image": "images/hena.png",
     "stats": {
       "Orbits": "Bardha",
       "Classification": "Temperate Dwarf Moon",
@@ -479,6 +506,7 @@ const MOONS = {
     "type": "Moon of Fatia",
     "radiusKm": 1448.055,
     "tint": "#b2b2b2",
+    "image": "images/urd.png",
     "stats": {
       "Orbits": "Fatia",
       "Classification": "Cool Airless Miniterra",
@@ -497,6 +525,7 @@ const MOONS = {
     "type": "Moon of Fatia",
     "radiusKm": 2148.235,
     "tint": "#939373",
+    "image": "images/ker.png",
     "stats": {
       "Orbits": "Fatia",
       "Classification": "Cool Airless Subterra",
@@ -515,6 +544,7 @@ const MOONS = {
     "type": "Moon of Perun",
     "radiusKm": 1798.485,
     "tint": "#c4ab99",
+    "image": "images/volos.png",
     "stats": {
       "Orbits": "Perun",
       "Classification": "Cool Airless Miniterra",
@@ -533,6 +563,7 @@ const MOONS = {
     "type": "Moon of Oya",
     "radiusKm": 165.115,
     "tint": "#caccb8",
+    "image": "images/shango.png",
     "stats": {
       "Orbits": "Oya",
       "Classification": "Hot Dwarf Moon",
@@ -550,6 +581,7 @@ const MOONS = {
     "type": "Moon of Asherah",
     "radiusKm": 790.0,
     "tint": "#f38d49",
+    "image": "images/anat.png",
     "stats": {
       "Orbits": "Asherah",
       "Classification": "Torrid Airless Microterra",
@@ -568,6 +600,7 @@ const MOONS = {
     "type": "Moon of Deng",
     "radiusKm": 2245.895,
     "tint": "#e3ac58",
+    "image": "images/garang.png",
     "stats": {
       "Orbits": "Deng",
       "Classification": "Torrid Airless Subterra",
@@ -586,6 +619,7 @@ const MOONS = {
     "type": "Moon of Deng",
     "radiusKm": 1650.0,
     "tint": "#e78551",
+    "image": "images/abuk.png",
     "stats": {
       "Orbits": "Deng",
       "Classification": "Torrid Airless Miniterra",
@@ -603,6 +637,7 @@ const MOONS = {
     "type": "Moon of Sobek",
     "radiusKm": 156.495,
     "tint": "#d7cdd9",
+    "image": "images/khonsu.png",
     "stats": {
       "Orbits": "Sobek",
       "Classification": "Cold Dwarf Moon",
@@ -620,6 +655,7 @@ const MOONS = {
     "type": "Moon of Ushas",
     "radiusKm": 102.405,
     "tint": "#d6cbcf",
+    "image": "images/aruna.png",
     "stats": {
       "Orbits": "Ushas",
       "Classification": "Cold Dwarf Moon",
@@ -637,6 +673,7 @@ const MOONS = {
     "type": "Moon of Ostara",
     "radiusKm": 46.115,
     "tint": "#c1c1c1",
+    "image": "images/leveret.png",
     "stats": {
       "Orbits": "Ostara",
       "Classification": "Temperate Dwarf Moon",
@@ -654,6 +691,7 @@ const MOONS = {
     "type": "Moon of Ostara",
     "radiusKm": 6.195,
     "tint": "#a6a6a6",
+    "image": "images/crocus.png",
     "stats": {
       "Orbits": "Ostara",
       "Classification": "Temperate Dwarf Moon",
@@ -671,6 +709,7 @@ const MOONS = {
     "type": "Moon of Eostre",
     "radiusKm": 32.815,
     "tint": "#cac9b6",
+    "image": "images/kolga.png",
     "stats": {
       "Orbits": "Eostre",
       "Classification": "Temperate Dwarf Moon",
@@ -688,6 +727,7 @@ const MOONS = {
     "type": "Moon of Eostre",
     "radiusKm": 4.49,
     "tint": "#cbcab8",
+    "image": "images/manannan.png",
     "stats": {
       "Orbits": "Eostre",
       "Classification": "Temperate Dwarf Moon",
@@ -705,6 +745,7 @@ const MOONS = {
     "type": "Moon of Eostre",
     "radiusKm": 30.21,
     "tint": "#cac9b6",
+    "image": "images/nehalennia.png",
     "stats": {
       "Orbits": "Eostre",
       "Classification": "Temperate Dwarf Moon",
@@ -722,6 +763,7 @@ const MOONS = {
     "type": "Moon of Maia",
     "radiusKm": 1700.0,
     "tint": "#a19a8e",
+    "image": "images/arcadia.png",
     "stats": {
       "Orbits": "Maia",
       "Classification": "Temperate Airless Miniterra",
@@ -740,6 +782,7 @@ const MOONS = {
     "type": "Moon of Strenua",
     "radiusKm": 6.105,
     "tint": "#cbc2ab",
+    "image": "images/robur.png",
     "stats": {
       "Orbits": "Strenua",
       "Classification": "Cool Dwarf Moon",
@@ -757,6 +800,7 @@ const MOONS = {
     "type": "Moon of Strenua",
     "radiusKm": 24.52,
     "tint": "#c1c1c1",
+    "image": "images/honos.png",
     "stats": {
       "Orbits": "Strenua",
       "Classification": "Cool Dwarf Moon",
@@ -774,6 +818,7 @@ const MOONS = {
     "type": "Moon of Strenua",
     "radiusKm": 32.23,
     "tint": "#9d9d9d",
+    "image": "images/perseverantia.png",
     "stats": {
       "Orbits": "Strenua",
       "Classification": "Cool Dwarf Moon",
@@ -791,6 +836,7 @@ const MOONS = {
     "type": "Moon of Mabon",
     "radiusKm": 13.67,
     "tint": "#c6c2b3",
+    "image": "images/modron.png",
     "stats": {
       "Orbits": "Mabon",
       "Classification": "Cool Dwarf Moon",
@@ -808,6 +854,7 @@ const MOONS = {
     "type": "Moon of Mabon",
     "radiusKm": 4.395,
     "tint": "#c6c2b3",
+    "image": "images/culhwch.png",
     "stats": {
       "Orbits": "Mabon",
       "Classification": "Cool Dwarf Moon",
@@ -825,6 +872,7 @@ const MOONS = {
     "type": "Moon of Berchta",
     "radiusKm": 1550.0,
     "tint": "#cac2b9",
+    "image": "images/holle.png",
     "stats": {
       "Orbits": "Berchta",
       "Classification": "Cold Airless Miniterra",

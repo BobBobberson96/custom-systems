@@ -28,6 +28,7 @@ const ASTEROIDS = {
     "type": "Moon of Massa",
     "radiusKm": 14.222,
     "tint": "#c3c3c3",
+    "image": "images/hundun.png",
     "stats": {
       "Orbits": "Massa",
       "Semi-major axis": "402 km",
@@ -50,6 +51,7 @@ const ASTEROIDS = {
     "type": "Asteroid",
     "radiusKm": 0.872,
     "tint": "#e4b094",
+    "image": "images/embera.png",
     "stats": {
       "Orbits": "Aurvandill",
       "Semi-major axis": "3.94 AU (590 million km)",
@@ -72,6 +74,7 @@ const ASTEROIDS = {
     "type": "Asteroid",
     "radiusKm": 1.714,
     "tint": "#cd7a7d",
+    "image": "images/redrum.png",
     "stats": {
       "Orbits": "Aurvandill",
       "Semi-major axis": "2.68 AU (401 million km)",
@@ -94,6 +97,7 @@ const ASTEROIDS = {
     "type": "Asteroid",
     "radiusKm": 0.888,
     "tint": "#d0d0d0",
+    "image": "images/ferrari.png",
     "stats": {
       "Orbits": "Aurvandill",
       "Semi-major axis": "3.62 AU (541 million km)",
@@ -116,6 +120,7 @@ const ASTEROIDS = {
     "type": "Asteroid",
     "radiusKm": 0.817,
     "tint": "#3c3a38",
+    "image": "images/coaltrane.png",
     "stats": {
       "Orbits": "Aurvandill",
       "Semi-major axis": "2.46 AU (368 million km)",
@@ -138,6 +143,7 @@ const ASTEROIDS = {
     "type": "Asteroid",
     "radiusKm": 46.033,
     "tint": "#cacac4",
+    "image": "images/luminara.png",
     "stats": {
       "Orbits": "Aurvandill",
       "Semi-major axis": "12.6 AU (1,890 million km)",
@@ -160,6 +166,7 @@ const ASTEROIDS = {
     "type": "Asteroid",
     "radiusKm": 11.372,
     "tint": "#dadcdc",
+    "image": "images/glinta.png",
     "stats": {
       "Orbits": "Aurvandill",
       "Semi-major axis": "12.5 AU (1,870 million km)",
@@ -182,6 +189,7 @@ const ASTEROIDS = {
     "type": "Asteroid",
     "radiusKm": 54.862,
     "tint": "#acacac",
+    "image": "images/pudicitia.png",
     "stats": {
       "Orbits": "Aurvandill",
       "Semi-major axis": "11.1 AU (1,660 million km)",
@@ -204,6 +212,7 @@ const ASTEROIDS = {
     "type": "Moon of Pudicitia",
     "radiusKm": 6.085,
     "tint": "#c3c3c3",
+    "image": "images/steamium.png",
     "stats": {
       "Orbits": "Pudicitia",
       "Semi-major axis": "264 km",
@@ -225,6 +234,7 @@ const ASTEROIDS = {
     "type": "Moon of Pudicitia",
     "radiusKm": 5.011,
     "tint": "#cdcdc6",
+    "image": "images/ebisu.png",
     "stats": {
       "Orbits": "Pudicitia",
       "Semi-major axis": "669 km",
@@ -246,6 +256,7 @@ const ASTEROIDS = {
     "type": "Asteroid",
     "radiusKm": 19.495,
     "tint": "#c3c3c3",
+    "image": "images/xiwangmu.png",
     "stats": {
       "Orbits": "Aurvandill",
       "Semi-major axis": "13.3 AU (1,980 million km)",

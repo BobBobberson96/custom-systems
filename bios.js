@@ -392,6 +392,10 @@ const BIOS = {
         "details": []
       },
       {
+        "text": "Once she is fully formed, she will have a moon around the size of Miranda",
+        "details": []
+      },
+      {
         "text": "She is named after the goddess of fertility in Inuit mythology",
         "details": []
       }
@@ -1034,6 +1038,7 @@ const BIOS = {
     "microphone": "Golden",
     "relationships": [
       "Patecatl (Wife)",
+      "Aurvandill (Star that captured him)",
       "Mahakala, Tezcatlipoca, Xiuhtotontli, Gula, Panacea, Meditrina (Direct Moons, children)",
       "Kala (Submoon)",
       "Cuaxolotl, Mayahuel, Totec, Itzamna, Inanna, Supay, Ixchel, Xochiquetzal (Indirect Moons, children)"
@@ -1050,7 +1055,7 @@ const BIOS = {
         ]
       },
       {
-        "text": "Ixtlilton was originally a rogue planet, before being captured by Aurvandill",
+        "text": "He is a captured planet: he was originally a rogue planet, before being captured by Aurvandill",
         "details": []
       },
       {

@@ -551,7 +551,7 @@ html, body {
 .info-desc { line-height: 1.55; margin: 0; }
 
 /* FNF-style biography */
-.info-stats.bio dd { font-family: inherit; }
+.info-stats.bio dd { font-family: inherit; line-height: 1.45; }
 .info-stats:empty { display: none; }
 .info-bio h3 {
   margin: 1.1rem 0 0.4rem;

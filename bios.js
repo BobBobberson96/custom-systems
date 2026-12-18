@@ -1857,7 +1857,7 @@ const BIOS = {
         "details": []
       },
       {
-        "text": "The juiciest secret she knows is probably Skadi’s ransom",
+        "text": "The juiciest secret she knows is probably Skadi’s ransom, which is a family secret among Ocasta and his moons",
         "details": []
       },
       {

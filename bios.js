@@ -2423,7 +2423,7 @@ const BIOS = {
       "Ugur (Black hole she and Radha orbit)",
       "Radha (Binary Partner)",
       "Sobek (Planet)",
-      "Ursitoare (Planet sometimes)"
+      "Ursitoare (Planet, Son)"
     ],
     "aliases": "None",
     "trivia": [
@@ -2491,7 +2491,7 @@ const BIOS = {
       "Ugur (Black hole she and Dogoda orbit)",
       "Dogoda (Binary Partner)",
       "Ushas (Planet)",
-      "Ursitoare (Sometimes Planet)"
+      "Ursitoare (Sometimes orbits her, not related)"
     ],
     "aliases": "None",
     "trivia": [
@@ -2520,7 +2520,7 @@ const BIOS = {
     "microphone": "Purple",
     "relationships": [
       "Radha (Brown Dwarf she orbits)",
-      "Ursitoare (Fellow Planet)",
+      "Ursitoare (Sometimes orbits Radha too, not related)",
       "Aruna (Moon, Daughter)"
     ],
     "aliases": "Radha B",
@@ -2558,14 +2558,20 @@ const BIOS = {
     "personality": "Chill. Laid-back, blunt and literal, he’s forever squabbling with one planet in particular, and his claims that he can’t stand her fool nobody. He gravitates toward whoever gives him the fewest rules.",
     "microphone": "Off-pink",
     "relationships": [
-      "Dogoda, Radha (Objects he orbits)",
-      "Sobek, Ushas (Fellow Planets)"
+      "Dogoda (Parent)",
+      "Radha (Brown dwarf he sometimes orbits, not related)",
+      "Sobek (Fellow Planet)",
+      "Ushas (Planet of Radha, not related)"
     ],
     "aliases": "None",
     "trivia": [
       {
-        "text": "His orbit alternates between Radha and Dogoda",
+        "text": "He is Dogoda’s child, and isn’t related to Radha or Ushas",
         "details": [
+          {
+            "text": "An incident made his orbit very eccentric, which is why it alternates between Radha and Dogoda",
+            "details": []
+          },
           {
             "text": "He prefers orbiting Dogoda, as she isn’t as strict as Radha",
             "details": []

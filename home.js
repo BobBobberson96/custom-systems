@@ -49,3 +49,14 @@ function scrollAfterRoute(isList) {
   listScroll.hash = isList ? location.hash : null;
   scrollTo(0, isList ? listScroll.y : 0);
 }
+
+// ---------- Part subtitles ----------
+// Each Part of the mod has a subtitle, like Pluto's Reprisal's: partTitle("Part 1") -> "Part 1: Planets".
+const PART_SUBTITLES = {
+  "Part 1": "Planets",
+  "Part 2": "Moons",
+  "Part 3": "Minor Objects",
+  "Part 4": "Unexpected Visitors",
+  "Part 5": "Across Orion",
+};
+const partTitle = (part) => (PART_SUBTITLES[part] ? `${part}: ${PART_SUBTITLES[part]}` : part);

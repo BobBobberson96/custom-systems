@@ -29,7 +29,7 @@ function renderList() {
   }
   const sections = groups.map(({ part, songs }) => {
     const section = el("section", "part");
-    if (part) section.append(el("h2", "part-title", part));
+    if (part) section.append(el("h2", "part-title", partTitle(part)));
     // the story songs, then the part's Freeplay-only songs in a row of their own
     for (const fp of [false, true]) {
       const mine = songs.filter((d) => !!d.freeplay === fp);
@@ -106,7 +106,7 @@ function renderDialogue(d) {
     bg.alt = `${d.name}'s background in the mod`;
     head.append(bg);
   }
-  if (d.part) head.append(el("p", "prompt-part", d.freeplay ? `${d.part} · Freeplay` : d.part));
+  if (d.part) head.append(el("p", "prompt-part", d.freeplay ? `${partTitle(d.part)} · Freeplay` : partTitle(d.part)));
   head.append(el("h2", "prompt-title", d.name));
   if (d.matchup) head.append(el("p", "matchup", d.matchup));
   head.append(musicPlayer(d));

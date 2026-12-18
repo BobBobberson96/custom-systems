@@ -4,7 +4,7 @@ const BIOS = {
   "aurvandill": {
     "pronunciation": "OWR-vahn-dill (Old Norse)",
     "gender": "Male (he/him)",
-    "personality": "Energetic, yet sort of ignorant. He goes along with things without thinking them through (he joined in on the “gas dwarf” teasing and couldn’t give a reason why), but he owns up and apologizes afterwards. Underneath he’s a proud, loving parent who cherishes all his planets, grudge or not.",
+    "personality": "Energetic, yet sort of ignorant. He goes along with things without thinking them through (he joined in on the “gas dwarf” teasing and couldn’t give a reason why), but he owns up and apologizes afterwards. At heart he’s a doting father, and no old resentment changes how he feels about any of his children.",
     "microphone": "Dark orange, thin",
     "relationships": [
       "Gilean (Binary partner)",
@@ -31,7 +31,7 @@ const BIOS = {
   "aestuan": {
     "pronunciation": "EYE-stoo-ahn (from Latin “aestuat”)",
     "gender": "Female (she/her)",
-    "personality": "Secluded, but energetic around friends. Guilt over the destruction from her migration keeps her away from the other planets, and she can’t bring herself to talk about it. With friends she’s playful and affectionate: she hands out pet names, turns a favor into a friendly test, and is the first to stand up for someone smaller.",
+    "personality": "Secluded, but energetic around friends. She carries a lot of guilt about her past, which is why she keeps her distance from most of her siblings, and she can’t bring herself to talk about it. With friends she’s playful and affectionate: she hands out pet names, turns a favor into a friendly test, and is the first to stand up for someone smaller.",
     "microphone": "Pale Purple",
     "relationships": [
       "Sethlans (Moon, son)",
@@ -71,7 +71,7 @@ const BIOS = {
   "sethlans": {
     "pronunciation": "SETH-lahns (Etruscan)",
     "gender": "Male (he/him)",
-    "personality": "Serious, Calm. A steady listener of few words, he acts as a therapist for his planet and never joined in on the name-calling. He shuts down jokes that have stopped being funny, and helps without any fuss when asked.",
+    "personality": "Serious, Calm. A steady listener of few words, he’s the shoulder his planet leans on, and he never joined in on the name-calling. He shuts down jokes that have stopped being funny, and helps without any fuss when asked.",
     "microphone": "Melting Grey",
     "relationships": [
       "Aestuan (Parent)",
@@ -96,7 +96,7 @@ const BIOS = {
   "murugan": {
     "pronunciation": "MOO-roo-gahn (Tamil; lightly tapped r)",
     "gender": "Male (he/him)",
-    "personality": "Arrogant, aggressive. He barges into other people’s conversations, finds light-hearted people obnoxious and taunts whoever is in front of him, all on top of a bitter grudge over his lost eye. He claims he’s “not THAT mean. Probably”, and he will admit it when someone has fairly earned his respect.",
+    "personality": "Arrogant, aggressive. He barges into other people’s conversations, finds light-hearted people obnoxious and taunts whoever is in front of him, and he has never let an old injury go. He claims he’s “not THAT mean. Probably”, and he will admit it when someone has fairly earned his respect.",
     "microphone": "Mic ball tied to a long cord",
     "relationships": [
       "Shiva & Parvati (Moons, Children)",
@@ -150,7 +150,7 @@ const BIOS = {
   "parvati": {
     "pronunciation": "PAHR-vuh-tee (Sanskrit)",
     "gender": "Female (she/her)",
-    "personality": "Chill. Easygoing and agreeable, she happily goes along with her brother, whom she thinks is awesome, and cheerfully joins in on whatever is going on.",
+    "personality": "Chill. Easygoing and agreeable, she looks up to her brother and happily follows his lead, cheerfully joining in on whatever is going on.",
     "microphone": "None",
     "relationships": [
       "Shiva (Brother)",
@@ -175,7 +175,7 @@ const BIOS = {
   "bunzi": {
     "pronunciation": "BOON-zee (Kongo)",
     "gender": "Female (she/her)",
-    "personality": "Cheerful, Crafty. Light-hearted and friendly to everyone, she’s a tech wiz who would rather build something than buy it, and a stickler for science who only uses nicknames that are scientifically accurate. Sweet as she is, she’s fiercely protective of the life on her surface and will blast a probe without a second thought.",
+    "personality": "Cheerful, Crafty. Light-hearted and friendly to everyone, she’s an inventor at heart who would rather build something than buy it, and a stickler for science who only uses nicknames that are scientifically accurate. Sweet as she is, she’s fiercely protective of the life on her surface and will blast a probe without a second thought.",
     "microphone": "Green with the logo of the Bunzian Space Agency",
     "relationships": [
       "Kalulu & Koyo (Moons, Child [Kalulu])",
@@ -216,7 +216,7 @@ const BIOS = {
   "kalulu": {
     "pronunciation": "kah-LOO-loo (Bantu)",
     "gender": "Male (he/him)",
-    "personality": "Friendly. Eager and helpful, he’s a willing assistant and messenger for his planet. Very little bothers him, not even being colonized, but he won’t stand by when someone wrongs his friends.",
+    "personality": "Friendly. Eager and helpful, he’s always ready to lend his planet a hand or carry a message. He takes almost everything in stride, even the kingdom that has set itself up on his surface, but he won’t stand by when someone wrongs his friends.",
     "microphone": "None",
     "relationships": [
       "Koyo (Fellow Moon)",
@@ -272,7 +272,7 @@ const BIOS = {
   "tudigong": {
     "pronunciation": "TOO-dee-gohng (Mandarin: Tǔdìgōng)",
     "gender": "Male (he/him)",
-    "personality": "Secluded, Fighter. Worn out and stressed from looking after a protoplanet, he mostly keeps to himself. He’s touchy about his size and blows up when teased about it, but he turns gentle the moment the little one is upset.",
+    "personality": "Secluded, Fighter. Babysitting a protoplanet has frayed his nerves, so he mostly keeps to himself. He’s touchy about his size and blows up when teased about it, but he turns gentle the moment the little one is upset.",
     "microphone": "Grey with significant Rust",
     "relationships": [
       "Tudi Shen (Moon, son)",
@@ -302,7 +302,7 @@ const BIOS = {
   "tudi-shen": {
     "pronunciation": "TOO-dee SHUN (Mandarin: Tǔdìshén)",
     "gender": "Male (he/him)",
-    "personality": "Mysterious, Fighter. He speaks formally and seriously, like a warrior sensing “a gravitational disturbance”, and insists that no one should come to harm. Behind the mystique he’s pretty casual: he wears his headband just because it looks cool.",
+    "personality": "Mysterious, Fighter. He speaks formally and seriously, like a warrior sensing “a gravitational disturbance”, and insists that no one should come to harm. Behind the mystique he’s pretty casual, and will admit that some of the warrior look is only there for style.",
     "microphone": "None",
     "relationships": [
       "Tudigong (Parent)"
@@ -326,7 +326,7 @@ const BIOS = {
   "akna": {
     "pronunciation": "AHK-nah (Inuit)",
     "gender": "Female (she/her)",
-    "personality": "Baby-like. She can’t really talk yet, so she nods, waves and shrugs, and she cries if she’s woken up. She’s mischievous when nobody is watching, throwing asteroids at the asteroids, and likes to pretend she’s the older sibling.",
+    "personality": "Baby-like. She gets by on nods, waves and shrugs instead of words, and she cries if she’s woken up. She turns mischievous the moment nobody is watching, and loves to act like the big sister, even to planets far older than she is.",
     "microphone": "None",
     "relationships": [
       "Aestuan, Murugan, Bunzi, Tudigong, Ocasta, Patecatl, Cheimon (Siblings)",
@@ -390,7 +390,7 @@ const BIOS = {
   "athos": {
     "pronunciation": "AH-thoss (Greek)",
     "gender": "Male (he/him)",
-    "personality": "Tired, Friendly. Low on energy but helpful and easy to get along with, he does things for the simple reason that he likes them, blackjack included.",
+    "personality": "Tired, Friendly. Low on energy but helpful and easy to get along with. He never needs a deeper reason for a hobby than enjoying it.",
     "microphone": "None",
     "relationships": [
       "Ala, Asase Yaa, Nomhoyi, Geb (Friends)"
@@ -415,7 +415,7 @@ const BIOS = {
   "nomhoyi": {
     "pronunciation": "nohm-HOH-yee (Zulu)",
     "gender": "Female (she/her)",
-    "personality": "Friendly, Cheerful. Polite and upbeat, she’s a good sport who keeps playing blackjack even though she was blackmailed into it, and she’s more puzzled about that than upset.",
+    "personality": "Friendly, Cheerful. Polite and upbeat, she’s a good sport who keeps showing up to the asteroids’ card games no matter how she ended up there, and she’s more baffled than bitter about it.",
     "microphone": "None",
     "relationships": [
       "Asase Yaa, Geb, Athos, Ala (Friends)"
@@ -460,7 +460,7 @@ const BIOS = {
   "asase-yaa": {
     "pronunciation": "ah-SAH-seh YAH (Akan)",
     "gender": "Female (she/her)",
-    "personality": "Friendly, Chill. Laid-back with a mischievous streak, she blackmailed a friend into playing blackjack just because it’s funny, and she gets bored of doing the same thing with the same asteroids.",
+    "personality": "Friendly, Chill. Laid-back with a mischievous streak, she’ll stir up trouble for a friend purely for her own amusement, and she gets bored of doing the same thing with the same asteroids.",
     "microphone": "None",
     "relationships": [
       "Ala, Athos, Nomhoyi, Geb (Friends)"
@@ -480,7 +480,7 @@ const BIOS = {
   "ocasta": {
     "pronunciation": "oh-KAH-stah (Cherokee)",
     "gender": "Male (he/him)",
-    "personality": "Egotistical, yet chill. He loves being the biggest and jokes at the smaller planets’ expense; the “gas dwarf” nickname was his idea. He’s relaxed about most things, even offering to go easy on an opponent, but he’s a fiercely protective parent who would fling anyone out of the system for harming his moons. He gives credit where it’s due in the end.",
+    "personality": "Egotistical, yet chill. He loves being the biggest and never passes up a joke at a smaller planet’s expense, the kind of humor that started the “gas dwarf” teasing. He’s relaxed about most things, even offering to go easy on an opponent, but threaten one of his moons and he would fling you out of the system. He gives credit where it’s due in the end.",
     "microphone": "Silver",
     "relationships": [
       "Kane, Satet, Lono, Shu, Maui, Nanaue, Tawhaki, Renenet, Kanaloa, Kapo, Taweret, Skadi, Pali’ahu, Kupua, Nekhbet, Mafdet, Lilinoe (Moons, Children)",
@@ -523,7 +523,7 @@ const BIOS = {
   "kane": {
     "pronunciation": "KAH-neh (Hawaiian: Kāne)",
     "gender": "Male (he/him)",
-    "personality": "Chill. Sleepy and easygoing, he goes along with the group with as little fuss as possible, and he does things for a laugh, like picking the trombone for the “womp womp” sound.",
+    "personality": "Chill. Sleepy and easygoing, he goes along with the group with as little fuss as possible, and he’ll choose something purely because it’s funny, his instrument included.",
     "microphone": "None",
     "relationships": [
       "Satet, Lono, Shu, Maui, Nanaue, Tawhaki, Renenet, Kanaloa, Kapo, Taweret, Skadi, Pali’ahu, Kupua, Nekhbet, Mafdet, Lilinoe (Siblings)",
@@ -549,7 +549,7 @@ const BIOS = {
   "lono": {
     "pronunciation": "LOH-noh (Hawaiian)",
     "gender": "Female (she/her)",
-    "personality": "Cheery & Friendly. Upbeat and sociable, she gets along with nearly everyone, the irregular moons included. She’s a playful troublemaker alongside Shu, with a sharp tongue when she teases him.",
+    "personality": "Cheery & Friendly. Upbeat and sociable, she makes friends easily, even among the moons that orbit far out from the rest. She has a partner in crime among her brothers, and a sharp tongue when she teases him.",
     "microphone": "Purple",
     "relationships": [
       "Kane, Satet, Shu, Maui, Nanaue, Tawhaki, Renenet, Kanaloa, Kapo, Taweret, Skadi, Pali’ahu, Kupua, Nekhbet, Mafdet, & Lilinoe (Siblings)",
@@ -583,7 +583,7 @@ const BIOS = {
   "shu": {
     "pronunciation": "SHOO (Egyptian)",
     "gender": "Male (he/him)",
-    "personality": "Cocky, but Friendly. Loud, confident and welcoming, he’s a troublemaker who jokes constantly and comes out with ridiculous ideas. He’s also stubborn: he’s held a grudge over his broken microphone for ages and won’t let it go until he’s paid back.",
+    "personality": "Cocky, but Friendly. Loud, confident and welcoming, he jokes constantly, comes out with ridiculous ideas and rarely stays out of trouble for long. He’s also stubborn: once he’s wronged, he keeps the grudge going until the debt is settled.",
     "microphone": "Bright Orange",
     "relationships": [
       "Kane, Satet, Lono, Maui, Nanaue, Tawhaki, Renenet, Kanaloa, Kapo, Taweret, Skadi, Pali’ahu, Kupua, Nekhbet, Mafdet, & Lilinoe (Siblings)",
@@ -627,7 +627,7 @@ const BIOS = {
   "nanaue": {
     "pronunciation": "nah-NOW-eh (Hawaiian)",
     "gender": "Female (she/her)",
-    "personality": "Chill, Friendly. Quiet and agreeable, she often gets overlooked and takes it in stride with dry humor: it’s hard to get in trouble if barely anyone knows she’s there.",
+    "personality": "Chill, Friendly. Quiet and agreeable, she’s easy to overlook, and she takes it in stride with dry humor, treating it as the secret to her spotless record.",
     "microphone": "None",
     "relationships": [
       "Kane, Satet, Lono, Shu, Maui, Tawhaki, Renenet, Kanaloa, Kapo, Taweret, Skadi, Pali’ahu, Kupua, Nekhbet, Mafdet, & Lilinoe (Siblings)",
@@ -666,7 +666,7 @@ const BIOS = {
   "renenet": {
     "pronunciation": "REH-neh-net (Egyptian)",
     "gender": "Female (she/her)",
-    "personality": "Chill, Friendly. Level-headed and a little sarcastic, she’s the one who points out the obvious when her siblings miss it. She loves to boast about her rings.",
+    "personality": "Chill, Friendly. Level-headed and a little sarcastic, she’s the one who points out the obvious when her siblings miss it. She has a vain streak, and never misses a chance to show off.",
     "microphone": "None",
     "relationships": [
       "Kane, Satet, Lono, Shu, Maui, Nanaue, Tawhaki, Kanaloa, Kapo, Taweret, Skadi, Pali’ahu, Kupua, Nekhbet, Mafdet, & Lilinoe (Siblings)",
@@ -696,7 +696,7 @@ const BIOS = {
   "kanaloa": {
     "pronunciation": "kah-nah-LOH-ah (Hawaiian)",
     "gender": "Male (he/him)",
-    "personality": "Mysterious, Chill. Quiet and cool, he keeps up a tough image, insisting that his plastic brass knuckles are “TOTALLY REAL”.",
+    "personality": "Mysterious, Chill. Quiet and cool, he works hard on his tough image and gets loudly defensive (“TOTALLY REAL”) when anyone questions it.",
     "microphone": "None",
     "relationships": [
       "Kane, Satet, Lono, Shu, Maui, Nanaue, Tawhaki, Renenet, Kapo, Taweret, Skadi, Pali’ahu, Kupua, Nekhbet, Mafdet, & Lilinoe (Siblings)",
@@ -725,7 +725,7 @@ const BIOS = {
   "taweret": {
     "pronunciation": "tah-WEH-ret (Egyptian)",
     "gender": "Female (she/her)",
-    "personality": "Baby-Like. She can’t speak, so she answers with nods and faces, and she’s often zoned out in her own world. She gets deeply absorbed in what she loves, like her xylophone and her block builds, and reacts fiercely when those are insulted, though she did try to say sorry with a card.",
+    "personality": "Baby-Like. She can’t speak, so she answers with nods and faces, and she’s often zoned out in her own world. She gets deeply absorbed in what she loves, whether that’s music or building, and reacts fiercely when someone makes fun of it, though she’s sorry afterwards and tries to make up for it.",
     "microphone": "None, she uses a xylophone",
     "relationships": [
       "Kane, Satet, Lono, Shu, Maui, Nanaue, Tawhaki, Renenet, Kanaloa, Kapo, Skadi, Pali’ahu, Kupua, Nekhbet, Mafdet, & Lilinoe (Siblings)",
@@ -785,7 +785,7 @@ const BIOS = {
   "skadi": {
     "pronunciation": "SKAH-thee (Old Norse: Skaði; th as in “this”)",
     "gender": "Female (she/her)",
-    "personality": "Friendly, Caring. She’s the gentle peacemaker of her siblings and has taken the youngest under her wing. She has a mischievous side too: she once held a microphone for ransom, and she finds a good squabble entertaining.",
+    "personality": "Friendly, Caring. She’s the gentle peacemaker of her siblings and has taken the youngest under her wing. She has a mischievous side too: she isn’t above a bit of sibling extortion, and she finds a good squabble entertaining.",
     "microphone": "Light Blue",
     "relationships": [
       "Kane, Satet, Lono, Shu, Maui, Nanaue, Tawhaki, Renenet, Kanaloa, Kapo, Taweret, Pali’ahu, Kupua, Nekhbet, Mafdet, & Lilinoe (Siblings)",
@@ -822,7 +822,7 @@ const BIOS = {
   "paliahu": {
     "pronunciation": "pah-lee-AH-hoo (Hawaiian; a short break at the ’)",
     "gender": "Female (she/her)",
-    "personality": "Chill. Relaxed and happy to go with the flow, but fair-minded: she speaks up for her little sister when someone blames her unfairly, and she’s firm that she’s her own moon and nobody’s leftover chunk.",
+    "personality": "Chill. Relaxed and happy to go with the flow, but fair-minded: she speaks up for her little sister when someone blames her unfairly, and she bristles at being treated as a copy of anyone else.",
     "microphone": "None",
     "relationships": [
       "Kane, Satet, Lono, Shu, Maui, Nanaue, Tawhaki, Renenet, Kanaloa, Kapo, Taweret, Skadi, Kupua, Nekhbet, Mafdet, & Lilinoe (Siblings)",
@@ -852,7 +852,7 @@ const BIOS = {
   "kupua": {
     "pronunciation": "koo-POO-ah (Hawaiian)",
     "gender": "They/them (one lobe is male, the other female)",
-    "personality": "One side secluded and chill, other side Outgoing and friendly. The two lobes don’t get along and find it annoying to be stuck with one person for their entire life, but together they come across as quiet and agreeable.",
+    "personality": "One side secluded and chill, other side Outgoing and friendly. The two lobes rub each other the wrong way and would both like some time apart, which they will never get, but together they come across as quiet and agreeable.",
     "microphone": "None",
     "relationships": [
       "Kane, Satet, Lono, Shu, Maui, Nanaue, Tawhaki, Renenet, Kanaloa, Kapo, Taweret, Skadi, Pali’ahu, Nekhbet, Mafdet, & Lilinoe (Siblings)",
@@ -882,7 +882,7 @@ const BIOS = {
   "patecatl": {
     "pronunciation": "pah-TEH-kahtl (Nahuatl)",
     "gender": "Female (she/her)",
-    "personality": "Caring, Friendly. Warm and kind, she’s the one telling others to be nice, and she’s always up for a singing contest. She’s a loving partner and a strict but fair mother who breaks up her moons’ fights, and she shows up to help when a friend is in trouble.",
+    "personality": "Caring, Friendly. Warm and kind, she’s the one telling others to be nice, and she’s always up for a singing contest. She’s a loving partner and a no-nonsense mother who breaks up her moons’ fights, and she shows up to help when a friend is in trouble.",
     "microphone": "Golden",
     "relationships": [
       "Ixtlilton (Husband)",
@@ -971,7 +971,7 @@ const BIOS = {
   "cuaxolotl": {
     "pronunciation": "kwah-SHOH-lohtl (Nahuatl; x is “sh”)",
     "gender": "Female (she/her)",
-    "personality": "Chill. She’s the peacemaker between her fighting siblings, though she’s worn out from it. She’s practical too: she agrees to things quickly so everyone can get back to having time to themselves.",
+    "personality": "Chill. She’s the one who steps in when her siblings go at each other, and it has drained most of her patience. She’s practical too: she agrees to things quickly so everyone can get back to having time to themselves.",
     "microphone": "None",
     "relationships": [
       "Inanna, Totec, Mahakala, Tezcatlipoca, Xiuhtotontli, Mayahuel, Itzamna, Supay, Ixchel, Xochiquetzal, Gula, Panacea, Meditrina (Siblings)",
@@ -1028,7 +1028,7 @@ const BIOS = {
   "inanna": {
     "pronunciation": "ee-NAHN-nah (Sumerian)",
     "gender": "Female (she/her)",
-    "personality": "Girly, Grumpy. She’s obsessed with her makeup and has a short temper and a dirty mouth that keep getting her in trouble. She trash-talks anyone, strangers included, and enjoys teasing her brothers.",
+    "personality": "Girly, Grumpy. She’s obsessed with her makeup, flares up at the smallest thing, and swears enough to stay in near-constant trouble. She trash-talks anyone, strangers included, and enjoys teasing her brothers.",
     "microphone": "None",
     "relationships": [
       "Cuaxolotl, Totec, Mahakala, Tezcatlipoca, Xiuhtotontli, Mayahuel, Itzamna, Supay, Ixchel, Xochiquetzal, Gula, Panacea, Meditrina (Siblings)",
@@ -1067,7 +1067,7 @@ const BIOS = {
   "tezcatlipoca": {
     "pronunciation": "tes-kaht-lee-POH-kah (Nahuatl)",
     "gender": "They/them (all four lobes are male)",
-    "personality": "Differs between contact binary bodies. The middle lobe is cheerful and friendly, the bottom lobe angry and arrogant, the top left lobe constantly confused, and the top right lobe constantly sad. Together they tend to grumble about being handed everyone else’s chores.",
+    "personality": "Differs between contact binary bodies. One lobe is sunny, one is hot-headed and full of himself, one is permanently lost and one is always gloomy. Together they tend to grumble about being handed everyone else’s chores.",
     "microphone": "None",
     "relationships": [
       "Xiuhtotontli, Mahakala, Cuaxolotl, Totec, Inanna, Mayahuel, Itzamna, Supay, Ixchel, Xochiquetzal, Gula, Panacea, Meditrina (Siblings)",
@@ -1110,7 +1110,7 @@ const BIOS = {
   "xiuhtotontli": {
     "pronunciation": "sheew-toh-TOHN-tlee (Nahuatl; x is “sh”)",
     "gender": "Male (he/him)",
-    "personality": "Chill. He’s laid-back to the point of laziness, passing chores along to whoever is closest, and he smokes to tune out his siblings’ arguments. He’s friendly and easy to hang out with.",
+    "personality": "Chill. He’s laid-back to the point of laziness, passing chores along to whoever is closest, and he has his own ways of tuning out his siblings’ arguments. He’s friendly and easy to hang out with.",
     "microphone": "None",
     "relationships": [
       "Tezcatlipoca, Mahakala, Cuaxolotl, Totec, Inanna, Mayahuel, Itzamna, Supay, Ixchel, Xochiquetzal, Gula, Panacea, Meditrina (Siblings)",
@@ -1151,7 +1151,7 @@ const BIOS = {
   "mahakala": {
     "pronunciation": "muh-hah-KAH-luh (Sanskrit: Mahākāla)",
     "gender": "Male (he/him)",
-    "personality": "Chill. He tries to act tough but is actually pretty childish: he snickers when his siblings get in trouble and says sorry the moment his mom turns on him. He hates being called “Little Bro”.",
+    "personality": "Chill. He puts on a hard-man act that never lasts: he snickers when his siblings get in trouble and says sorry the moment his mom turns on him. Nothing gets under his skin like a nickname that makes him sound small.",
     "microphone": "None",
     "relationships": [
       "Tezcatlipoca, Xiuhtotontli, Cuaxolotl, Totec, Inanna, Mayahuel, Itzamna, Supay, Ixchel, Xochiquetzal, Gula, Panacea, Meditrina (Siblings)",
@@ -1199,7 +1199,7 @@ const BIOS = {
   "hylonome": {
     "pronunciation": "hü-loh-NOH-meh (Ancient Greek; ü as in French “tu”)",
     "gender": "Female (she/her)",
-    "personality": "Wise, Friendly. Mature, polite and considerate of other people’s time, she’s usually the one reining in her fellow centaur. She stays mysterious about why her eyes are always closed.",
+    "personality": "Wise, Friendly. Grown-up, polite and considerate of other people’s time, she’s the sensible half of the centaur pair. She likes to keep an air of mystery about herself.",
     "microphone": "None",
     "relationships": [
       "Hippolyta (Fellow Centaur)"
@@ -1232,7 +1232,7 @@ const BIOS = {
   "hippolyta": {
     "pronunciation": "hip-poh-LÜ-teh (Ancient Greek: Hippolytē; ü as in French “tu”)",
     "gender": "Female (she/her)",
-    "personality": "Cheery, Friendly. Playful, excitable and not very mature, she thinks her fellow centaur takes everything too seriously and just wants to enjoy life. She’s always the one pushing for some fun.",
+    "personality": "Cheery, Friendly. Playful, excitable and the less grown-up of the two centaurs, she believes life is there to be enjoyed and that her friend needs to lighten up. She’s always the one pushing for a bit of fun.",
     "microphone": "None",
     "relationships": [
       "Hylonome (Fellow Centaur)"
@@ -1266,7 +1266,7 @@ const BIOS = {
   "hastur": {
     "pronunciation": "HASS-toor",
     "gender": "Male (he/him)",
-    "personality": "Chill, Mysterious. A calm figure of few words who reassures others rather than rushing them. He’s lonely as the only major object in the outer belt.",
+    "personality": "Chill, Mysterious. A calm figure of few words who reassures others rather than rushing them. There’s hardly anyone his size out where he lives, and the isolation weighs on him.",
     "microphone": "Golden",
     "relationships": [
       "Hylonome & Hippolyta (Friends)"
@@ -1290,7 +1290,7 @@ const BIOS = {
   "cheimon": {
     "pronunciation": "khay-MOHN (Greek; kh as in “loch”)",
     "gender": "Female (she/her)",
-    "personality": "Chill. Dry, sarcastic and easily exasperated (“Bruh”), she acts reluctant about nearly everything but secretly loves to sing. She’s quick with a comeback and unimpressed by threats, whether they come from a hacker or a planet with a knife. Underneath she’s lonely and kind: she encourages shy singers, speaks up for anyone being pushed around, and is touched when others show they care.",
+    "personality": "Chill. Dry, sarcastic and easily exasperated (“Bruh”), she acts reluctant about nearly everything, though music is the one thing she never really wants to turn down. She’s quick with a comeback and unimpressed by threats, whether they come from a hacker or a planet with a knife. Underneath she’s kind and longs for company: she encourages shy singers, speaks up for anyone being pushed around, and is touched when others show they care.",
     "microphone": "Generic Grey",
     "relationships": [
       "Ullr (Moon, son)",
@@ -1340,7 +1340,7 @@ const BIOS = {
   "ullr": {
     "pronunciation": "OOL-r (Old Norse; one syllable with a rolled r)",
     "gender": "Male (he/him)",
-    "personality": "Chill. Very social and upbeat, he makes friends with everyone, opponents included. He’s the one with the ideas and happily ropes others into them, he teases constantly, and he complains loudly whenever it gets too hot or the gravity gets too strong.",
+    "personality": "Chill. Outgoing and upbeat, he can strike up a friendship with anyone, opponents included. He’s the one with the ideas and happily ropes others into them, he teases constantly, and he complains loudly whenever it gets too hot or the gravity gets too strong.",
     "microphone": "Blue",
     "relationships": [
       "Hrimthurs, Boreas, Morozko, Yukionna, Chione, Pinga, Marzanna, Tuonetar (Siblings, Fellow moons)",
@@ -1371,7 +1371,7 @@ const BIOS = {
   "anahita": {
     "pronunciation": "ah-NAH-hee-tah (Avestan: Anāhitā)",
     "gender": "Female (she/her)",
-    "personality": "Cheery, Friendly. Bubbly and carefree (“Eh, who cares!”), she’s easily won over by anything cute and finds the proto-dwarves adorable. She does care about keeping bad influences away from them.",
+    "personality": "Cheery, Friendly. Bubbly and carefree (“Eh, who cares!”), she has a soft spot for anything adorable, the proto-dwarves most of all. She does care about keeping bad influences away from them.",
     "microphone": "None",
     "relationships": [
       "Mawu, Ala, Tyr, Dosojin, Aulanerk, Malina, Ankou, Hastur (Fellow Dwarves)"
@@ -1400,7 +1400,7 @@ const BIOS = {
   "malina": {
     "pronunciation": "mah-LEE-nah (Inuit)",
     "gender": "Female (she/her)",
-    "personality": "Caring, Tired. She’s fiercely protective of her little brother and exhausted from chasing after him. She holds a grudge against anyone who has hurt him, and she’s strict when he disobeys.",
+    "personality": "Caring, Tired. Her little brother comes first, and chasing after him has left her exhausted. She doesn’t forgive anyone who harms him, and she’s strict when he disobeys.",
     "microphone": "None",
     "relationships": [
       "Aulanerk (Binary Partner, Brother)",
@@ -1434,7 +1434,7 @@ const BIOS = {
   "aulanerk": {
     "pronunciation": "ow-LAH-nerk (Inuit)",
     "gender": "Male (he/him)",
-    "personality": "Baby-Like. He can’t talk yet. He’s a reckless, mischievous daredevil who casually runs off the moment nobody is looking, and a pro at hide and seek because of it.",
+    "personality": "Baby-Like. He can’t talk yet. He’s a little daredevil with no sense of danger who slips away the moment nobody is looking, and he’s very, very hard to find.",
     "microphone": "None",
     "relationships": [
       "Malina (Binary Partner, Sister)",
@@ -1473,7 +1473,7 @@ const BIOS = {
   "mawu": {
     "pronunciation": "MAH-woo (Ewe/Fon)",
     "gender": "Female (she/her)",
-    "personality": "Chill, Usually Friendly. She’s welcoming to visitors, but as the largest of the dwarves she can be bossy and won’t apologize for it. She’s protective of the proto-dwarves and prefers to settle her own conflicts herself.",
+    "personality": "Chill, Usually Friendly. She’s welcoming to visitors, but she’s used to being in charge and won’t apologize for giving orders. She’s watchful over the little ones and prefers to settle her own conflicts herself.",
     "microphone": "None",
     "relationships": [
       "Anahita, Ala, Tyr, Dosojin, Malina, Aulanerk, Hastur (Fellow Dwarves)",
@@ -1503,7 +1503,7 @@ const BIOS = {
   "lisa": {
     "pronunciation": "LEE-sah (Fon)",
     "gender": "Female (she/her)",
-    "personality": "Chill, Friendly. Relaxed and casual in how she talks, she’s patient with the proto-dwarves who pester her, but has no patience at all for her rival moon.",
+    "personality": "Chill, Friendly. Relaxed and casual in how she talks, she puts up with the little ones hanging around her all day, but has no patience at all for her rival moon.",
     "microphone": "None",
     "relationships": [
       "Mawu (Parent)",
@@ -1528,7 +1528,7 @@ const BIOS = {
   "dosojin": {
     "pronunciation": "DOH-soh-jeen (Japanese: Dōsojin; even stress, long first o)",
     "gender": "Male (he/him)",
-    "personality": "Baby-Like. He only babbles for now. He’s playful and needs watching all the time, and he loves hanging out with his fellow proto-dwarf.",
+    "personality": "Baby-Like. He only babbles for now. He’s playful and needs watching all the time, and he’s happiest with his partner in mischief.",
     "microphone": "None",
     "relationships": [
       "Ala, Anahita, Tyr, Mawu, Aulanerk, Malina, Ankou (Fellow Dwarves)"
@@ -1556,7 +1556,7 @@ const BIOS = {
   "tyr": {
     "pronunciation": "TÜR (Old Norse: Týr; like “teer” with rounded lips)",
     "gender": "Male (he/him)",
-    "personality": "Chill, Grumpy. He’s stressed and irritable from keeping an eye on a proto-dwarf all day, a job he volunteered for out of a sense of duty. He has little patience for distractions or silly questions.",
+    "personality": "Chill, Grumpy. Babysitting a proto-dwarf all day has made him short-tempered, though taking the job on was his own choice and he sticks to it. He has little patience for distractions or silly questions.",
     "microphone": "None",
     "relationships": [
       "Mawu, Ala, Anahita, Malina, Aulanerk, Dosojin, Ankou (Fellow Dwarves)",
@@ -1582,7 +1582,7 @@ const BIOS = {
   "tyr-i": {
     "pronunciation": "TÜR one",
     "gender": "Male (he/him)",
-    "personality": "Chill. He’s a quiet one who takes things with a shrug, even never getting an official name.",
+    "personality": "Chill. He’s a quiet one who shrugs things off, including being the moon nobody got around to naming properly.",
     "microphone": "None",
     "relationships": [
       "Tyr (Parent)"
@@ -1607,7 +1607,7 @@ const BIOS = {
   "ankou": {
     "pronunciation": "AHN-koo (Breton)",
     "gender": "Male (he/him)",
-    "personality": "Hating. Bitter and hot-tempered about being exiled, he’s quick to pick fights and throw insults. He insists he isn’t mean naturally and blames it all on being cast out.",
+    "personality": "Hating. Bitter and hot-tempered, he’s quick to pick fights and throw insults. In his own telling none of it is his fault: he was a decent dwarf until the others shut him out.",
     "microphone": "None",
     "relationships": [
       "Anahita, Ala, Tyr, Dosojin, Aulanerk, Malina (Fellow Dwarves)",
@@ -1639,7 +1639,7 @@ const BIOS = {
   "donn": {
     "pronunciation": "DUN (Irish)",
     "gender": "Male (he/him)",
-    "personality": "Hating. He shares his parent dwarf’s resentment in full, and he’s rude and confrontational, especially toward his rival moon.",
+    "personality": "Hating. He has taken on his father’s feud as his own, and he’s rude and confrontational, especially toward his rival moon.",
     "microphone": "None",
     "relationships": [
       "Ankou (Parent)",
@@ -1692,7 +1692,7 @@ const BIOS = {
   "gilean": {
     "pronunciation": "GIL-ee-an (hard g)",
     "gender": "Male (he/him)",
-    "personality": "Chill. Calm and measured, he takes a moment to think before he decides, and he’s firm but not unkind with his adopted daughter. He’s quietly nostalgic for the days when he was huge and respected.",
+    "personality": "Chill. Calm and measured, he takes a moment to think before he decides, and he’s firm but not unkind with his adopted daughter. Part of him still lives in his glory days.",
     "microphone": "None",
     "relationships": [
       "Aurvandill (Binary Partner)",
@@ -1733,7 +1733,7 @@ const BIOS = {
   "oizys": {
     "pronunciation": "oh-ee-ZÜS (Ancient Greek; ü as in French “tu”)",
     "gender": "Female (she/her)",
-    "personality": "Secluded. She’s constantly sad and timid, and she stutters when she speaks up. She misses orbiting with the other planets, is reluctant to join in on anything, and says she will never forgive the planet who ejected her.",
+    "personality": "Secluded. Gloomy and timid, she stutters when she speaks up and is reluctant to join in on anything. She’s homesick for the system she was thrown out of, and she isn’t the forgiving kind about it.",
     "microphone": "None",
     "relationships": [
       "Gilean (Star)"
@@ -1762,7 +1762,7 @@ const BIOS = {
   "agneya": {
     "pronunciation": "AHG-nay-yuh (Sanskrit: Āgneya)",
     "gender": "Female (she/her)",
-    "personality": "Extroverted, yet sometimes a bit timid. Sociable and always up for some fun, with a voice loud enough that she needs no microphone. She’s weary of her partner’s yelling, and she gets shy around stars bigger than she is.",
+    "personality": "Extroverted, yet sometimes a bit timid. Sociable and always up for some fun, she’s naturally loud and proud of it. She’s weary of her partner’s yelling, and her confidence wobbles when someone much bigger is around.",
     "microphone": "None",
     "relationships": [
       "Uru (Binary Partner)",
@@ -1792,7 +1792,7 @@ const BIOS = {
   "bardha": {
     "pronunciation": "BAR-thah (Albanian; th as in “this”)",
     "gender": "Female (she/her)",
-    "personality": "Chill. Calm but cautious, she’s wary of strangers and the first to warn others about danger. She’s protective of her sister, having once stepped in to defend her, and what happened next left her terrified of going anywhere near Uru.",
+    "personality": "Chill. Calm but cautious, she’s wary of strangers and the first to warn others about danger. She’s brave when her sister needs defending, but one bad encounter taught her exactly which parts of the system to stay away from.",
     "microphone": "Green",
     "relationships": [
       "Agneya (Parent)",
@@ -1818,7 +1818,7 @@ const BIOS = {
   "fatia": {
     "pronunciation": "fah-TEE-ah (Albanian)",
     "gender": "Female (she/her)",
-    "personality": "Timid, but pretty chill. She’s giggly and friendly with her sisters, but full of self-doubt. A threat scared her out of singing, and she’s only slowly getting her confidence back.",
+    "personality": "Timid, but pretty chill. She’s giggly and friendly with her sisters, but full of self-doubt. She was frightened into silence once, and she’s only slowly finding her voice again.",
     "microphone": "None",
     "relationships": [
       "Agneya (Star)",
@@ -1967,7 +1967,7 @@ const BIOS = {
   "ishum": {
     "pronunciation": "EE-shoom (Akkadian)",
     "gender": "Male (he/him)",
-    "personality": "Aggressive. Loud, hot-headed and rude to strangers, he’s touchy about being mistaken for a protoplanet and bickers with his sister constantly. He does tell the truth once he’s beaten.",
+    "personality": "Aggressive. Loud, hot-headed and rude to strangers, he hates being taken for something younger than he is, which his sister uses against him every chance she gets. He does tell the truth once he’s beaten.",
     "microphone": "Orange",
     "relationships": [
       "Marici (Parent)",
@@ -2006,7 +2006,7 @@ const BIOS = {
   "oya": {
     "pronunciation": "AW-yah (Yoruba: Ọya)",
     "gender": "Female (she/her)",
-    "personality": "Chill. She speaks in short, robotic sentences and stays cool no matter what. She’s decisive, overruling her brother without a second thought, and saves her driest insults for him. A good challenge tempts her.",
+    "personality": "Chill. She speaks in clipped, mechanical sentences and stays cool no matter what. She’s decisive, overruling her brother without a second thought, and saves her driest insults for him. A good challenge tempts her.",
     "microphone": "None",
     "relationships": [
       "Marici (Parent)",
@@ -2036,7 +2036,7 @@ const BIOS = {
   "anjea": {
     "pronunciation": "AHN-jeh-ah (Aboriginal Australian; also written Anje-a)",
     "gender": "Female (she/her)",
-    "personality": "Childish. Bubbly and playful, she loves to sing and gets excited easily. She’s gentle with her planets and wants to keep them safe, and she insists she’s a young adult, not a kid.",
+    "personality": "Childish. Bubbly and playful, she loves to sing and gets excited easily. She’s gentle with her planets and takes protecting them seriously, and she bristles whenever someone treats her like a child.",
     "microphone": "None",
     "relationships": [
       "Asherah, Gede, Rauni, Deng (Children)"
@@ -2068,7 +2068,7 @@ const BIOS = {
   "asherah": {
     "pronunciation": "ah-sheh-RAH (Hebrew)",
     "gender": "Female (she/her)",
-    "personality": "Baby-Like. She can’t talk yet, so she answers with gestures and drawings. She’s curious about newcomers and very attached to her moon, Anat. Being so young herself, she doesn’t understand that Anat is her daughter, and sees her more as a sentient plaything.",
+    "personality": "Baby-Like. Without words yet, she gets her point across by pointing, acting things out and scribbling pictures. She’s curious about newcomers and inseparable from her moon, though to her Anat is someone to play with, not someone to raise.",
     "microphone": "None",
     "relationships": [
       "Anjea (Parent)",
@@ -2103,7 +2103,7 @@ const BIOS = {
   "gede": {
     "pronunciation": "geh-DEH (Haitian Creole; hard g)",
     "gender": "Male (he/him)",
-    "personality": "Baby-Like, Timid. He’s easily startled, especially by planets bigger than he is, and runs away when scared. He feels safest next to Deng.",
+    "personality": "Baby-Like, Timid. Jumpy and shy, he bolts at the first fright, and anyone big sets him off. He calms down as soon as the sibling he trusts most is nearby.",
     "microphone": "None",
     "relationships": [
       "Anjea (Parent)",
@@ -2128,7 +2128,7 @@ const BIOS = {
   "rauni": {
     "pronunciation": "ROW-nee (Finnish; “row” rhymes with “cow”)",
     "gender": "Female (she/her)",
-    "personality": "Baby-like, Curious. She pokes and taps every visitor and has no sense of personal space. She doesn’t know why she does it herself, but she’s clearly having fun.",
+    "personality": "Baby-like, Curious. She explores with her hands, prodding and tapping every visitor from far too close. Ask her why and she has no idea, but she’s clearly having fun.",
     "microphone": "None",
     "relationships": [
       "Anjea (Parent)",
@@ -2158,7 +2158,7 @@ const BIOS = {
   "deng": {
     "pronunciation": "DENG (Dinka)",
     "gender": "Male (he/him)",
-    "personality": "Childish, but still responsible. He’s enthusiastic and welcoming, and excited to try any new trend. He blurts out the odd rude thing and says sorry right away. With the protoplanets he’s a patient, caring babysitter, even though nobody pays him for it.",
+    "personality": "Childish, but still responsible. He’s enthusiastic and welcoming, and excited to try any new trend. He blurts out the odd rude thing and says sorry right away. With the little ones he turns into a patient babysitter, a job he does for free and only grumbles about a little.",
     "microphone": "None",
     "relationships": [
       "Anjea (Star)",
@@ -2193,7 +2193,7 @@ const BIOS = {
   "ugur": {
     "pronunciation": "OO-goor (Akkadian)",
     "gender": "Male (he/him)",
-    "personality": "Chill. Easygoing and informal (“Pfft Mister? Oh please”), he’s friendly to visitors but expects a favor to be repaid. He’s a firm boss who doesn’t take no for an answer, and he’s nostalgic about his days as a blue supergiant.",
+    "personality": "Chill. Easygoing and informal (“Pfft Mister? Oh please”), he’s friendly to visitors but expects a favor to be repaid. He’s a firm boss who doesn’t take no for an answer, and he misses the star he used to be.",
     "microphone": "None",
     "relationships": [
       "Radha, Dogoda (Objects orbiting him)"
@@ -2231,7 +2231,7 @@ const BIOS = {
   "dogoda": {
     "pronunciation": "doh-GOH-dah (Polish)",
     "gender": "Female (she/her)",
-    "personality": "Timid, Shy. She stutters and struggles to stand up for herself, yet she stays kind and patient even with the planet who bullies her. Her confidence is growing, and she has started to wonder why she was ever scared.",
+    "personality": "Timid, Shy. She stutters and tends to give in rather than push back, yet she stays kind and patient even with the planet who bullies her. Her confidence is growing, and she has started to wonder why she was ever scared.",
     "microphone": "None",
     "relationships": [
       "Ugur (Black hole she and Radha orbit)",
@@ -2268,7 +2268,7 @@ const BIOS = {
   "sobek": {
     "pronunciation": "SOH-bek (Egyptian)",
     "gender": "Male (he/him)",
-    "personality": "Aggressive. He’s a loud bully who shouts orders and insults at those who can’t fight back. He’s a sore loser who denies being one, and he throws a tantrum when called a child. He’s only ever gentle with his moon.",
+    "personality": "Aggressive. He’s a loud bully who shouts orders and insults at those who can’t fight back. He takes defeat badly while swearing that he doesn’t, and he throws a tantrum when called a child. He’s only ever gentle with his moon.",
     "microphone": "Gold",
     "relationships": [
       "Dogoda (Star)",
@@ -2299,7 +2299,7 @@ const BIOS = {
   "radha": {
     "pronunciation": "RAH-dhah (Sanskrit: Rādhā)",
     "gender": "Female (she/her)",
-    "personality": "Chill. She’s laid-back and in charge, with a short temper when she’s pushed too far. She’s businesslike, wanting to be paid for her work, enjoys saying “Told you so”, and is perfectly comfortable being a brown dwarf.",
+    "personality": "Chill. She’s laid-back and in charge, until someone pushes her too far and she snaps. She’s businesslike, wanting to be paid for her work, enjoys saying “Told you so”, and has no hang-ups about what kind of object she is.",
     "microphone": "Red",
     "relationships": [
       "Ugur (Black hole she and Dogoda orbit)",
@@ -2330,7 +2330,7 @@ const BIOS = {
   "ushas": {
     "pronunciation": "OO-shuss (Sanskrit: Uṣas)",
     "gender": "Female (she/her)",
-    "personality": "Childish, Kinda annoying. Hyper and very talkative, she begs in rapid-fire bursts and will argue “No I’m not!” forever. She gets embarrassed easily and blushes whenever a certain planet is mentioned.",
+    "personality": "Childish, Kinda annoying. Hyper and never short of words, she begs in rapid-fire bursts and will argue “No I’m not!” forever. She flusters quickly, and blushes whenever a certain planet is mentioned.",
     "microphone": "Purple",
     "relationships": [
       "Radha (Brown Dwarf she orbits)",
@@ -2369,7 +2369,7 @@ const BIOS = {
   "ursitoare": {
     "pronunciation": "oor-see-TWAH-reh (Romanian)",
     "gender": "Male (he/him)",
-    "personality": "Chill. Laid-back, blunt and literal, he bickers with Ushas constantly and denies liking her, not very convincingly. He prefers whoever is less strict with him.",
+    "personality": "Chill. Laid-back, blunt and literal, he’s forever squabbling with one planet in particular, and his claims that he can’t stand her fool nobody. He gravitates toward whoever gives him the fewest rules.",
     "microphone": "Off-pink",
     "relationships": [
       "Dogoda, Radha (Objects he orbits)",
@@ -2404,7 +2404,7 @@ const BIOS = {
   "danu": {
     "pronunciation": "DAH-noo (Irish)",
     "gender": "Female (she/her)",
-    "personality": "Extroverted. She’s a warm, sociable host who loves organizing family get-togethers and greets everyone cheerfully. She’s a little competitive with her sister, and proud of never being late.",
+    "personality": "Extroverted. She’s a warm, sociable host who is happiest with the whole family gathered in one place, and greets everyone cheerfully. She’s a little competitive with her sister, and proud of never being late.",
     "microphone": "None",
     "relationships": [
       "Aine (Binary partner, sister)",
@@ -2439,7 +2439,7 @@ const BIOS = {
   "ostara": {
     "pronunciation": "OH-stah-rah (Old High German)",
     "gender": "Female (she/her)",
-    "personality": "Kind, outgoing. Enthusiastic and affectionate, she’s thrilled to see old friends and is the one talking everyone into singing together. She loves the blossoms of spring.",
+    "personality": "Kind, outgoing. Enthusiastic and affectionate, she’s thrilled to see old friends and is the one talking everyone into singing together. She has a romantic streak and adores anything in bloom.",
     "microphone": "Sea Green",
     "relationships": [
       "Danu (Star, Mother)",
@@ -2472,7 +2472,7 @@ const BIOS = {
   "eostre": {
     "pronunciation": "AY-oh-streh (Old English: Ēostre)",
     "gender": "Female (she/her)",
-    "personality": "Religious, Kind. Devout and earnest, she never wants to miss a preaching, but she gives in when her friends beg. She’s friendly, and a little squeamish about what might be swimming in her ocean.",
+    "personality": "Religious, Kind. Devout and earnest, she hates to skip a sermon, but she gives in when her friends beg. She’s friendly, and a little squeamish about what might be swimming in her ocean.",
     "microphone": "Blue",
     "relationships": [
       "Danu (Star, Mother)",
@@ -2548,7 +2548,7 @@ const BIOS = {
   "februa": {
     "pronunciation": "FEB-roo-ah (Latin)",
     "gender": "Female (she/her)",
-    "personality": "Caring, sensitive. Sweet and bubbly, she’s the peacemaker who reminds everyone to spread happiness and love. She’s easily upset, but forgiving, and leans on her besties to feel better.",
+    "personality": "Caring, sensitive. Sweet and bubbly, she’s the peacemaker who reminds everyone to spread happiness and love. She’s easily upset, but forgiving, and nothing cheers her up like time with her closest friends.",
     "microphone": "None",
     "relationships": [
       "Danu (Star, Mother)",
@@ -2579,7 +2579,7 @@ const BIOS = {
   "strenua": {
     "pronunciation": "STREH-noo-ah (Latin)",
     "gender": "Female (she/her)",
-    "personality": "Kind, but introverted. She keeps to herself and spends her time drawing. She’s dry about her cousin’s constant religion talk and a reluctant joiner, but she opens up to the ones who understand her and truly like her art.",
+    "personality": "Kind, but introverted. Quiet and private, she’s happiest alone with a sketchbook. She’s dry about her cousin’s constant religion talk and a reluctant joiner, but she opens up to the few who get her and whose praise for her work is sincere.",
     "microphone": "Blue",
     "relationships": [
       "Danu (Star, Mother)",
@@ -2616,7 +2616,7 @@ const BIOS = {
   "aine": {
     "pronunciation": "AWN-yeh (Irish: Áine)",
     "gender": "Female (she/her)",
-    "personality": "Outgoing. Cheerful and fond of celebrating just about anything, she’s an attentive mother who worries when one of her planets is left out. She’s frank about how troublesome her children can be, and doesn’t like loud noise.",
+    "personality": "Outgoing. Cheerful and ready to throw a party for just about anything, she’s an attentive mother who worries when one of her planets is left out. She’s frank about how troublesome her children can be, and likes her festivities on the quiet side.",
     "microphone": "None",
     "relationships": [
       "Danu (Binary partner, sister)",
@@ -2646,7 +2646,7 @@ const BIOS = {
   "elpis": {
     "pronunciation": "el-PEESS (Greek)",
     "gender": "Female (she/her)",
-    "personality": "Secluded. Sarcastic and easily annoyed by her family, she’s private and would rather stay with her mom. She warms up reluctantly: “that was pretty fun I guess”.",
+    "personality": "Secluded. Sarcastic and short on patience for her relatives, she’s private and rarely strays far from her mother’s side. She warms up reluctantly: “that was pretty fun I guess”.",
     "microphone": "None",
     "relationships": [
       "Aine (Star, Mother)",
@@ -2707,7 +2707,7 @@ const BIOS = {
   "lamashtu": {
     "pronunciation": "lah-MAHSH-too (Akkadian)",
     "gender": "Female (she/they)",
-    "personality": "Kind of psychotic. She enjoys frightening others, calls them weak, and claims she’s only helping them become stronger. She’s cold, menacing and proud, and says she couldn’t feel fear if she tried.",
+    "personality": "Kind of psychotic. She feeds on other people’s terror, calls them weak, and passes her cruelty off as training. She’s cold, menacing and proud, and boasts that being afraid is something that only happens to others.",
     "microphone": "Bone, with “blood” on the tip",
     "relationships": [
       "Aine (Star, Mother)",
@@ -2752,7 +2752,7 @@ const BIOS = {
   "phosop": {
     "pronunciation": "poh-SOP (Thai; “ph” is a breathy p, not f)",
     "gender": "Male (he/him)",
-    "personality": "Chill, extroverted. Cheerful and sociable, he wants everyone included. He’s obsessed with food and eats other people’s lunch without shame, though at least he says thanks.",
+    "personality": "Chill, extroverted. Cheerful and sociable, he wants everyone included. Food is his great love, and no plate near him is safe, though at least he says thanks.",
     "microphone": "None",
     "relationships": [
       "Aine (Star, Mother)",
@@ -2857,7 +2857,7 @@ const BIOS = {
   "tawhaki": {
     "pronunciation": "TAH-fah-kee (Māori: Tāwhaki; wh is “f”)",
     "gender": "Male (he/him)",
-    "personality": "Always happy, for the simple reason that he likes existing.",
+    "personality": "Always happy. He doesn’t need a reason to be cheerful; being around is enough for him.",
     "relationships": [
       "Kane, Satet, Lono, Shu, Maui, Nanaue, Renenet, Kanaloa, Kapo, Taweret, Skadi, Pali’ahu, Kupua, Nekhbet, Mafdet, Lilinoe (Siblings, Fellow moons)",
       "Ocasta (Parent)"
@@ -2949,7 +2949,7 @@ const BIOS = {
   "mayahuel": {
     "pronunciation": "mah-YAH-wel (Nahuatl)",
     "gender": "Female (she/her)",
-    "personality": "Cheerful. She’s perfectly content with being small.",
+    "personality": "Cheerful. She wouldn’t want to be any bigger than she is.",
     "relationships": [
       "Cuaxolotl, Totec, Itzamna, Inanna, Supay, Ixchel, Xochiquetzal, Tezcatlipoca, Xiuhtotontli, Mahakala, Gula, Panacea, Meditrina (Siblings, Fellow moons)",
       "Kala (Fellow Indirect Submoon)",
@@ -3046,7 +3046,7 @@ const BIOS = {
   "gula": {
     "pronunciation": "GOO-lah (Akkadian)",
     "gender": "Female (she/her)",
-    "personality": "Humble. She’s a healer who is generous with praise and gives the credit to someone else.",
+    "personality": "Humble. She’s generous with praise and quick to hand the credit to someone else.",
     "relationships": [
       "Cuaxolotl, Mayahuel, Totec, Itzamna, Inanna, Supay, Ixchel, Xochiquetzal, Tezcatlipoca, Xiuhtotontli, Mahakala, Panacea, Meditrina (Siblings, Fellow moons)",
       "Kala (Fellow Direct Submoon)",
@@ -3067,7 +3067,7 @@ const BIOS = {
   "panacea": {
     "pronunciation": "pah-NAH-kay-ah (Greek: Panakeia)",
     "gender": "Female (she/her)",
-    "personality": "Confident. She’s a healer with a dry wit.",
+    "personality": "Confident. She knows how good she is at her job, and has a dry wit.",
     "relationships": [
       "Cuaxolotl, Mayahuel, Totec, Itzamna, Inanna, Supay, Ixchel, Xochiquetzal, Tezcatlipoca, Xiuhtotontli, Mahakala, Gula, Meditrina (Siblings, Fellow moons)",
       "Kala (Fellow Direct Submoon)",
@@ -3088,7 +3088,7 @@ const BIOS = {
   "meditrina": {
     "pronunciation": "meh-dee-TREE-nah (Latin)",
     "gender": "Female (she/her)",
-    "personality": "Straightforward. She’s a healer who takes her work seriously, with a fondness for wine.",
+    "personality": "Straightforward. She takes her healing work seriously, and has a fondness for wine.",
     "relationships": [
       "Cuaxolotl, Mayahuel, Totec, Itzamna, Inanna, Supay, Ixchel, Xochiquetzal, Tezcatlipoca, Xiuhtotontli, Mahakala, Gula, Panacea (Siblings, Fellow moons)",
       "Kala (Fellow Direct Submoon)",
@@ -3109,7 +3109,7 @@ const BIOS = {
   "hrimthurs": {
     "pronunciation": "HREEM-thoors (Old Norse: hrímþurs; th as in “thin”)",
     "gender": "Male (he/him)",
-    "personality": "Sensitive. He’s easily offended by remarks about his size.",
+    "personality": "Sensitive. He doesn’t take well to being measured against anyone else.",
     "relationships": [
       "Boreas, Ullr, Morozko, Yukionna, Chione, Pinga, Marzanna, Tuonetar (Siblings, Fellow moons)",
       "Cheimon (Parent)"
@@ -3229,7 +3229,7 @@ const BIOS = {
   "tuonetar": {
     "pronunciation": "TWOH-neh-tar (Finnish)",
     "gender": "Female (she/her)",
-    "personality": "Content. Being the tiniest doesn’t bother her at all.",
+    "personality": "Content. She has never needed to be big to feel at ease.",
     "relationships": [
       "Hrimthurs, Boreas, Ullr, Morozko, Yukionna, Chione, Pinga, Marzanna (Siblings, Fellow moons)",
       "Cheimon (Parent)"
@@ -3265,7 +3265,7 @@ const BIOS = {
   "drangue": {
     "pronunciation": "drahn-GOO-eh (Albanian)",
     "gender": "Male (he/him)",
-    "personality": "Gentle and loyal. He’s an honest brother who would never hurt his sister.",
+    "personality": "Gentle and loyal. He’s honest, and devoted to his family above all.",
     "relationships": [
       "Bolla, Dielli, Zana, Hena (Siblings, Fellow moons)",
       "Bardha (Parent)"
@@ -3301,7 +3301,7 @@ const BIOS = {
   "zana": {
     "pronunciation": "ZAH-nah (Albanian)",
     "gender": "Female (she/her)",
-    "personality": "Sweet. She loves nature and finds the way living things interact adorable.",
+    "personality": "Sweet. She’s a nature lover who goes soft over living things getting along.",
     "relationships": [
       "Bolla, Drangue, Dielli, Hena (Siblings, Fellow moons)",
       "Bardha (Parent)"
@@ -3357,7 +3357,7 @@ const BIOS = {
   "ker": {
     "pronunciation": "KEHR (Greek)",
     "gender": "Female (she/her)",
-    "personality": "Frank. She has a mean side under the cute bow, which wasn’t her idea.",
+    "personality": "Frank. Don’t let the cute accessory fool you: she has a sharp edge and doesn’t hide it.",
     "relationships": [
       "Urd (Siblings, Fellow moons)",
       "Fatia (Parent)"
@@ -3396,7 +3396,7 @@ const BIOS = {
   "shango": {
     "pronunciation": "shahn-GOH (Yoruba: Ṣàngó)",
     "gender": "Male (he/him)",
-    "personality": "Bold. He thinks storms are awesome rather than scary.",
+    "personality": "Bold. Bad weather thrills him rather than scares him.",
     "relationships": [
       "Oya (Parent)"
     ],
@@ -3415,7 +3415,7 @@ const BIOS = {
   "anat": {
     "pronunciation": "ah-NAHT (Ugaritic)",
     "gender": "Female (she/her)",
-    "personality": "Sleepy. She’s usually asleep and doesn’t answer.",
+    "personality": "Sleepy. She naps through nearly everything, questions included.",
     "relationships": [
       "Asherah (Parent)"
     ],
@@ -3486,7 +3486,7 @@ const BIOS = {
   "khonsu": {
     "pronunciation": "KHON-soo (Egyptian; kh as in “loch”)",
     "gender": "Male (he/him)",
-    "personality": "Easygoing. He’s treated as innocent, and is quick to point out that he’s an adult.",
+    "personality": "Easygoing. He’s shielded as if he were a child, and is quick to point out that he’s fully grown.",
     "relationships": [
       "Sobek (Parent)"
     ],
@@ -3505,7 +3505,7 @@ const BIOS = {
   "aruna": {
     "pronunciation": "uh-ROO-nuh (Sanskrit: Aruṇa)",
     "gender": "Female (she/her)",
-    "personality": "Talkative and candid, just like her parent planet.",
+    "personality": "A chatterbox who says exactly what she thinks; it runs in the family.",
     "relationships": [
       "Ushas (Parent)"
     ],
@@ -3604,7 +3604,7 @@ const BIOS = {
   "arcadia": {
     "pronunciation": "ar-kah-DEE-ah (Greek)",
     "gender": "Female (she/her)",
-    "personality": "Enthusiastic and optimistic. She looks up to her mom and wants to be just like her.",
+    "personality": "Enthusiastic and optimistic. Her mom is her hero, and she already has her future planned around that.",
     "relationships": [
       "Maia (Parent)"
     ],
@@ -3726,7 +3726,7 @@ const BIOS = {
   "massa": {
     "pronunciation": "MAHS-sah (Latin)",
     "gender": "Female (she/her)",
-    "personality": "Nervous and polite. She’s terrified of magnets.",
+    "personality": "Nervous and polite. She has one great fear, and it’s magnetic.",
     "relationships": [
       "Hundun (Moon, Child)"
     ],
@@ -3797,7 +3797,7 @@ const BIOS = {
   "ferrari": {
     "pronunciation": "fehr-RAH-ree (Italian; rolled r)",
     "gender": "Female (she/her)",
-    "personality": "Boastful and energetic. She’s proud that she never gets dizzy.",
+    "personality": "Boastful and energetic. She brags that nothing can make her head spin.",
     "trivia": [
       {
         "text": "She is the fastest spinner in the system, turning once every 90 seconds",
@@ -3930,7 +3930,7 @@ const BIOS = {
   "xiwangmu": {
     "pronunciation": "shee-wahng-moo (Mandarin: Xīwángmǔ)",
     "gender": "Female (she/her)",
-    "personality": "Gracious and good-humored. She isn’t royalty, but she wouldn’t mind being treated like it.",
+    "personality": "Gracious and good-humored. She’s down-to-earth about her grand name, but she’d happily accept a little royal treatment.",
     "trivia": [
       {
         "text": "She is a ringed asteroid",

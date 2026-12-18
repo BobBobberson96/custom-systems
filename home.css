@@ -91,3 +91,6 @@ html, body {
 .downloads code { color: var(--text); }
 .downloads .sections { margin-top: 1rem; grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr)); }
 .downloads .note { font-size: 0.85rem; }
+
+/* the line under the systems' names */
+.home .subtitle.tagline { margin-top: -1.6rem; font-size: 0.95rem; }

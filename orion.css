@@ -1,0 +1,77 @@
+.page-content.orion-content { max-width: 56rem; }
+
+/* ---------- Controls ---------- */
+.orion-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.5rem;
+  margin-bottom: 1rem;
+}
+.view-switch { display: flex; gap: 0.5rem; }
+.view-btn {
+  padding: 0.5rem 1rem;
+  background: var(--panel);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.view-btn:hover, .view-btn:focus-visible { border-color: var(--accent); outline: none; }
+.view-btn[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #0b1020; }
+.route-toggle { display: flex; align-items: center; gap: 0.5rem; color: var(--muted); cursor: pointer; }
+.route-toggle input { width: 1.1rem; height: 1.1rem; accent-color: var(--accent); }
+
+/* ---------- The map ---------- */
+.orion-map {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: rgba(8, 10, 22, 0.85);
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+}
+.nebula-edge { fill: none; stroke: rgba(255, 160, 210, 0.35); stroke-width: 1; stroke-dasharray: 3 5; }
+.nebula-name { fill: #f0a8d0; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; }
+
+.place { cursor: pointer; outline: none; }
+.place-hit { fill: transparent; stroke: transparent; stroke-width: 1.5; }
+.place:hover .place-hit, .place:focus-visible .place-hit { stroke: var(--accent); }
+.place.selected .place-hit { stroke: #fff; }
+.place-name { fill: var(--text); font-size: 15px; font-weight: 600; paint-order: stroke; stroke: #05060d; stroke-width: 4px; }
+
+.route { stroke: #8fe3d6; stroke-width: 2; }
+.route.jump { stroke-dasharray: 6 6; }
+.route-arrow { fill: #8fe3d6; }
+.leg-dot { fill: #0b1020; stroke: #8fe3d6; stroke-width: 1.5; }
+.leg-num { fill: #8fe3d6; font-size: 11px; font-weight: 700; }
+
+.scale-bar { stroke: var(--muted); stroke-width: 2; }
+.scale-text { fill: var(--muted); font-size: 12px; }
+
+.orion-note { margin: 0.6rem 0 1.5rem; color: var(--muted); font-size: 0.9rem; }
+
+/* ---------- The chosen system ---------- */
+.orion-info, .orion-legs {
+  margin-bottom: 1.5rem;
+  padding: 1.25rem;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+}
+.orion-info h2, .orion-legs h2 { margin: 0 0 0.4rem; font-size: 1.3rem; font-weight: 500; }
+.orion-info p, .orion-legs p { margin: 0 0 0.9rem; line-height: 1.5; }
+.orion-facts { display: grid; grid-template-columns: auto 1fr; gap: 0.3rem 1.25rem; margin: 0 0 1rem; }
+.orion-facts dt { color: var(--muted); }
+.orion-facts dd { margin: 0; font-variant-numeric: tabular-nums; }
+.orion-link { color: var(--accent); }
+
+/* ---------- The route, leg by leg ---------- */
+.orion-legs ol { margin: 0 0 0.9rem; padding-left: 1.4rem; }
+.orion-legs li { margin-bottom: 0.6rem; line-height: 1.45; }
+.orion-legs li::marker { color: #8fe3d6; font-weight: 700; }
+.leg-far { margin-left: 0.6rem; color: #8fe3d6; font-variant-numeric: tabular-nums; }
+.leg-how { display: block; color: var(--muted); }
+.orion-legs .leg-total { margin: 0; color: var(--muted); }

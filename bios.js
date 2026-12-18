@@ -124,7 +124,12 @@ const BIOS = {
         "details": [
           {
             "text": "The impact also cost him one of his eyes",
-            "details": []
+            "details": [
+              {
+                "text": "He brings it up every time Aestuan is mentioned, and cannot let it go",
+                "details": []
+              }
+            ]
           }
         ]
       },
@@ -188,10 +193,6 @@ const BIOS = {
       },
       {
         "text": "She and Shiva are roughly the same age, though she thinks Shiva is slightly older",
-        "details": []
-      },
-      {
-        "text": "She says Murugan brings up his eye every time Aestuan is mentioned",
         "details": []
       },
       {
@@ -428,7 +429,12 @@ const BIOS = {
       },
       {
         "text": "She says she’s very good at blackjack, especially when she’s the dealer",
-        "details": []
+        "details": [
+          {
+            "text": "Athos, who taught her, says she is by far the best player in the belt and has overtaken him",
+            "details": []
+          }
+        ]
       },
       {
         "text": "She is named after the Alusi of Earth, fertility, and mortality in Igbo mythology",
@@ -454,10 +460,6 @@ const BIOS = {
             "details": []
           }
         ]
-      },
-      {
-        "text": "He says Ala is by far the best blackjack player in the belt, even though he was the one who taught her",
-        "details": []
       },
       {
         "text": "He is named after a giant in Greek mythology",
@@ -1091,10 +1093,6 @@ const BIOS = {
         ]
       },
       {
-        "text": "She says Inanna is usually the one who starts the arguments, thanks to her dirty mouth",
-        "details": []
-      },
-      {
         "text": "She is named after the female counterpart of the Aztec god Xolotl",
         "details": []
       }
@@ -1153,7 +1151,12 @@ const BIOS = {
       },
       {
         "text": "She despises Totec",
-        "details": []
+        "details": [
+          {
+            "text": "She is usually the one who starts their arguments, as her dirty mouth is a huge argument starter",
+            "details": []
+          }
+        ]
       },
       {
         "text": "She has a dirty mouth, leading her to get in trouble often",
@@ -1275,7 +1278,12 @@ const BIOS = {
       },
       {
         "text": "He tries to act tough, but is actually quite childish",
-        "details": []
+        "details": [
+          {
+            "text": "He doesn’t keep the act up around Kala, who is basically his son at this point",
+            "details": []
+          }
+        ]
       },
       {
         "text": "He is just barely smaller than Inanna, who calls him “Little Bro”, which he hates",
@@ -1301,10 +1309,6 @@ const BIOS = {
     "trivia": [
       {
         "text": "He became a submoon by orbiting a little too close to Mahakala, allowing him to capture Kala",
-        "details": []
-      },
-      {
-        "text": "Mahakala doesn’t act tough around him, as Kala is basically his son at this point",
         "details": []
       }
     ]

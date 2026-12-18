@@ -15,6 +15,7 @@ const NEBULA = { name: "Orion Nebula", ra: 5.5837, dec: -5.319, dist: 398.5, rad
 // label: which way the name sits from the dot, per view ([1, 0] = to the right).
 // real: a real star.  core: only named in the close-up of the nebula's heart.
 // far: the views it falls outside of (shown as an arrow at the map's edge).
+// skip: the views it is left out of altogether (to keep the edge arrows apart).
 const PLACES = [
   {
     id: "aurvandill", name: "Aurvandill", ra: 5.55, dec: -3.0, dist: 375.0, color: "#ffd53a",
@@ -78,10 +79,46 @@ const PLACES = [
     what: "A real star: the blue supergiant at Orion's foot and the constellation's brightest star. It is much closer to Earth than the nebula.",
     label: { sky: [0, -1], side: [0, -1] },
   },
+  {
+    id: "sigma", name: "Sigma Orionis", ra: 5.6458, dec: -2.6001, dist: 387, real: true,
+    what: "A real system of at least five stars just below Orion's Belt. Its light is what makes the gas behind the Horsehead Nebula glow.",
+    label: { sky: [-1, 0], side: [1, 0] },
+  },
+  {
+    id: "iota", name: "Iota Orionis", ra: 5.5906, dec: -5.9099, dist: 412, real: true,
+    what: "A real star, also called Hatysa: the brightest star of Orion's Sword, at its southern tip. From Earth, Ugur sits almost exactly in front of it.",
+    label: { sky: [-1, 0], side: [1, 0] },
+  },
+  {
+    id: "ori42", name: "42 Orionis", ra: 5.5898, dec: -4.8384, dist: 271, real: true, far: ["side"],
+    what: "A real star at the northern end of Orion's Sword, lighting up the Running Man Nebula. Its measured distance puts it well in front of the Orion Nebula, though it may really belong with it.",
+    label: { sky: [1, 0], side: [1, 0] },
+  },
+  {
+    id: "eta", name: "Eta Orionis", ra: 5.4079, dec: -2.3971, dist: 299, real: true, far: ["side"],
+    what: "A real system of several hot blue stars west of Orion's Belt, somewhat closer to Earth than the Belt is.",
+    label: { sky: [0, -1], side: [0, -1] },
+  },
+  {
+    id: "betelgeuse", name: "Betelgeuse", ra: 5.9195, dec: 7.4071, dist: 168, real: true, far: ["sky", "side"],
+    what: "A real star: the red supergiant at Orion's shoulder, so large that it would swallow the orbit of Mars. It is expected to explode as a supernova one day.",
+    label: { sky: [0, -1], side: [0, -1] },
+  },
+  {
+    id: "bellatrix", name: "Bellatrix", ra: 5.4189, dec: 6.3497, dist: 77, real: true, far: ["sky", "side"], skip: ["side"],
+    what: "A real star: the blue giant at Orion's other shoulder. It is by far the closest of Orion's bright stars to Earth.",
+    label: { sky: [0, -1], side: [0, -1] },
+  },
+  {
+    id: "saiph", name: "Saiph", ra: 5.7959, dec: -9.6696, dist: 198, real: true, far: ["sky", "side"], skip: ["side"],
+    what: "A real star: the blue supergiant at Orion's knee, opposite Rigel.",
+    label: { sky: [0, -1], side: [0, -1] },
+  },
 ];
 const BY_ID = Object.fromEntries(PLACES.map((p) => [p.id, p]));
 const CORE = ["anjea", "trapezium", "theta2"]; // what the close-up shows
 const BELT = ["mintaka", "alnilam", "alnitak"];
+const SWORD = ["ori42", "trapezium", "iota"];
 
 // Part 5: stranded when the wormhole home closes, Cheimon and Ullr cross Orion.
 const ROUTE = [
@@ -132,6 +169,7 @@ function el(tag, className, text) {
   return e;
 }
 const isFar = (p, view) => (p.far || []).includes(view);
+const isSkipped = (p, view) => (p.skip || []).includes(view);
 
 // Where everything is on the picture for one view: pixel positions and the scale used.
 // Places outside the frame are pinned to its edge, in their direction.
@@ -229,6 +267,13 @@ function draw(L) {
     map.append(svg("text", { x: bx + 14, y: by + 4, class: "belt-name" }, "Orion's Belt"));
   }
 
+  // Orion's Sword: the same, hanging below the Belt through the nebula
+  if (SWORD.every((id) => !isFar(BY_ID[id], state.view))) {
+    map.append(svg("polyline", { points: SWORD.map((id) => L[id].join(",")).join(" "), class: "belt-line" }));
+    const [sx, sy] = L[SWORD[2]];
+    map.append(svg("text", { x: sx - 12, y: sy + 24, class: "belt-name", "text-anchor": "end" }, "Orion's Sword"));
+  }
+
   // Cheimon's route: one arrow per leg, numbered at its middle
   if (state.route) {
     ROUTE.forEach((leg, i) => {
@@ -250,6 +295,7 @@ function draw(L) {
   // the real stars first, then the systems on top; the nebula's core stars are only named in the close-up
   for (const p of [...PLACES.filter((p) => p.real), ...PLACES.filter((p) => !p.real)]) {
     const [x, y] = L[p.id];
+    if (isSkipped(p, state.view)) continue;
     if (isFar(p, state.view)) {
       // outside the frame: an arrow at the edge pointing its way
       const a = Math.atan2(y - H / 2, x - W / 2) / DEG;
@@ -257,7 +303,12 @@ function draw(L) {
       g.append(svg("circle", { cx: x, cy: y, r: 14, class: "place-hit" }),
         svg("path", { d: "M-6,-6 L7,0 L-6,6 Z", class: "edge-arrow", transform: `translate(${x},${y}) rotate(${a})` }));
       const left = x > W / 2;
-      g.append(svg("text", { x: x + (left ? 8 : -8), y: y + (y > H / 2 ? -14 : 22), class: "place-name", "text-anchor": left ? "end" : "start" }, p.name));
+      if (y < EDGE + 2) {
+        // pinned to the top edge: the name goes beside the arrow, clear of the Belt below
+        g.append(svg("text", { x: x + (left ? 14 : -14), y: y + 4, class: "place-name", "text-anchor": left ? "start" : "end" }, p.name));
+      } else {
+        g.append(svg("text", { x: x + (left ? 8 : -8), y: y + (y > H / 2 ? -14 : 22), class: "place-name", "text-anchor": left ? "end" : "start" }, p.name));
+      }
       clickable(g, p);
       map.append(g);
     } else if (p.core) {

@@ -23,6 +23,14 @@ const BIOS = {
         ]
       },
       {
+        "text": "He’s always late to Danu and Aine’s get-togethers, as he sometimes underestimates how much a lightyear is",
+        "details": []
+      },
+      {
+        "text": "He thinks Gilean is a pretty chill guy, and is happy he was able to save at least one of his children during Aestuan’s migration",
+        "details": []
+      },
+      {
         "text": "He is named after a figure in Germanic mythology",
         "details": []
       }
@@ -115,6 +123,10 @@ const BIOS = {
             "details": []
           }
         ]
+      },
+      {
+        "text": "He thinks Shiva and Parvati are fine children who behave well enough",
+        "details": []
       },
       {
         "text": "He is named after the Hindu god of victory and war",
@@ -375,11 +387,20 @@ const BIOS = {
             "details": [
               {
                 "text": "This incident lead her to be called the “Asteroid demon” by Tudigong",
-                "details": []
+                "details": [
+                  {
+                    "text": "She says he’s overexaggerating, as it was just a few asteroids in the eye",
+                    "details": []
+                  }
+                ]
               }
             ]
           }
         ]
+      },
+      {
+        "text": "She says she’s very good at blackjack, especially when she’s the dealer",
+        "details": []
       },
       {
         "text": "She is named after the Alusi of Earth, fertility, and mortality in Igbo mythology",
@@ -1282,6 +1303,10 @@ const BIOS = {
         "details": []
       },
       {
+        "text": "He thinks being called the king of the outer belt suits him well",
+        "details": []
+      },
+      {
         "text": "He is named after the King in Yellow in Cthulhu Mythos",
         "details": []
       }
@@ -1390,6 +1415,18 @@ const BIOS = {
             "details": []
           }
         ]
+      },
+      {
+        "text": "She thinks the proto-dwarves are by far the cutest things in the system",
+        "details": []
+      },
+      {
+        "text": "She and Mawu became best friends because they just connected well, both being the popular girls of the outskirts",
+        "details": []
+      },
+      {
+        "text": "She babysits the proto-dwarves when Malina or Tyr are away, since she gets along with them so well",
+        "details": []
       },
       {
         "text": "She is named after the Iranian goddess of water",
@@ -1541,6 +1578,10 @@ const BIOS = {
       },
       {
         "text": "He and Aulanerk are almost like brothers, they love to hang out",
+        "details": []
+      },
+      {
+        "text": "He only “kinda” likes being looked after by Tyr",
         "details": []
       },
       {

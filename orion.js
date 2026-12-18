@@ -1,7 +1,8 @@
 // ============================================================
-//  Orion map: where the six systems sit around the Orion Nebula, and the
-//  route Cheimon and Ullr take home in Part 5 of the mod.
-//  Positions are the ones the systems have in SpaceEngine
+//  Orion map (on the home page): where the six systems sit around the Orion
+//  Nebula, the real stars nearby, and the route Cheimon and Ullr take home in
+//  Part 5 of the mod.
+//  The systems' positions are the ones they have in SpaceEngine
 //  (tools/export_spaceengine.py and tools/export_se_systems.py).
 // ============================================================
 
@@ -10,6 +11,10 @@ const DEG = Math.PI / 180;
 
 // ra in hours, dec in degrees, dist in parsecs from Earth.
 const NEBULA = { name: "Orion Nebula", ra: 5.5837, dec: -5.319, dist: 398.5, radiusPc: 6 };
+
+// label: which way the name sits from the dot, per view ([1, 0] = to the right).
+// real: a real star.  core: only named in the close-up of the nebula's heart.
+// far: the views it falls outside of (shown as an arrow at the map's edge).
 const PLACES = [
   {
     id: "aurvandill", name: "Aurvandill", ra: 5.55, dec: -3.0, dist: 375.0, color: "#ffd53a",
@@ -41,8 +46,42 @@ const PLACES = [
     what: "A black hole orbited by the brown dwarf Radha and the white dwarf Dogoda, beyond the nebula. The farthest system from Aurvandill.",
     label: { sky: [1, 0], side: [1, 0] },
   },
+
+  // ---- real stars (catalogue positions; distances are approximate) ----
+  {
+    id: "trapezium", name: "Trapezium Cluster", ra: 5.5879, dec: -5.39, dist: 398.5, real: true, core: true,
+    what: "A real cluster of young, very hot stars at the heart of the Orion Nebula. Their light is what makes the nebula glow.",
+    label: { sky: [1, 0], side: [1, 0] },
+  },
+  {
+    id: "theta2", name: "Theta2 Orionis", ra: 5.5897, dec: -5.416, dist: 398.5, real: true, core: true,
+    what: "A real system of eight stars right beside the Trapezium. Ugur finds it by far the most interesting system around.",
+    label: { sky: [1, 0], side: [1, 0] },
+  },
+  {
+    id: "mintaka", name: "Mintaka", ra: 5.5334, dec: -0.299, dist: 380, real: true,
+    what: "A real star: the western end of Orion's Belt.",
+    label: { sky: [0, -1], side: [0, -1] },
+  },
+  {
+    id: "alnilam", name: "Alnilam", ra: 5.6036, dec: -1.202, dist: 385, real: true,
+    what: "A real star: the middle of Orion's Belt. Its distance is poorly known, so the map puts it level with the rest of the Belt.",
+    label: { sky: [0, -1], side: [0, -1] },
+  },
+  {
+    id: "alnitak", name: "Alnitak", ra: 5.6793, dec: -1.943, dist: 387, real: true,
+    what: "A real star: the eastern end of Orion's Belt.",
+    label: { sky: [0, -1], side: [0, -1] },
+  },
+  {
+    id: "rigel", name: "Rigel", ra: 5.2423, dec: -8.2017, dist: 264, real: true, far: ["sky", "side"],
+    what: "A real star: the blue supergiant at Orion's foot and the constellation's brightest star. It is much closer to Earth than the nebula.",
+    label: { sky: [0, -1], side: [0, -1] },
+  },
 ];
 const BY_ID = Object.fromEntries(PLACES.map((p) => [p.id, p]));
+const CORE = ["anjea", "trapezium", "theta2"]; // what the close-up shows
+const BELT = ["mintaka", "alnilam", "alnitak"];
 
 // Part 5: stranded when the wormhole home closes, Cheimon and Ullr cross Orion.
 const ROUTE = [
@@ -79,7 +118,7 @@ const VIEWS = {
 
 // ---------- Drawing ----------
 const SVG = "http://www.w3.org/2000/svg";
-const W = 800, H = 520, PAD = 70;
+const W = 800, H = 660, PAD = 56, EDGE = 30;
 function svg(tag, attrs = {}, text) {
   const e = document.createElementNS(SVG, tag);
   for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
@@ -92,25 +131,74 @@ function el(tag, className, text) {
   if (text != null) e.textContent = text;
   return e;
 }
+const isFar = (p, view) => (p.far || []).includes(view);
 
 // Where everything is on the picture for one view: pixel positions and the scale used.
+// Places outside the frame are pinned to its edge, in their direction.
 function layout(view) {
   const at = VIEWS[view].at;
-  const pts = [...PLACES, NEBULA].map(at);
+  const framed = PLACES.filter((p) => !isFar(p, view));
   const [nx, ny] = at(NEBULA), r = NEBULA.radiusPc;
-  const xs = [...pts.map((p) => p[0]), nx - r, nx + r], ys = [...pts.map((p) => p[1]), ny - r, ny + r];
+  const xs = [...framed.map((p) => at(p)[0]), nx - r, nx + r], ys = [...framed.map((p) => at(p)[1]), ny - r, ny + r];
   const minX = Math.min(...xs), maxX = Math.max(...xs), minY = Math.min(...ys), maxY = Math.max(...ys);
   const scale = Math.min((W - 2 * PAD - 120) / (maxX - minX), (H - 2 * PAD) / (maxY - minY));
   const px = ([x, y]) => [W / 2 + (x - (minX + maxX) / 2) * scale, H / 2 - (y - (minY + maxY) / 2) * scale];
   const out = { scale, nebula: [...px(at(NEBULA)), r * scale] };
-  for (const p of PLACES) out[p.id] = px(at(p));
+  for (const p of PLACES) {
+    let [x, y] = px(at(p));
+    if (isFar(p, view)) {
+      const dx = x - W / 2, dy = y - H / 2;
+      const k = Math.min((W / 2 - EDGE) / Math.abs(dx || 1e-9), (H / 2 - EDGE) / Math.abs(dy || 1e-9));
+      [x, y] = [W / 2 + dx * k, H / 2 + dy * k];
+    }
+    out[p.id] = [x, y];
+  }
   return out;
 }
 
 const state = { view: "sky", route: true, selected: "aurvandill" };
 const map = svg("svg", { viewBox: `0 0 ${W} ${H}`, class: "orion-map", role: "img" });
 map.setAttribute("aria-label", "Map of the six systems around the Orion Nebula");
+const closeup = svg("svg", { viewBox: "0 0 340 240", class: "orion-closeup", role: "img" });
+closeup.setAttribute("aria-label", "Close-up of the heart of the Orion Nebula");
 let shown = null; // the layout currently drawn (animated towards the chosen view)
+
+function select(id) {
+  state.selected = id;
+  draw(shown);
+  renderInfo();
+}
+function clickable(g, p) {
+  g.setAttribute("tabindex", 0);
+  g.setAttribute("role", "button");
+  g.setAttribute("aria-label", p.name);
+  g.addEventListener("click", () => select(p.id));
+  g.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); select(p.id); } });
+}
+
+// One place's dot and name, at (x, y).
+function marker(p, x, y, [dx, dy], named = true) {
+  const g = svg("g", { class: `place${p.real ? " real" : ""}${state.selected === p.id ? " selected" : ""}` });
+  g.append(svg("circle", { cx: x, cy: y, r: p.real ? 11 : 16, class: "place-hit" }));
+  if (p.blackHole) {
+    g.append(svg("circle", { cx: x, cy: y, r: 7.5, fill: "none", stroke: p.color, "stroke-width": 2.5 }),
+      svg("circle", { cx: x, cy: y, r: 5, fill: "#000" }));
+  } else if (p.real) {
+    g.append(svg("path", { d: `M${x},${y - 6} L${x + 1.6},${y - 1.6} L${x + 6},${y} L${x + 1.6},${y + 1.6} L${x},${y + 6} L${x - 1.6},${y + 1.6} L${x - 6},${y} L${x - 1.6},${y - 1.6} Z`, class: "real-star" }));
+  } else {
+    g.append(svg("circle", { cx: x, cy: y, r: 11, fill: p.color, opacity: 0.22 }),
+      svg("circle", { cx: x, cy: y, r: 5.5, fill: p.color }));
+  }
+  if (named) {
+    const off = p.real ? 10 : 13;
+    g.append(svg("text", {
+      x: x + dx * off, y: y + dy * (off + 2) + 4, class: "place-name",
+      "text-anchor": dx > 0 ? "start" : dx < 0 ? "end" : "middle",
+    }, p.name));
+  }
+  clickable(g, p);
+  return g;
+}
 
 function draw(L) {
   map.replaceChildren();
@@ -131,8 +219,15 @@ function draw(L) {
   map.append(
     svg("circle", { cx: nx, cy: ny, r: nr * 1.35, fill: "url(#nebula-glow)" }),
     svg("circle", { cx: nx, cy: ny, r: nr, class: "nebula-edge" }),
-    svg("text", { x: nx, y: ny + nr * 1.35 + 4, class: "nebula-name", "text-anchor": "middle" }, "Orion Nebula"),
+    svg("text", { x: nx, y: ny + nr * 1.35 + 6, class: "nebula-name", "text-anchor": "middle" }, "Orion Nebula"),
   );
+
+  // Orion's Belt: a faint line through its three stars (when all three are in the frame)
+  if (BELT.every((id) => !isFar(BY_ID[id], state.view))) {
+    map.append(svg("polyline", { points: BELT.map((id) => L[id].join(",")).join(" "), class: "belt-line" }));
+    const [bx, by] = L[BELT[0]];
+    map.append(svg("text", { x: bx + 14, y: by + 4, class: "belt-name" }, "Orion's Belt"));
+  }
 
   // Cheimon's route: one arrow per leg, numbered at its middle
   if (state.route) {
@@ -144,7 +239,7 @@ function draw(L) {
         x1: x1 + ux * gap, y1: y1 + uy * gap, x2: x2 - ux * gap, y2: y2 - uy * gap,
         class: leg.jump ? "route jump" : "route", "marker-end": "url(#arrow)",
       }));
-      if (len > 46) {
+      if (len > 80) {
         const mx = (x1 + x2) / 2, my = (y1 + y2) / 2;
         map.append(svg("circle", { cx: mx, cy: my, r: 9, class: "leg-dot" }),
           svg("text", { x: mx, y: my + 4, class: "leg-num", "text-anchor": "middle" }, i + 1));
@@ -152,36 +247,56 @@ function draw(L) {
     });
   }
 
-  // the systems: a star (or a black hole) and its name; click one to read about it
-  for (const p of PLACES) {
+  // the real stars first, then the systems on top; the nebula's core stars are only named in the close-up
+  for (const p of [...PLACES.filter((p) => p.real), ...PLACES.filter((p) => !p.real)]) {
     const [x, y] = L[p.id];
-    const g = svg("g", { class: "place" + (state.selected === p.id ? " selected" : ""), tabindex: 0, role: "button" });
-    g.setAttribute("aria-label", p.name);
-    g.append(svg("circle", { cx: x, cy: y, r: 16, class: "place-hit" }));
-    if (p.blackHole) {
-      g.append(svg("circle", { cx: x, cy: y, r: 7.5, fill: "none", stroke: p.color, "stroke-width": 2.5 }),
-        svg("circle", { cx: x, cy: y, r: 5, fill: "#000" }));
+    if (isFar(p, state.view)) {
+      // outside the frame: an arrow at the edge pointing its way
+      const a = Math.atan2(y - H / 2, x - W / 2) / DEG;
+      const g = svg("g", { class: `place real edge${state.selected === p.id ? " selected" : ""}` });
+      g.append(svg("circle", { cx: x, cy: y, r: 14, class: "place-hit" }),
+        svg("path", { d: "M-6,-6 L7,0 L-6,6 Z", class: "edge-arrow", transform: `translate(${x},${y}) rotate(${a})` }));
+      const left = x > W / 2;
+      g.append(svg("text", { x: x + (left ? 8 : -8), y: y + (y > H / 2 ? -14 : 22), class: "place-name", "text-anchor": left ? "end" : "start" }, p.name));
+      clickable(g, p);
+      map.append(g);
+    } else if (p.core) {
+      map.append(svg("circle", { cx: x, cy: y, r: 1.6, class: "core-dot" }));
     } else {
-      g.append(svg("circle", { cx: x, cy: y, r: 11, fill: p.color, opacity: 0.22 }),
-        svg("circle", { cx: x, cy: y, r: 5.5, fill: p.color }));
+      map.append(marker(p, x, y, p.label[state.view]));
     }
-    const [dx, dy] = p.label[state.view];
-    g.append(svg("text", {
-      x: x + dx * 13, y: y + dy * 15 + 4, class: "place-name",
-      "text-anchor": dx > 0 ? "start" : dx < 0 ? "end" : "middle",
-    }, p.name));
-    const pick = () => { state.selected = p.id; draw(shown); renderInfo(); };
-    g.addEventListener("click", pick);
-    g.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(); } });
-    map.append(g);
   }
 
   // scale bar: a round number of light-years
   const lyPx = L.scale / LY_PER_PC;
   const bar = [50, 25, 20, 10, 5].find((n) => n * lyPx <= 170) || 5;
-  const bx = 24, by = H - 22;
+  const bx = 24, by = H - 20;
   map.append(svg("line", { x1: bx, y1: by, x2: bx + bar * lyPx, y2: by, class: "scale-bar" }),
     svg("text", { x: bx, y: by - 8, class: "scale-text" }, `${bar} light-years`));
+
+  drawCloseup();
+}
+
+// The heart of the nebula, enlarged: Anjea beside the Trapezium and Theta2 Orionis.
+function drawCloseup() {
+  const at = VIEWS[state.view].at, CW = 340, CH = 240;
+  const pts = CORE.map((id) => at(BY_ID[id]));
+  const mid = [0, 1].map((i) => (Math.min(...pts.map((p) => p[i])) + Math.max(...pts.map((p) => p[i]))) / 2);
+  const reach = Math.max(0.3, ...pts.flatMap((p) => p.map((v, i) => Math.abs(v - mid[i]))));
+  const scale = 62 / reach; // the three sit within 62px of the middle, leaving room for their names
+  const px = ([x, y]) => [CW * 0.33 + (x - mid[0]) * scale, CH / 2 - 14 - (y - mid[1]) * scale];
+  closeup.replaceChildren(svg("rect", { x: 1, y: 1, width: CW - 2, height: CH - 2, rx: 14, class: "closeup-frame" }));
+  const [cx, cy] = px(at(NEBULA));
+  if (cx > 8 && cx < CW - 8 && cy > 14 && cy < CH - 40) {
+    const left = cx > CW / 2;
+    closeup.append(svg("circle", { cx, cy, r: 2.5, class: "closeup-centre" }),
+      svg("text", { x: cx + (left ? -7 : 7), y: cy + 4, class: "scale-text", "text-anchor": left ? "end" : "start" }, "nebula's centre"));
+  }
+  CORE.forEach((id, i) => closeup.append(marker(BY_ID[id], ...px(pts[i]), BY_ID[id].label[state.view])));
+  const ly = [2, 1, 0.5, 0.25].find((n) => (n * scale) / LY_PER_PC <= 110) || 0.25;
+  const w = (ly * scale) / LY_PER_PC, bx = 14, by = CH - 14;
+  closeup.append(svg("line", { x1: bx, y1: by, x2: bx + w, y2: by, class: "scale-bar" }),
+    svg("text", { x: bx, y: by - 7, class: "scale-text" }, `${ly} light-year${ly === 1 ? "" : "s"}`));
 }
 
 // Glide from the layout on screen to the chosen view's.
@@ -202,10 +317,11 @@ function show(animate = true) {
   requestAnimationFrame(step);
 }
 
-// ---------- Page ----------
-const content = document.getElementById("content");
+// ---------- The section on the home page ----------
+const root = document.getElementById("orion");
 const note = el("p", "orion-note");
 const info = el("section", "orion-info");
+const legs = el("details", "orion-legs");
 
 function controls() {
   const bar = el("div", "orion-controls");
@@ -239,16 +355,18 @@ function renderInfo() {
   const home = BY_ID.aurvandill;
   const facts = el("dl", "orion-facts");
   const add = (k, v) => facts.append(el("dt", null, k), el("dd", null, v));
-  add("From Earth", `${fmt(p.dist * LY_PER_PC)} light-years`);
+  add("From Earth", `about ${fmt(p.dist * LY_PER_PC)} light-years`);
   if (p !== home) add("From Aurvandill", `${fmt(lightYears(p, home))} light-years`);
   add("From the nebula's centre", `${fmt(lightYears(p, NEBULA))} light-years`);
-  const link = el("a", "orion-link", "Open in the System Chart");
-  link.href = `chart.html#${p.chart || p.id}`;
-  info.replaceChildren(el("h2", null, p.name), el("p", null, p.what), facts, link);
+  info.replaceChildren(el("h3", null, p.name), el("p", null, p.what), facts);
+  if (!p.real) {
+    const link = el("a", "orion-link", "Open in the System Chart");
+    link.href = `chart.html#${p.id}`;
+    info.append(link);
+  }
 }
 
 // The route, leg by leg, with how far each one is.
-const legs = el("section", "orion-legs");
 function renderLegs() {
   const list = el("ol");
   let total = 0;
@@ -260,15 +378,23 @@ function renderLegs() {
     list.append(li);
   }
   legs.append(
-    el("h2", null, "The way home"),
+    el("summary", null, "The way home, leg by leg"),
     el("p", null, "At the end of Part 4 the wormhole home closes before Cheimon and Ullr can get through. Part 5 follows them from system to system until they are back at Aurvandill."),
     list,
     el("p", "leg-total", `About ${fmt(total)} light-years in all.`),
   );
 }
 
+const key = el("p", "orion-key");
+key.append(el("span", "key-system", "●"), " my systems   ", el("span", "key-real", "✦"), " real stars   Click one to read about it.");
+
+const heart = el("figure", "orion-heart");
+heart.append(closeup, el("figcaption", null, "The heart of the nebula, enlarged"));
+const below = el("div", "orion-below");
+below.append(heart, info);
+
 note.textContent = VIEWS[state.view].note;
 renderLegs();
 renderInfo();
-content.append(controls(), map, note, info, legs);
+root.append(el("h2", null, "Where the systems are"), controls(), map, key, note, below, legs);
 show(false);

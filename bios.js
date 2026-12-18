@@ -2422,7 +2422,7 @@ const BIOS = {
     "relationships": [
       "Ugur (Black hole she and Radha orbit)",
       "Radha (Binary Partner)",
-      "Sobek (Planet)",
+      "Sobek (Planet, Son)",
       "Ursitoare (Planet, Son)"
     ],
     "aliases": "None",
@@ -2457,8 +2457,8 @@ const BIOS = {
     "personality": "Aggressive. He’s a loud bully who shouts orders and insults at those who can’t fight back. He takes defeat badly while swearing that he doesn’t, and he throws a tantrum when called a child. The only one he’s more lenient with is his moon.",
     "microphone": "Gold",
     "relationships": [
-      "Dogoda (Star)",
-      "Ursitoare (Fellow Planet)",
+      "Dogoda (Star, Parent)",
+      "Ursitoare (Fellow Planet, Brother)",
       "Khonsu (Moon, Son)"
     ],
     "aliases": "Dogoda B",
@@ -2560,7 +2560,7 @@ const BIOS = {
     "relationships": [
       "Dogoda (Parent)",
       "Radha (Brown dwarf he sometimes orbits, not related)",
-      "Sobek (Fellow Planet)",
+      "Sobek (Fellow Planet, Brother)",
       "Ushas (Planet of Radha, not related)"
     ],
     "aliases": "None",
@@ -2569,7 +2569,7 @@ const BIOS = {
         "text": "He is Dogoda’s child, and isn’t related to Radha or Ushas",
         "details": [
           {
-            "text": "An incident made his orbit very eccentric, which is why it alternates between Radha and Dogoda",
+            "text": "A certain incident led his orbit to become highly eccentric and start alternating between Radha and Dogoda",
             "details": []
           },
           {

@@ -1151,7 +1151,7 @@ const BIOS = {
   "mahakala": {
     "pronunciation": "muh-hah-KAH-luh (Sanskrit: Mahākāla)",
     "gender": "Male (he/him)",
-    "personality": "Chill. He puts on a hard-man act that never lasts: he snickers when his siblings get in trouble and says sorry the moment his mom turns on him. Nothing gets under his skin like a nickname that makes him sound small.",
+    "personality": "Chill. He puts on a hard-man act that never lasts: he snickers when his siblings get in trouble and says sorry the moment his mom turns on him. Nothing gets under his surface like a nickname that makes him sound small.",
     "microphone": "None",
     "relationships": [
       "Tezcatlipoca, Xiuhtotontli, Cuaxolotl, Totec, Inanna, Mayahuel, Itzamna, Supay, Ixchel, Xochiquetzal, Gula, Panacea, Meditrina (Siblings)",
@@ -2268,7 +2268,7 @@ const BIOS = {
   "sobek": {
     "pronunciation": "SOH-bek (Egyptian)",
     "gender": "Male (he/him)",
-    "personality": "Aggressive. He’s a loud bully who shouts orders and insults at those who can’t fight back. He takes defeat badly while swearing that he doesn’t, and he throws a tantrum when called a child. He’s only ever gentle with his moon.",
+    "personality": "Aggressive. He’s a loud bully who shouts orders and insults at those who can’t fight back. He takes defeat badly while swearing that he doesn’t, and he throws a tantrum when called a child. The only one he’s more lenient with is his moon.",
     "microphone": "Gold",
     "relationships": [
       "Dogoda (Star)",

@@ -96,6 +96,10 @@ const BIOS = {
         "details": []
       },
       {
+        "text": "He doesn’t remember what he was part of before the migration, but Bunzi says he’s theorized to be a chunk of a destroyed protoplanet called “Ereshkigal”",
+        "details": []
+      },
+      {
         "text": "He is named after the god of fire and craftsmanship in Etruscan mythology",
         "details": []
       }
@@ -154,6 +158,10 @@ const BIOS = {
         "details": []
       },
       {
+        "text": "He once called Cheimon a ball of toothpaste, saying that sometimes things just slip out",
+        "details": []
+      },
+      {
         "text": "He is named after the Hindu god of time, yoga, meditation, and the arts",
         "details": []
       }
@@ -176,6 +184,14 @@ const BIOS = {
       },
       {
         "text": "She thinks Shiva is an awesome brother",
+        "details": []
+      },
+      {
+        "text": "She and Shiva are roughly the same age, though she thinks Shiva is slightly older",
+        "details": []
+      },
+      {
+        "text": "She says Murugan brings up his eye every time Aestuan is mentioned",
         "details": []
       },
       {
@@ -248,6 +264,14 @@ const BIOS = {
             "details": []
           }
         ]
+      },
+      {
+        "text": "The kingdom on his surface is one of the most advanced Bunzian societies, and has somehow adapted to not need oxygen, which even Bunzi can’t explain",
+        "details": []
+      },
+      {
+        "text": "He has tricked Bunzi before, which is why she named him after a trickster",
+        "details": []
       },
       {
         "text": "He is named after a trickster in Bantu mythology",
@@ -327,6 +351,10 @@ const BIOS = {
       },
       {
         "text": "He wears his headband just because it looks cool",
+        "details": []
+      },
+      {
+        "text": "He once had a duel with Sethlans, which ended in a draw",
         "details": []
       },
       {
@@ -428,6 +456,10 @@ const BIOS = {
         ]
       },
       {
+        "text": "He says Ala is by far the best blackjack player in the belt, even though he was the one who taught her",
+        "details": []
+      },
+      {
         "text": "He is named after a giant in Greek mythology",
         "details": []
       }
@@ -453,6 +485,10 @@ const BIOS = {
         ]
       },
       {
+        "text": "She finds blackjack pretty fun, though she says she’s definitely the worst one at it",
+        "details": []
+      },
+      {
         "text": "She is named after the Zulu moon goddess",
         "details": []
       }
@@ -473,6 +509,10 @@ const BIOS = {
         "details": []
       },
       {
+        "text": "He holds no grudge over the collision, as it was a complete accident and the asteroid who hit him was a great friend",
+        "details": []
+      },
+      {
         "text": "He is named after the Egyptian god of Earth",
         "details": []
       }
@@ -490,6 +530,10 @@ const BIOS = {
     "trivia": [
       {
         "text": "She blackmailed Nomhoyi to play blackjack with the others because… why not",
+        "details": []
+      },
+      {
+        "text": "She doesn’t remember what she blackmailed Nomhoyi with",
         "details": []
       },
       {
@@ -560,6 +604,10 @@ const BIOS = {
             "details": []
           }
         ]
+      },
+      {
+        "text": "He pairs up with Maui, playing the “womp womp” whenever one of the pranks is pulled off",
+        "details": []
       },
       {
         "text": "He is named after a creator god in Hawaiian mythology",
@@ -674,6 +722,10 @@ const BIOS = {
         ]
       },
       {
+        "text": "She has been in trouble before: she once paired up with Maui for a particularly devastating prank, which she isn’t proud of",
+        "details": []
+      },
+      {
         "text": "She is named after a Hawaiian demigod",
         "details": [
           {
@@ -709,6 +761,14 @@ const BIOS = {
         ]
       },
       {
+        "text": "She doesn’t feel bad for the moon that became her rings, saying he had it coming",
+        "details": []
+      },
+      {
+        "text": "She prefers the clarinet to the oboe, as she learned it first",
+        "details": []
+      },
+      {
         "text": "She is named after the Egyptian goddess of grain",
         "details": []
       }
@@ -735,6 +795,10 @@ const BIOS = {
       },
       {
         "text": "His brass knuckles are plastic, he couldn’t afford real ones",
+        "details": []
+      },
+      {
+        "text": "He once punched Maui, who hasn’t pulled a prank on him since",
         "details": []
       },
       {
@@ -865,6 +929,14 @@ const BIOS = {
         "details": []
       },
       {
+        "text": "She prefers the trumpet to the French horn, as it was the first one she learned",
+        "details": []
+      },
+      {
+        "text": "What she and Skadi have in common is that they’re both bright white and highly cryovolcanic",
+        "details": []
+      },
+      {
         "text": "She is named after the Hawaiian goddess of snow and cold",
         "details": []
       }
@@ -893,6 +965,14 @@ const BIOS = {
             "details": []
           }
         ]
+      },
+      {
+        "text": "The two lobes usually agree on what music to play, and work together in times of need",
+        "details": []
+      },
+      {
+        "text": "Each lobe thinks they’re the better musician",
+        "details": []
       },
       {
         "text": "They are named after a group of entities in Hawaiian mythology",
@@ -1011,6 +1091,10 @@ const BIOS = {
         ]
       },
       {
+        "text": "She says Inanna is usually the one who starts the arguments, thanks to her dirty mouth",
+        "details": []
+      },
+      {
         "text": "She is named after the female counterpart of the Aztec god Xolotl",
         "details": []
       }
@@ -1123,6 +1207,10 @@ const BIOS = {
         "details": []
       },
       {
+        "text": "They get handed their siblings’ chores because four minds are apparently better than one at completing tasks",
+        "details": []
+      },
+      {
         "text": "They are named after the group of four major Aztec gods",
         "details": []
       }
@@ -1214,6 +1302,10 @@ const BIOS = {
       {
         "text": "He became a submoon by orbiting a little too close to Mahakala, allowing him to capture Kala",
         "details": []
+      },
+      {
+        "text": "Mahakala doesn’t act tough around him, as Kala is basically his son at this point",
+        "details": []
       }
     ]
   },
@@ -1238,6 +1330,10 @@ const BIOS = {
       },
       {
         "text": "She is pretty mature, usually having to control Hippolyta",
+        "details": []
+      },
+      {
+        "text": "She peeked once when she was younger, which left a particular asteroid scarred for life",
         "details": []
       },
       {
@@ -1277,6 +1373,10 @@ const BIOS = {
             "details": []
           }
         ]
+      },
+      {
+        "text": "She doesn’t consider herself the boss of the pair, saying Hylonome is so much more mature",
+        "details": []
       },
       {
         "text": "She is named after the Queen of the Amazons in Greek mythology",
@@ -1557,6 +1657,10 @@ const BIOS = {
         "details": []
       },
       {
+        "text": "The proto-dwarves like to toss her around, and she wishes Malina and Tyr would teach them not to",
+        "details": []
+      },
+      {
         "text": "She is named after the same deity as Mawu",
         "details": []
       }
@@ -1642,6 +1746,14 @@ const BIOS = {
             "details": []
           }
         ]
+      },
+      {
+        "text": "Of his two names, he prefers Fenrir",
+        "details": []
+      },
+      {
+        "text": "He tries to avoid looking after Dosojin after seeing what the proto-dwarves do to Lisa, but he’s forced to at times",
+        "details": []
       }
     ]
   },
@@ -1693,6 +1805,10 @@ const BIOS = {
         "details": []
       },
       {
+        "text": "He doesn’t think Ankou is in the wrong, as he went through the same thing and is his only supporter",
+        "details": []
+      },
+      {
         "text": "He is named after an Irish god of the dead",
         "details": []
       }
@@ -1711,6 +1827,18 @@ const BIOS = {
       {
         "text": "Her and Ashley are messengers, and they know gossip around the whole system",
         "details": []
+      },
+      {
+        "text": "She is named after Janet Plaeveriv, a pioneer in space exploration on Bunzi who helped fund Koyo’s construction",
+        "details": []
+      },
+      {
+        "text": "She delivered the news about the death of Akh and Knah and the formation of Akna",
+        "details": []
+      },
+      {
+        "text": "Being the most popular and well known comet, she is usually given the most important jobs",
+        "details": []
       }
     ]
   },
@@ -1726,6 +1854,14 @@ const BIOS = {
     "trivia": [
       {
         "text": "Her and Janet are messengers, and they know gossip around the whole system",
+        "details": []
+      },
+      {
+        "text": "The juiciest secret she knows is probably Skadi’s ransom",
+        "details": []
+      },
+      {
+        "text": "She has delivered messages to the wrong object a whole bunch of times; she once took Malina’s data about Aulanerk to Akna instead of Bunzi",
         "details": []
       }
     ]

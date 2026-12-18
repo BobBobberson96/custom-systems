@@ -1396,7 +1396,7 @@ const BIOS = {
   "anahita": {
     "pronunciation": "ah-NAH-hee-tah (Avestan: Anāhitā)",
     "gender": "Female (she/her)",
-    "personality": "Cheery, Friendly. Bubbly and carefree (“Eh, who cares!”), she has a soft spot for anything adorable, the proto-dwarves most of all. She does care about keeping bad influences away from them.",
+    "personality": "Cheery, Friendly. Bubbly and carefree (“Eh, who cares!”), she has a soft spot for anything adorable, the system’s little proto-objects most of all. She does care about keeping bad influences away from them.",
     "microphone": "None",
     "relationships": [
       "Mawu, Ala, Tyr, Dosojin, Aulanerk, Malina, Ankou, Hastur (Fellow Dwarves)"
@@ -1417,7 +1417,7 @@ const BIOS = {
         ]
       },
       {
-        "text": "She thinks the proto-dwarves are by far the cutest things in the system",
+        "text": "She thinks the protoplanets are by far the cutest things in the system, and that goes for every proto-object, including Akna and Taweret",
         "details": []
       },
       {

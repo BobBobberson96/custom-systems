@@ -545,7 +545,7 @@ function showInfo(node) {
 }
 
 function renderBio(bio, stats, box) {
-  for (const [label, key] of [["Gender", "gender"], ["Personality", "personality"], ["Microphone", "microphone"], ["Aliases", "aliases"]]) {
+  for (const [label, key] of [["Pronunciation", "pronunciation"], ["Gender", "gender"], ["Personality", "personality"], ["Microphone", "microphone"], ["Aliases", "aliases"]]) {
     if (bio[key]) stats.append(el("dt", "", label), el("dd", "", bio[key]));
   }
   if (bio.relationships && bio.relationships.length) {

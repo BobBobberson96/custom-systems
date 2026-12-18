@@ -137,7 +137,7 @@ const ASTEROIDS = {
       "Rotation period": "12.8 hours",
       "Composition": "90% silicate, 10% iron"
     },
-    "description": "Coaltrane is the darkest object in the system, a tiny inner belt asteroid as black as coal. Its name is a pun on coal and the jazz saxophonist John Coltrane. Drawn for Beltbreaker."
+    "description": "Coaltrane is the darkest asteroid in the system, a tiny inner belt asteroid as black as coal. Its name is a pun on coal and the jazz saxophonist John Coltrane. Drawn for Beltbreaker."
   },
   "luminara": {
     "name": "Luminara",
@@ -160,7 +160,7 @@ const ASTEROIDS = {
       "Rotation period": "13.3 hours",
       "Composition": "55% ice, 45% silicate"
     },
-    "description": "Luminara is a ringed asteroid in the outer belt, the biggest of the ones drawn. Its name is a pun on \"luminous\". Drawn for Drift."
+    "description": "Luminara is a ringed asteroid in the outer belt, one of the biggest of the ones drawn. Its name is a pun on \"luminous\". Drawn for Drift."
   },
   "glinta": {
     "name": "Glinta",

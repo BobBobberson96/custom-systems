@@ -2068,7 +2068,7 @@ const BIOS = {
   "asherah": {
     "pronunciation": "ah-sheh-RAH (Hebrew)",
     "gender": "Female (she/her)",
-    "personality": "Baby-Like. She can’t talk yet, so she answers with gestures and drawings. She’s curious about newcomers and very attached to her moon, her favorite toy.",
+    "personality": "Baby-Like. She can’t talk yet, so she answers with gestures and drawings. She’s curious about newcomers and very attached to her moon, Anat. Being so young herself, she doesn’t understand that Anat is her daughter, and sees her more as a sentient plaything.",
     "microphone": "None",
     "relationships": [
       "Anjea (Parent)",
@@ -2087,7 +2087,7 @@ const BIOS = {
         ]
       },
       {
-        "text": "Her favorite toy is her moon, Anat",
+        "text": "She’s too young to understand that her moon, Anat, is her daughter, and sees her more as a sentient plaything",
         "details": []
       },
       {

@@ -24,6 +24,8 @@ const SPECIAL_NOTES = [
    "usurp",
    "cyclonic",
    "autumnal",
+   "antipathy",
+   "sibling-rivalry",
    "filicide"
   ]
  },
@@ -143,7 +145,8 @@ const SPECIAL_NOTES = [
   "rule": "Press SPACE",
   "what": "Perun's storm closes in: a warning pops up in the middle of the screen. Press SPACE within 5 seconds or you're struck down.",
   "songs": [
-   "cyclonic"
+   "cyclonic",
+   "antipathy"
   ]
  }
 ];

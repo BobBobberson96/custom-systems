@@ -252,6 +252,16 @@ const SONG_MUSIC = {
   "inst": "sounds/songs/summer-solstice-inst.ogg",
   "seconds": 190.4
  },
+ "antipathy": {
+  "src": "sounds/songs/antipathy.ogg",
+  "inst": "sounds/songs/antipathy-inst.ogg",
+  "seconds": 174.8
+ },
+ "sibling-rivalry": {
+  "src": "sounds/songs/sibling-rivalry.ogg",
+  "inst": "sounds/songs/sibling-rivalry-inst.ogg",
+  "seconds": 175.0
+ },
  "filicide": {
   "src": "sounds/songs/filicide.ogg",
   "inst": "sounds/songs/filicide-inst.ogg",

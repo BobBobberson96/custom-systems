@@ -304,6 +304,8 @@ const MOD_ART = {
      "id": "p5-06-freeplay",
      "name": "Freeplay",
      "songs": [
+      "antipathy",
+      "sibling-rivalry",
       "filicide"
      ],
      "freeplay": true
@@ -362,6 +364,8 @@ const MOD_ART = {
   "autumnal": "images/mod/stages/autumnal.jpg",
   "blossoming": "images/mod/stages/blossoming.jpg",
   "summer-solstice": "images/mod/stages/summer-solstice.jpg",
+  "antipathy": "images/mod/stages/antipathy.jpg",
+  "sibling-rivalry": "images/mod/stages/sibling-rivalry.jpg",
   "filicide": "images/mod/stages/filicide.jpg"
  }
 };

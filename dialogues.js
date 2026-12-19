@@ -1373,6 +1373,26 @@ const DIALOGUES = [
     ],
   },
   {
+    id: "antipathy",
+    name: "Antipathy",
+    part: "Part 5",
+    matchup: "Perun vs. Fatia and Bardha",
+    freeplay: true,
+    lines: [
+
+    ],
+  },
+  {
+    id: "sibling-rivalry",
+    name: "Sibling-Rivalry",
+    part: "Part 5",
+    matchup: "Ishum vs. Oya",
+    freeplay: true,
+    lines: [
+
+    ],
+  },
+  {
     id: "filicide",
     name: "Filicide",
     part: "Part 5",

@@ -1128,6 +1128,18 @@ const ANIMATIONS = [
   }
  },
  {
+  "id": "bardha-antipathy",
+  "name": "Bardha",
+  "poses": {
+   "idle": "images/animations/bardha-antipathy/idle.webp",
+   "left": "images/animations/bardha-antipathy/left.webp",
+   "down": "images/animations/bardha-antipathy/down.webp",
+   "up": "images/animations/bardha-antipathy/up.webp",
+   "right": "images/animations/bardha-antipathy/right.webp"
+  },
+  "form": "Antipathy"
+ },
+ {
   "id": "bardha",
   "name": "Bardha",
   "poses": {
@@ -1206,6 +1218,18 @@ const ANIMATIONS = [
    "right": "images/animations/eostre/right.webp",
    "background": "images/animations/eostre/background.webp"
   }
+ },
+ {
+  "id": "fatia-antipathy",
+  "name": "Fatia",
+  "poses": {
+   "idle": "images/animations/fatia-antipathy/idle.webp",
+   "left": "images/animations/fatia-antipathy/left.webp",
+   "down": "images/animations/fatia-antipathy/down.webp",
+   "up": "images/animations/fatia-antipathy/up.webp",
+   "right": "images/animations/fatia-antipathy/right.webp"
+  },
+  "form": "Antipathy"
  },
  {
   "id": "fatia",

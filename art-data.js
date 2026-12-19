@@ -115,6 +115,13 @@ const ART = [
     "h": 662
    },
    {
+    "name": "Antipathy",
+    "full": "images/art/fnf-song-drawings/antipathy.png",
+    "thumb": "images/art/fnf-song-drawings/thumbs/antipathy.png",
+    "w": 4096,
+    "h": 1681
+   },
+   {
     "name": "Autumnal",
     "full": "images/art/fnf-song-drawings/autumnal.png",
     "thumb": "images/art/fnf-song-drawings/thumbs/autumnal.png",
@@ -414,6 +421,13 @@ const ART = [
     "thumb": "images/art/fnf-song-drawings/thumbs/shinobi.png",
     "w": 1574,
     "h": 881
+   },
+   {
+    "name": "Sibling-Rivalry",
+    "full": "images/art/fnf-song-drawings/sibling-rivalry.png",
+    "thumb": "images/art/fnf-song-drawings/thumbs/sibling-rivalry.png",
+    "w": 3794,
+    "h": 1892
    },
    {
     "name": "Summer-Solstice",
@@ -890,6 +904,13 @@ const ART = [
     "h": 1118
    },
    {
+    "name": "Bardha-Antipathy-Misc",
+    "full": "images/art/misc-fnf-drawings/bardha-antipathy-misc.png",
+    "thumb": "images/art/misc-fnf-drawings/thumbs/bardha-antipathy-misc.png",
+    "w": 3404,
+    "h": 1360
+   },
+   {
     "name": "BunziMisc",
     "full": "images/art/misc-fnf-drawings/bunzimisc.png",
     "thumb": "images/art/misc-fnf-drawings/thumbs/bunzimisc.png",
@@ -930,6 +951,13 @@ const ART = [
     "thumb": "images/art/misc-fnf-drawings/thumbs/dosojinmisc.png",
     "w": 520,
     "h": 331
+   },
+   {
+    "name": "Fatia-Antipathy-Misc",
+    "full": "images/art/misc-fnf-drawings/fatia-antipathy-misc.png",
+    "thumb": "images/art/misc-fnf-drawings/thumbs/fatia-antipathy-misc.png",
+    "w": 3876,
+    "h": 1174
    },
    {
     "name": "GebMisc",
@@ -2032,11 +2060,25 @@ const ART = [
     "h": 278
    },
    {
+    "name": "FatiaDeath",
+    "full": "images/art/other-misc-drawings/fatiadeath.png",
+    "thumb": "images/art/other-misc-drawings/thumbs/fatiadeath.png",
+    "w": 2452,
+    "h": 1814
+   },
+   {
     "name": "Filicide-Background",
     "full": "images/art/other-misc-drawings/filicide-background.png",
     "thumb": "images/art/other-misc-drawings/thumbs/filicide-background.png",
     "w": 4096,
     "h": 1962
+   },
+   {
+    "name": "OyaDeath",
+    "full": "images/art/other-misc-drawings/oyadeath.png",
+    "thumb": "images/art/other-misc-drawings/thumbs/oyadeath.png",
+    "w": 1565,
+    "h": 1814
    }
   ]
  }

@@ -267,6 +267,11 @@ const SONG_MUSIC = {
   "inst": "sounds/songs/maturity-inst.ogg",
   "seconds": 159.3
  },
+ "altercation": {
+  "src": "sounds/songs/altercation.ogg",
+  "inst": "sounds/songs/altercation-inst.ogg",
+  "seconds": 172.0
+ },
  "filicide": {
   "src": "sounds/songs/filicide.ogg",
   "inst": "sounds/songs/filicide-inst.ogg",

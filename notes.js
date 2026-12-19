@@ -26,6 +26,7 @@ const SPECIAL_NOTES = [
    "autumnal",
    "antipathy",
    "sibling-rivalry",
+   "altercation",
    "filicide"
   ]
  },

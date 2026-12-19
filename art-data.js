@@ -115,6 +115,13 @@ const ART = [
     "h": 662
    },
    {
+    "name": "Altercation",
+    "full": "images/art/fnf-song-drawings/altercation.png",
+    "thumb": "images/art/fnf-song-drawings/thumbs/altercation.png",
+    "w": 2033,
+    "h": 1138
+   },
+   {
     "name": "Antipathy",
     "full": "images/art/fnf-song-drawings/antipathy.png",
     "thumb": "images/art/fnf-song-drawings/thumbs/antipathy.png",
@@ -2121,6 +2128,20 @@ const ART = [
     "thumb": "images/art/other-misc-drawings/thumbs/oyadeath.png",
     "w": 1565,
     "h": 1814
+   },
+   {
+    "name": "UrsitoareAltercation",
+    "full": "images/art/other-misc-drawings/ursitoarealtercation.png",
+    "thumb": "images/art/other-misc-drawings/thumbs/ursitoarealtercation.png",
+    "w": 827,
+    "h": 574
+   },
+   {
+    "name": "UshasDeath",
+    "full": "images/art/other-misc-drawings/ushasdeath.png",
+    "thumb": "images/art/other-misc-drawings/thumbs/ushasdeath.png",
+    "w": 449,
+    "h": 625
    }
   ]
  }

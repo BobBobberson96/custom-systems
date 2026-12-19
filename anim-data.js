@@ -1514,7 +1514,8 @@ const ANIMATIONS = [
    "left": "images/animations/ursitoare/left.webp",
    "down": "images/animations/ursitoare/down.webp",
    "up": "images/animations/ursitoare/up.webp",
-   "right": "images/animations/ursitoare/right.webp"
+   "right": "images/animations/ursitoare/right.webp",
+   "background": "images/animations/ursitoare/background.webp"
   }
  },
  {

@@ -307,6 +307,7 @@ const MOD_ART = {
       "antipathy",
       "sibling-rivalry",
       "maturity",
+      "altercation",
       "filicide"
      ],
      "freeplay": true
@@ -368,6 +369,7 @@ const MOD_ART = {
   "antipathy": "images/mod/stages/antipathy.jpg",
   "sibling-rivalry": "images/mod/stages/sibling-rivalry.jpg",
   "maturity": "images/mod/stages/maturity.jpg",
+  "altercation": "images/mod/stages/altercation.jpg",
   "filicide": "images/mod/stages/filicide.jpg"
  }
 };

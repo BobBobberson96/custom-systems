@@ -1403,6 +1403,16 @@ const DIALOGUES = [
     ],
   },
   {
+    id: "altercation",
+    name: "Altercation",
+    part: "Part 5",
+    matchup: "Sobek vs. Ushas",
+    freeplay: true,
+    lines: [
+
+    ],
+  },
+  {
     id: "filicide",
     name: "Filicide",
     part: "Part 5",

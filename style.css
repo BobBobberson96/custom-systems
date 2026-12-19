@@ -193,6 +193,12 @@ html, body {
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 .body.clickable { cursor: pointer; }
+/* departed moons (system.js): faded, like spirits */
+.body.departed,
+.departed > img,
+.departed > svg { opacity: 0.5; filter: grayscale(0.4) drop-shadow(0 0 6px rgba(200, 215, 255, 0.7)); }
+.body.departed > img,
+.body.departed > svg { opacity: 1; filter: none; }
 .body.clickable:hover,
 .body.clickable:focus-visible { transform: scale(1.1); outline: none; }
 .body.clickable:focus-visible { outline: 2px solid var(--accent); outline-offset: 6px; }

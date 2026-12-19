@@ -86,7 +86,8 @@ const OTHER_SYSTEMS = {
       {
         body: "aine",
         children: [
-          "elpis", { body: "mabon", children: ["modron", "culhwch"] }, "lamashtu", "phosop",
+          "elpis", { body: "mabon", children: ["modron", "culhwch"] },
+          { body: "lamashtu", children: [{ body: "hasis", departed: true }] }, "phosop",
           { body: "berchta", children: ["holle"] },
         ],
       },

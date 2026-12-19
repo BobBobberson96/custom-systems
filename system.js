@@ -60,6 +60,31 @@ const FEATURES = {
   "janets-comet": { tail: { angle: 8, length: 230, color: "#f2f2f2" } },
 };
 
+// ---------- Departed moons ----------
+// Moons that no longer exist in the present day of the story. They are on the chart (faded, under the planet
+// they orbited) and have a FAQ - like asking their spirits - but stay off the pages about present-day objects
+// (Sizes, Surface Maps, Timeline, the quiz) and out of SpaceEngine. They have no measurements.
+// In the trees they are written { body: "<id>", departed: true }.
+const DEPARTED = {
+  hemera: {
+    name: "Hemera",
+    type: "Former moon of Oizys (destroyed)",
+    departed: true,
+    tint: "#a4a4a4",
+    stats: { "Orbited": "Oizys", "Status": "Destroyed: her remains are Oizys’s rings" },
+    description: "Hemera was the asteroid Oizys captured while being flung out of Aurvandill’s system. She drifted inside Oizys’s Roche limit and was torn apart; her remains are Oizys’s rings. Named after the Greek goddess of day, a daughter of Nyx like Oizys.",
+  },
+  hasis: {
+    name: "Hasis",
+    type: "Former moon of Lamashtu (destroyed)",
+    departed: true,
+    tint: "#e3e1d5",
+    stats: { "Orbited": "Lamashtu", "Status": "Destroyed: killed by Lamashtu at a family get-together" },
+    description: "Hasis was Lamashtu’s only moon. She killed him at a family get-together and made her microphone from his remains.",
+  },
+};
+Object.assign(BODIES, DEPARTED);
+
 // ---------- What orbits what ----------
 // A plain id is a body with nothing orbiting it.
 // { body, children } is a body with moons — it gets a "Zoom in" option.
@@ -119,5 +144,5 @@ const SYSTEM = [
       },
     ],
   },
-  { body: "gilean", children: ["oizys"] },
+  { body: "gilean", children: [{ body: "oizys", children: [{ body: "hemera", departed: true }] }] },
 ];

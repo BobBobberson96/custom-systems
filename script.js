@@ -131,6 +131,7 @@ function place(e, x, y) {
 // Map size in px for an object, from its real radius (compressed so that
 // both gas giants and 2 km moonlets stay visible and clickable).
 function displaySize(body) {
+  if (!body.radiusKm) return 26; // departed moons (system.js) have no measurements
   return Math.round(Math.min(90, Math.max(14, 6 * Math.pow(body.radiusKm, 0.25))));
 }
 
@@ -138,6 +139,7 @@ function displaySize(body) {
 function bodyVisual(node, size, tag = "div") {
   const b = node.body;
   const v = el(tag, "body");
+  if (b.departed) v.classList.add("departed");
   v.style.setProperty("--size", typeof size === "number" ? `${size}px` : size);
   if (isFnf()) {
     v.classList.add("fnf");
@@ -521,6 +523,7 @@ function showInfo(node) {
   const swatch = $("info-swatch");
   const plainStar = b.color && !isFnf();
   swatch.innerHTML = isFnf() ? fnfMarkup(node.id) : b.color ? "" : iconMarkup(node.id, b);
+  swatch.classList.toggle("departed", !!b.departed);
   swatch.style.background = plainStar ? b.color : "none";
   swatch.style.boxShadow = plainStar ? `0 0 18px ${b.color}` : "none";
 
@@ -532,7 +535,7 @@ function showInfo(node) {
   if (isFnf()) {
     // FNF style shows the biography instead of physical stats.
     const bio = BIOS[node.id];
-    $("info-desc").textContent = bio ? "" : "Biography coming soon.";
+    $("info-desc").textContent = bio ? "" : b.departed ? b.description : "Biography coming soon.";
     if (bio) renderBio(bio, stats, bioBox);
   } else {
     for (const [k, v] of Object.entries(b.stats || {})) {

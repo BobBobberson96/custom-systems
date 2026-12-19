@@ -1922,7 +1922,8 @@ const BIOS = {
     "personality": "Secluded. Gloomy and timid, she stutters when she speaks up and is reluctant to join in on anything. She’s homesick for the system she was thrown out of, and she isn’t the forgiving kind about it.",
     "microphone": "None",
     "relationships": [
-      "Gilean (Star)"
+      "Gilean (Star)",
+      "Hemera (Former moon, Friend)"
     ],
     "aliases": "Gilean B",
     "trivia": [
@@ -1936,11 +1937,66 @@ const BIOS = {
         ]
       },
       {
-        "text": "While being flown out of the system, she captured a moon, which eventually crossed her roche limit, forming her thin rings",
-        "details": []
+        "text": "While being flown out of the system, she captured a moon, Hemera, which eventually crossed her roche limit, forming her thin rings",
+        "details": [
+          {
+            "text": "Hemera was a beacon of hope for Oizys",
+            "details": []
+          },
+          {
+            "text": "Hemera (she/her) no longer exists: her remains are the rings",
+            "details": []
+          }
+        ]
       },
       {
         "text": "She is named after the Greek personification of pain",
+        "details": []
+      }
+    ]
+  },
+  "hemera": {
+    "pronunciation": "heh-MEH-rah (Ancient Greek)",
+    "gender": "Female (she/her)",
+    "personality": "Gentle. Calm and reassuring, she was the steady one of the pair, doing the talking when her friend couldn’t and finding something to look forward to at the worst of moments. She holds no grudges, not even over her own end.",
+    "microphone": "None",
+    "relationships": [
+      "Oizys (Planet she orbited, Friend)"
+    ],
+    "aliases": "Oizys I",
+    "trivia": [
+      {
+        "text": "She was an asteroid that Oizys captured while being flung out of Aurvandill’s system",
+        "details": [
+          {
+            "text": "Oizys was crying when she pulled her in; she stayed close and kept talking until Oizys could breathe again",
+            "details": []
+          }
+        ]
+      },
+      {
+        "text": "She drifted inside Oizys’s Roche limit and was torn apart",
+        "details": [
+          {
+            "text": "She knew she was drifting too close, but never wanted to be far from Oizys",
+            "details": []
+          },
+          {
+            "text": "She says it only hurt for a moment",
+            "details": []
+          },
+          {
+            "text": "She doesn’t blame Oizys, and says she would choose that orbit again",
+            "details": []
+          }
+        ]
+      },
+      {
+        "text": "She says she never left, and wants Oizys to look at her rings when she feels alone",
+        "details": []
+      },
+      {
+        "text": "She is named after the Greek goddess of day, a daughter of Nyx like Oizys",
         "details": []
       }
     ]
@@ -2905,7 +2961,8 @@ const BIOS = {
       "Aine (Star, Mother)",
       "Danu (Aunt)",
       "Elpis, Mabon, Phosop, Berchta (Fellow planets, siblings)",
-      "Ostara, Eostre, Maia, Februa, Strenua (Cousins)"
+      "Ostara, Eostre, Maia, Februa, Strenua (Cousins)",
+      "Hasis (Former moon, Son)"
     ],
     "aliases": "Lama",
     "trivia": [
@@ -2938,6 +2995,39 @@ const BIOS = {
             "details": []
           }
         ]
+      }
+    ]
+  },
+  "hasis": {
+    "pronunciation": "khah-SEES (Akkadian; kh as in “loch”)",
+    "gender": "Male (he/him)",
+    "personality": "Timid. Small, quiet and easily frightened, he picks his words carefully and goes silent when a memory hurts. He’s forgiving to a fault, still longing for the approval of the one who hurt him most.",
+    "microphone": "Dark grey",
+    "relationships": [
+      "Lamashtu (Parent, Mother)"
+    ],
+    "aliases": "Lamashtu I",
+    "trivia": [
+      {
+        "text": "He was killed by Lamashtu at a family get-together",
+        "details": [
+          {
+            "text": "The two of them sang first, and he kept up with her for longer than she expected",
+            "details": []
+          },
+          {
+            "text": "The rest of the family only watched; he doesn’t blame them, since nobody stands up to her",
+            "details": []
+          }
+        ]
+      },
+      {
+        "text": "He doesn’t hate Lamashtu: he only ever wanted her to be proud of him",
+        "details": []
+      },
+      {
+        "text": "He says that as her microphone, at least she keeps him close now, which she never did before",
+        "details": []
       }
     ]
   },

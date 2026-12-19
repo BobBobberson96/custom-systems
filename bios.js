@@ -3028,6 +3028,10 @@ const BIOS = {
       {
         "text": "He says that as her microphone, at least she keeps him close now, which she never did before",
         "details": []
+      },
+      {
+        "text": "He is named after Atra-Hasis, the hero of the Akkadian flood epic",
+        "details": []
       }
     ]
   },

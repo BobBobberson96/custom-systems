@@ -80,7 +80,7 @@ const DEPARTED = {
     departed: true,
     tint: "#e3e1d5",
     stats: { "Orbited": "Lamashtu", "Status": "Destroyed: killed by Lamashtu at a family get-together" },
-    description: "Hasis was Lamashtu’s moon. She killed him at a family get-together and made her microphone from his remains.",
+    description: "Hasis was Lamashtu’s moon. She killed him at a family get-together and made her microphone from his remains. Named after Atra-Hasis, the hero of the Akkadian flood epic.",
   },
 };
 Object.assign(BODIES, DEPARTED);

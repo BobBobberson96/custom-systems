@@ -130,7 +130,7 @@ const SPECIAL_NOTES = [
   "name": "Instakill Note",
   "kind": "note",
   "rule": "Never hit",
-  "what": "Lamashtu's knife. Pressing one kills you on the spot, whatever your health. They only come while Lamashtu is singing, never during your own lines, so keep your fingers still on her turns. Letting it pass is safe.",
+  "what": "Lamashtu's knife. Pressing one kills you on the spot, whatever your health. They only come while Lamashtu is singing, never during your own lines, so keep your fingers still on her turns. Letting it pass is safe. Only on Hard: Normal has none.",
   "songs": [
    "filicide"
   ],

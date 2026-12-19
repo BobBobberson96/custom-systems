@@ -23,7 +23,8 @@ const SPECIAL_NOTES = [
    "origin",
    "usurp",
    "cyclonic",
-   "autumnal"
+   "autumnal",
+   "filicide"
   ]
  },
  {
@@ -123,6 +124,17 @@ const SPECIAL_NOTES = [
    "usurp"
   ],
   "image": "images/notes/risk.png"
+ },
+ {
+  "id": "instakill",
+  "name": "Instakill Note",
+  "kind": "note",
+  "rule": "Never hit",
+  "what": "Lamashtu's knife. Pressing one kills you on the spot, whatever your health. They only come while Lamashtu is singing, never during your own lines, so keep your fingers still on her turns. Letting it pass is safe.",
+  "songs": [
+   "filicide"
+  ],
+  "image": "images/notes/instakill.png"
  },
  {
   "id": "storm",

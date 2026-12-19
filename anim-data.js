@@ -1146,7 +1146,8 @@ const ANIMATIONS = [
    "left": "images/animations/berchta/left.webp",
    "down": "images/animations/berchta/down.webp",
    "up": "images/animations/berchta/up.webp",
-   "right": "images/animations/berchta/right.webp"
+   "right": "images/animations/berchta/right.webp",
+   "background": "images/animations/berchta/background.webp"
   }
  },
  {
@@ -1190,7 +1191,8 @@ const ANIMATIONS = [
    "left": "images/animations/elpis/left.webp",
    "down": "images/animations/elpis/down.webp",
    "up": "images/animations/elpis/up.webp",
-   "right": "images/animations/elpis/right.webp"
+   "right": "images/animations/elpis/right.webp",
+   "background": "images/animations/elpis/background.webp"
   }
  },
  {
@@ -1201,7 +1203,8 @@ const ANIMATIONS = [
    "left": "images/animations/eostre/left.webp",
    "down": "images/animations/eostre/down.webp",
    "up": "images/animations/eostre/up.webp",
-   "right": "images/animations/eostre/right.webp"
+   "right": "images/animations/eostre/right.webp",
+   "background": "images/animations/eostre/background.webp"
   }
  },
  {
@@ -1223,7 +1226,8 @@ const ANIMATIONS = [
    "left": "images/animations/februa/left.webp",
    "down": "images/animations/februa/down.webp",
    "up": "images/animations/februa/up.webp",
-   "right": "images/animations/februa/right.webp"
+   "right": "images/animations/februa/right.webp",
+   "background": "images/animations/februa/background.webp"
   }
  },
  {
@@ -1238,6 +1242,17 @@ const ANIMATIONS = [
   }
  },
  {
+  "id": "hasis",
+  "name": "Hasis",
+  "poses": {
+   "idle": "images/animations/hasis/idle.webp",
+   "left": "images/animations/hasis/left.webp",
+   "down": "images/animations/hasis/down.webp",
+   "up": "images/animations/hasis/up.webp",
+   "right": "images/animations/hasis/right.webp"
+  }
+ },
+ {
   "id": "ishum",
   "name": "Ishum",
   "poses": {
@@ -1247,6 +1262,18 @@ const ANIMATIONS = [
    "up": "images/animations/ishum/up.webp",
    "right": "images/animations/ishum/right.webp"
   }
+ },
+ {
+  "id": "lamashtu-filicide",
+  "name": "Lamashtu",
+  "poses": {
+   "idle": "images/animations/lamashtu-filicide/idle.webp",
+   "left": "images/animations/lamashtu-filicide/left.webp",
+   "down": "images/animations/lamashtu-filicide/down.webp",
+   "up": "images/animations/lamashtu-filicide/up.webp",
+   "right": "images/animations/lamashtu-filicide/right.webp"
+  },
+  "form": "Filicide"
  },
  {
   "id": "lamashtu",
@@ -1267,7 +1294,8 @@ const ANIMATIONS = [
    "left": "images/animations/mabon/left.webp",
    "down": "images/animations/mabon/down.webp",
    "up": "images/animations/mabon/up.webp",
-   "right": "images/animations/mabon/right.webp"
+   "right": "images/animations/mabon/right.webp",
+   "background": "images/animations/mabon/background.webp"
   }
  },
  {
@@ -1278,7 +1306,8 @@ const ANIMATIONS = [
    "left": "images/animations/maia/left.webp",
    "down": "images/animations/maia/down.webp",
    "up": "images/animations/maia/up.webp",
-   "right": "images/animations/maia/right.webp"
+   "right": "images/animations/maia/right.webp",
+   "background": "images/animations/maia/background.webp"
   }
  },
  {
@@ -1311,7 +1340,8 @@ const ANIMATIONS = [
    "left": "images/animations/ostara/left.webp",
    "down": "images/animations/ostara/down.webp",
    "up": "images/animations/ostara/up.webp",
-   "right": "images/animations/ostara/right.webp"
+   "right": "images/animations/ostara/right.webp",
+   "background": "images/animations/ostara/background.webp"
   }
  },
  {
@@ -1344,7 +1374,8 @@ const ANIMATIONS = [
    "left": "images/animations/phosop/left.webp",
    "down": "images/animations/phosop/down.webp",
    "up": "images/animations/phosop/up.webp",
-   "right": "images/animations/phosop/right.webp"
+   "right": "images/animations/phosop/right.webp",
+   "background": "images/animations/phosop/background.webp"
   }
  },
  {
@@ -1388,7 +1419,8 @@ const ANIMATIONS = [
    "left": "images/animations/strenua/left.webp",
    "down": "images/animations/strenua/down.webp",
    "up": "images/animations/strenua/up.webp",
-   "right": "images/animations/strenua/right.webp"
+   "right": "images/animations/strenua/right.webp",
+   "background": "images/animations/strenua/background.webp"
   }
  },
  {

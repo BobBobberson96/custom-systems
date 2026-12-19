@@ -269,6 +269,13 @@ const ART = [
     "h": 2708
    },
    {
+    "name": "Filicide",
+    "full": "images/art/fnf-song-drawings/filicide.png",
+    "thumb": "images/art/fnf-song-drawings/thumbs/filicide.png",
+    "w": 4096,
+    "h": 2634
+   },
+   {
     "name": "Formation",
     "full": "images/art/fnf-song-drawings/formation.png",
     "thumb": "images/art/fnf-song-drawings/thumbs/formation.png",
@@ -939,6 +946,13 @@ const ART = [
     "h": 428
    },
    {
+    "name": "HasisMisc",
+    "full": "images/art/misc-fnf-drawings/hasismisc.png",
+    "thumb": "images/art/misc-fnf-drawings/thumbs/hasismisc.png",
+    "w": 4096,
+    "h": 1281
+   },
+   {
     "name": "HasturMisc",
     "full": "images/art/misc-fnf-drawings/hasturmisc.png",
     "thumb": "images/art/misc-fnf-drawings/thumbs/hasturmisc.png",
@@ -1021,6 +1035,13 @@ const ART = [
     "thumb": "images/art/misc-fnf-drawings/thumbs/kupuamisc.png",
     "w": 298,
     "h": 134
+   },
+   {
+    "name": "Lamashtu-Filicide-Misc",
+    "full": "images/art/misc-fnf-drawings/lamashtu-filicide-misc.png",
+    "thumb": "images/art/misc-fnf-drawings/thumbs/lamashtu-filicide-misc.png",
+    "w": 4096,
+    "h": 1856
    },
    {
     "name": "LisaMisc",
@@ -2009,6 +2030,13 @@ const ART = [
     "thumb": "images/art/other-misc-drawings/thumbs/dwarves.png",
     "w": 394,
     "h": 278
+   },
+   {
+    "name": "Filicide-Background",
+    "full": "images/art/other-misc-drawings/filicide-background.png",
+    "thumb": "images/art/other-misc-drawings/thumbs/filicide-background.png",
+    "w": 4096,
+    "h": 1962
    }
   ]
  }

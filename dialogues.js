@@ -1372,4 +1372,14 @@ const DIALOGUES = [
       { speaker: "Ullr", text: "Alright, see ya guys!", pose: "ullr-9" },
     ],
   },
+  {
+    id: "filicide",
+    name: "Filicide",
+    part: "Part 5",
+    matchup: "Lamashtu vs. Hasis",
+    freeplay: true,
+    lines: [
+
+    ],
+  },
 ];

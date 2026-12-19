@@ -299,6 +299,14 @@ const MOD_ART = {
      "freeplay": false,
      "banner": "images/mod/weeks/p5-05-danu-aine.jpg",
      "title": "images/mod/weeks/p5-05-danu-aine-title.png"
+    },
+    {
+     "id": "p5-06-freeplay",
+     "name": "Freeplay",
+     "songs": [
+      "filicide"
+     ],
+     "freeplay": true
     }
    ]
   }
@@ -353,6 +361,7 @@ const MOD_ART = {
   "winter-wonderland": "images/mod/stages/winter-wonderland.jpg",
   "autumnal": "images/mod/stages/autumnal.jpg",
   "blossoming": "images/mod/stages/blossoming.jpg",
-  "summer-solstice": "images/mod/stages/summer-solstice.jpg"
+  "summer-solstice": "images/mod/stages/summer-solstice.jpg",
+  "filicide": "images/mod/stages/filicide.jpg"
  }
 };

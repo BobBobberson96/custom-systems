@@ -251,5 +251,10 @@ const SONG_MUSIC = {
   "src": "sounds/songs/summer-solstice.ogg",
   "inst": "sounds/songs/summer-solstice-inst.ogg",
   "seconds": 190.4
+ },
+ "filicide": {
+  "src": "sounds/songs/filicide.ogg",
+  "inst": "sounds/songs/filicide-inst.ogg",
+  "seconds": 215.3
  }
 };

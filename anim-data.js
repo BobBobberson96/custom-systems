@@ -1117,6 +1117,18 @@ const ANIMATIONS = [
   }
  },
  {
+  "id": "asherah-formed",
+  "name": "Asherah",
+  "poses": {
+   "idle": "images/animations/asherah-formed/idle.webp",
+   "left": "images/animations/asherah-formed/left.webp",
+   "down": "images/animations/asherah-formed/down.webp",
+   "up": "images/animations/asherah-formed/up.webp",
+   "right": "images/animations/asherah-formed/right.webp"
+  },
+  "form": "Formed"
+ },
+ {
   "id": "asherah",
   "name": "Asherah",
   "poses": {
@@ -1172,6 +1184,18 @@ const ANIMATIONS = [
    "up": "images/animations/danu/up.webp",
    "right": "images/animations/danu/right.webp"
   }
+ },
+ {
+  "id": "deng-formed",
+  "name": "Deng",
+  "poses": {
+   "idle": "images/animations/deng-formed/idle.webp",
+   "left": "images/animations/deng-formed/left.webp",
+   "down": "images/animations/deng-formed/down.webp",
+   "up": "images/animations/deng-formed/up.webp",
+   "right": "images/animations/deng-formed/right.webp"
+  },
+  "form": "Formed"
  },
  {
   "id": "deng",
@@ -1253,6 +1277,18 @@ const ANIMATIONS = [
    "right": "images/animations/februa/right.webp",
    "background": "images/animations/februa/background.webp"
   }
+ },
+ {
+  "id": "gede-formed",
+  "name": "Gede",
+  "poses": {
+   "idle": "images/animations/gede-formed/idle.webp",
+   "left": "images/animations/gede-formed/left.webp",
+   "down": "images/animations/gede-formed/down.webp",
+   "up": "images/animations/gede-formed/up.webp",
+   "right": "images/animations/gede-formed/right.webp"
+  },
+  "form": "Formed"
  },
  {
   "id": "gede",
@@ -1412,6 +1448,18 @@ const ANIMATIONS = [
    "up": "images/animations/radha/up.webp",
    "right": "images/animations/radha/right.webp"
   }
+ },
+ {
+  "id": "rauni-formed",
+  "name": "Rauni",
+  "poses": {
+   "idle": "images/animations/rauni-formed/idle.webp",
+   "left": "images/animations/rauni-formed/left.webp",
+   "down": "images/animations/rauni-formed/down.webp",
+   "up": "images/animations/rauni-formed/up.webp",
+   "right": "images/animations/rauni-formed/right.webp"
+  },
+  "form": "Formed"
  },
  {
   "id": "rauni",

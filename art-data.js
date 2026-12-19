@@ -332,6 +332,13 @@ const ART = [
     "h": 662
    },
    {
+    "name": "Maturity",
+    "full": "images/art/fnf-song-drawings/maturity.png",
+    "thumb": "images/art/fnf-song-drawings/thumbs/maturity.png",
+    "w": 3853,
+    "h": 1882
+   },
+   {
     "name": "Misalignment",
     "full": "images/art/fnf-song-drawings/misalignment.png",
     "thumb": "images/art/fnf-song-drawings/thumbs/misalignment.png",
@@ -883,6 +890,13 @@ const ART = [
     "h": 58
    },
    {
+    "name": "Asherah-Maturity-Misc",
+    "full": "images/art/misc-fnf-drawings/asherah-maturity-misc.png",
+    "thumb": "images/art/misc-fnf-drawings/thumbs/asherah-maturity-misc.png",
+    "w": 4096,
+    "h": 1394
+   },
+   {
     "name": "AthosMisc",
     "full": "images/art/misc-fnf-drawings/athosmisc.png",
     "thumb": "images/art/misc-fnf-drawings/thumbs/athosmisc.png",
@@ -939,6 +953,13 @@ const ART = [
     "h": 83
    },
    {
+    "name": "Deng-Maturity-Misc",
+    "full": "images/art/misc-fnf-drawings/deng-maturity-misc.png",
+    "thumb": "images/art/misc-fnf-drawings/thumbs/deng-maturity-misc.png",
+    "w": 4096,
+    "h": 1787
+   },
+   {
     "name": "DonnMisc",
     "full": "images/art/misc-fnf-drawings/donnmisc.png",
     "thumb": "images/art/misc-fnf-drawings/thumbs/donnmisc.png",
@@ -965,6 +986,13 @@ const ART = [
     "thumb": "images/art/misc-fnf-drawings/thumbs/gebmisc.png",
     "w": 268,
     "h": 117
+   },
+   {
+    "name": "Gede-Maturity-Misc",
+    "full": "images/art/misc-fnf-drawings/gede-maturity-misc.png",
+    "thumb": "images/art/misc-fnf-drawings/thumbs/gede-maturity-misc.png",
+    "w": 4096,
+    "h": 1679
    },
    {
     "name": "GileanMisc",
@@ -1161,6 +1189,13 @@ const ART = [
     "thumb": "images/art/misc-fnf-drawings/thumbs/patecatlmisc.png",
     "w": 4096,
     "h": 1592
+   },
+   {
+    "name": "Rauni-Maturity-Misc",
+    "full": "images/art/misc-fnf-drawings/rauni-maturity-misc.png",
+    "thumb": "images/art/misc-fnf-drawings/thumbs/rauni-maturity-misc.png",
+    "w": 4096,
+    "h": 1581
    },
    {
     "name": "RenenetMisc",
@@ -2051,6 +2086,13 @@ const ART = [
     "thumb": "images/art/other-misc-drawings/thumbs/aurvandilliansystem.png",
     "w": 4096,
     "h": 1662
+   },
+   {
+    "name": "DengDeath",
+    "full": "images/art/other-misc-drawings/dengdeath.png",
+    "thumb": "images/art/other-misc-drawings/thumbs/dengdeath.png",
+    "w": 1107,
+    "h": 1293
    },
    {
     "name": "Dwarves",

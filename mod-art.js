@@ -306,6 +306,7 @@ const MOD_ART = {
      "songs": [
       "antipathy",
       "sibling-rivalry",
+      "maturity",
       "filicide"
      ],
      "freeplay": true
@@ -366,6 +367,7 @@ const MOD_ART = {
   "summer-solstice": "images/mod/stages/summer-solstice.jpg",
   "antipathy": "images/mod/stages/antipathy.jpg",
   "sibling-rivalry": "images/mod/stages/sibling-rivalry.jpg",
+  "maturity": "images/mod/stages/maturity.jpg",
   "filicide": "images/mod/stages/filicide.jpg"
  }
 };

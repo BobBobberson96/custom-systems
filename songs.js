@@ -262,6 +262,11 @@ const SONG_MUSIC = {
   "inst": "sounds/songs/sibling-rivalry-inst.ogg",
   "seconds": 175.0
  },
+ "maturity": {
+  "src": "sounds/songs/maturity.ogg",
+  "inst": "sounds/songs/maturity-inst.ogg",
+  "seconds": 159.3
+ },
  "filicide": {
   "src": "sounds/songs/filicide.ogg",
   "inst": "sounds/songs/filicide-inst.ogg",

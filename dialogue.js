@@ -16,6 +16,23 @@ function el(tag, className, text) {
   return e;
 }
 
+// The creator's favourite song, played in the mod (by Botplay), at the top of the list.
+function featured() {
+  const d = DIALOGUES.find((x) => x.id === "perapsis");
+  const section = el("section", "part featured");
+  section.append(el("h2", "part-title", `Creator's favorite song: ${d.name}`));
+  const video = el("video", "song-gameplay");
+  video.src = "videos/perapsis.mp4";
+  video.controls = true;
+  video.preload = "none";
+  const stage = typeof MOD_ART !== "undefined" && MOD_ART.stages[d.id];
+  if (stage) video.poster = stage;
+  const more = el("a", "prompt-btn", `${d.name}: music and dialogue`);
+  more.href = `#${d.id}`;
+  section.append(video, more);
+  return section;
+}
+
 function renderList() {
   viewTitle.textContent = "Songs";
   document.title = "Songs";
@@ -45,7 +62,7 @@ function renderList() {
     }
     return section;
   });
-  content.replaceChildren(...sections);
+  content.replaceChildren(featured(), ...sections);
   if (typeof SPECIAL_NOTES !== "undefined") content.append(specialNotes());
 }
 

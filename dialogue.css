@@ -219,6 +219,17 @@
   .note-art { width: 3rem; height: 3rem; }
 }
 
+/* the featured gameplay video at the top of the list */
+.song-gameplay {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #000;
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+}
+.featured .prompt-btn { display: inline-flex; margin-top: 0.75rem; }
+
 /* the song's background in the mod, above its name */
 .song-stage {
   display: block;

@@ -17,7 +17,7 @@
 //                      (left out for the normal bubble)
 //             speed:   seconds per letter when it isn't the normal 0.05
 //  ending:  optional dialogue after the song, in the same form
-//  freeplay: true for a Freeplay-only song (no dialogue, never in Story Mode)
+//  freeplay: true for a Freeplay-only song (never in Story Mode; its dialogue, if any, plays in Freeplay)
 // ============================================================
 const DIALOGUES = [
   {
@@ -626,7 +626,21 @@ const DIALOGUES = [
     matchup: "Ankou, Donn, Tyr, Tyr I, Aulanerk, Dosojin, Malina & Anahita vs. Mawu & Lisa",
     freeplay: true,
     lines: [
-
+      { speaker: "Mawu", text: "Ohhh guyyyysss!!!!", pose: "mawu-1" },
+      { speaker: "Tyr", text: "Mawu, we don’t have time for whatever you’re planning. These proto-objects were just born, and we have to look after them.", pose: "tyr-1" },
+      { speaker: "Mawu", text: "Well… Do you think they could sing?", pose: "mawu-1" },
+      { speaker: "Ankou", text: "Pfft, are you out of your mind dude? Their f&#$ing babies.", pose: "ankou-1" },
+      { speaker: "Malina", text: "Ankou. Watch your language around them.", pose: "malina-1" },
+      { speaker: "Ankou", text: "I can say what I want. I can say ###################################.", pose: "ankou-1" },
+      { speaker: "Lisa", text: "O_O", pose: "lisa-2" },
+      { speaker: "Anahita", text: "._.", pose: "anahita-4" },
+      { speaker: "Mawu", text: "Ankou! We can’t be saying that!", pose: "mawu-3" },
+      { speaker: "Ankou", text: "I don’t wanna hear it! I have rights!", pose: "ankou-1" },
+      { speaker: "Mawu", text: "You know what? Rap battle. Now.", pose: "mawu-3" },
+      { speaker: "Ankou", text: "You’re on! Also I’m enlisting the help of everyone else!", pose: "ankou-1" },
+      { speaker: "Malina", text: "…", pose: "malina-1", speed: 0.15 },
+      { speaker: "Anahita", text: "I mean sure, screw it!", pose: "anahita-1" },
+      { speaker: "Mawu", text: "Let’s do this then!", pose: "mawu-2" },
     ],
   },
   {
@@ -636,7 +650,13 @@ const DIALOGUES = [
     matchup: "Athos, Nomhoyi, Asase Yaa & Geb vs. Ala",
     freeplay: true,
     lines: [
-
+      { speaker: "Ala", text: "You guys got any ideas on what to do? I got nothing, honestly", pose: "ala-1" },
+      { speaker: "Asase Yaa", text: "We could play more blackjack?", pose: "asase-yaa-1" },
+      { speaker: "Ala", text: "Nah, I’m getting kinda bored of that.", pose: "ala-1" },
+      { speaker: "Athos", text: "I mean we could rap or something?", pose: "athos-1" },
+      { speaker: "Ala", text: "Now we’re talking!", pose: "ala-2" },
+      { speaker: "Geb", text: "Wait what? We’re rapping right now?", pose: "geb-1" },
+      { speaker: "Nomhoyi", text: "Oh yeah! Let’s do this!", pose: "nomhoyi-1" },
     ],
   },
   {
@@ -646,7 +666,27 @@ const DIALOGUES = [
     matchup: "Gilean vs. Oizys",
     freeplay: true,
     lines: [
-
+      { speaker: "Young Oizys", text: "(Crying to herself) Is-Is it over?", pose: "young-oizys-1" },
+      { speaker: "Hemera", text: "Aww… you’re okay… I think we just got captured by another star…", pose: "hemera-1" },
+      { speaker: "Young Oizys", text: "(Sniff) Now that you mention it… I do feel some strong gravity…", pose: "young-oizys-1" },
+      { speaker: "Gilean", text: "Who are you two?! Identify yourself.", pose: "gilean-1" },
+      { speaker: "Young Oizys", text: "(Screams)", pose: "young-oizys-2" },
+      { speaker: "Hemera", text: "(Sigh)", pose: "hemera-2" },
+      { speaker: "Hemera", text: "Hi… I’m Hemera and my friend Oizys.", pose: "hemera-2" },
+      { speaker: "Gilean", text: "Seems like I was just able to capture you before you completely flung into the abyss. Lucky you.", pose: "gilean-2" },
+      { speaker: "Young Oizys", text: "Y-y-y-yeah…", pose: "young-oizys-3" },
+      { speaker: "Young Oizys", text: "I-I was ejected from A-Aurvandill’s system…", pose: "young-oizys-3" },
+      { speaker: "Gilean", text: "Oh damn, What’d you do to be exiled huh?", pose: "gilean-1" },
+      { speaker: "Young Oizys", text: "(Starts to tear up) I uh.. G-g-g-got e-ejected b-by my s-s-sister…", pose: "young-oizys-1" },
+      { speaker: "Hemera", text: "Yeah… Best to not talk about it right now. She isn’t really in the mental space for this right now.", pose: "hemera-2" },
+      { speaker: "Young Oizys", text: "All of them….. Dead….", pose: "young-oizys-1" },
+      { speaker: "Gilean", text: "Woah, woah, woah. Slow down and breathe.", pose: "gilean-2" },
+      { speaker: "Young Oizys", text: "I j-just…", pose: "young-oizys-3" },
+      { speaker: "Gilean", text: "Well I’m no therapist, but would you mind rapping?", pose: "gilean-1" },
+      { speaker: "Young Oizys", text: "L-like s-s-singing?", pose: "young-oizys-3" },
+      { speaker: "Hemera", text: "Yeah! Just Like singing!", pose: "hemera-1" },
+      { speaker: "Young Oizys", text: "O-okay… I can try…", pose: "young-oizys-3" },
+      { speaker: "Gilean", text: "Alright. Just follow my lead.", pose: "gilean-2" },
     ],
   },
   {
@@ -878,6 +918,14 @@ const DIALOGUES = [
       { speaker: "Ullr", text: "WE ACCEPT YOUR CHALLENGE!", pose: "ullr-6" },
       { speaker: "Cheimon", text: "Ullr, what the hell-", pose: "cheimon-4" },
       { speaker: "Koyo", text: "[So be it. Prepare to die.]", pose: "koyo-3", speed: 0.035 },
+      { speaker: "Oizys", text: "…", pose: "oizys-2", speed: 0.15 },
+      { speaker: "Cheimon", text: "Uhh… We’re kinda busy here…", pose: "cheimon-5" },
+      { speaker: "Oizys", text: "I.. know…", pose: "oizys-2" },
+      { speaker: "Oizys", text: "I kinda wanted to help myself…", pose: "oizys-2" },
+      { speaker: "Cheimon", text: "I mean sure girl, go for it.", pose: "cheimon-2" },
+      { speaker: "Oizys", text: "Thanks…", pose: "oizys-2" },
+      { speaker: "Koyo", text: "[Not like some introverted, sensitive, tiny planet is going to do anything. I’ll allow it]", pose: "koyo-3", speed: 0.035 },
+      { speaker: "Oizys", text: "…Now it’s personal…", pose: "oizys-1" },
     ],
     ending: [
       { speaker: "Koyo", text: "[H-how!?]", pose: "koyo-3", speed: 0.035 },
@@ -901,10 +949,12 @@ const DIALOGUES = [
       { speaker: "Bunzi", text: "Look, there’s a wormhole over there. It should lead us back to our home.", pose: "bunzi-3" },
       { speaker: "Tudigong", text: "Ahhh finally! Me and Akna have been DYING to go home already", pose: "tudigong-1" },
       { speaker: "Akna", text: "(Nodding)", pose: "akna-3" },
-      { speaker: "Aurvandill", text: "Wait, Cheimon. Can I talk to you before we go?", pose: "aurvandill-1" },
+      { speaker: "Aurvandill", text: "Wait, Cheimon. Oizys. Can I talk to you two before we go?", pose: "aurvandill-1" },
       { speaker: "Cheimon", text: "Sure", pose: "cheimon-3" },
-      { speaker: "Aurvandill", text: "I am so proud of you. Both you and Ullr, not only did you stop that hacker, you saved an entire system. I cannot describe how proud I am", pose: "aurvandill-1" },
+      { speaker: "Oizys", text: "O-okay…", pose: "oizys-2" },
+      { speaker: "Aurvandill", text: "I am so proud of you two. You two and Ullr, not only did you stop that hacker, you saved an entire system. I cannot describe how proud I am", pose: "aurvandill-1" },
       { speaker: "Cheimon", text: "Oh… Well… Thanks…", pose: "cheimon-6" },
+      { speaker: "Oizys", text: "I never thought I would see the day…", pose: "oizys-2" },
       { speaker: "Ullr", text: "Enough talk! Let’s go already!", pose: "ullr-5" },
       { speaker: "Aurvandill", text: "Alright, alright…", pose: "aurvandill-4" },
       { speaker: "Cheimon", text: "Woah, wait up!", pose: "cheimon-6" },
@@ -932,6 +982,8 @@ const DIALOGUES = [
     lines: [
       { speaker: "Ullr", text: "Sooo… I guess we’re stranded now?", pose: "ullr-8" },
       { speaker: "Cheimon", text: "Yeah. Shame that stupid wormhole closed up before we could go home with the others.", pose: "cheimon-1" },
+      { speaker: "Ullr", text: "I mean I guess it’s nice that Oizys got home though.", pose: "ullr-2" },
+      { speaker: "Cheimon", text: "Yeah, but that’s not our focus right now.", pose: "cheimon-3" },
       { speaker: "Cheimon", text: "Look, there’s some planets over there. Maybe they know where to go?", pose: "cheimon-2" },
       { speaker: "Ora", text: "Oh my god really? That’s so funny!", pose: "ora-1" },
       { speaker: "Fatia", text: "I know, right?", pose: "fatia-1" },

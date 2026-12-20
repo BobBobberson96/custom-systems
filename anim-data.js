@@ -685,7 +685,8 @@ const ANIMATIONS = [
    "left": "images/animations/oizys/left.webp",
    "down": "images/animations/oizys/down.webp",
    "up": "images/animations/oizys/up.webp",
-   "right": "images/animations/oizys/right.webp"
+   "right": "images/animations/oizys/right.webp",
+   "background": "images/animations/oizys/background.webp"
   }
  },
  {

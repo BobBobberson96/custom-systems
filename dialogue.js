@@ -127,8 +127,8 @@ function renderDialogue(d) {
   head.append(el("h2", "prompt-title", d.name));
   if (d.matchup) head.append(el("p", "matchup", d.matchup));
   head.append(musicPlayer(d));
-  if (d.freeplay) {
-    // Freeplay-only songs have no dialogue
+  if (d.freeplay && !d.lines.length) {
+    // most Freeplay-only songs have no dialogue (Part 3's do: it plays in Freeplay)
     content.replaceChildren(head, el("p", "freeplay-note",
       "A Freeplay-only song: it's played from the Freeplay menu, never in Story Mode, so it has no dialogue."));
     content.append(songNav(d));

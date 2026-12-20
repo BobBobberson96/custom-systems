@@ -1111,7 +1111,7 @@ const ART = [
     "full": "images/art/misc-fnf-drawings/lisamisc.png",
     "thumb": "images/art/misc-fnf-drawings/thumbs/lisamisc.png",
     "w": 355,
-    "h": 85
+    "h": 90
    },
    {
     "name": "LonoMisc",
@@ -1168,6 +1168,13 @@ const ART = [
     "thumb": "images/art/misc-fnf-drawings/thumbs/ocastamisc.png",
     "w": 4096,
     "h": 2169
+   },
+   {
+    "name": "Oizys-Captured-Misc",
+    "full": "images/art/misc-fnf-drawings/oizys-captured-misc.png",
+    "thumb": "images/art/misc-fnf-drawings/thumbs/oizys-captured-misc.png",
+    "w": 1029,
+    "h": 824
    },
    {
     "name": "OizysMisc",
@@ -2095,6 +2102,13 @@ const ART = [
     "h": 1662
    },
    {
+    "name": "CheimonDodge&Death",
+    "full": "images/art/other-misc-drawings/cheimondodge-death.png",
+    "thumb": "images/art/other-misc-drawings/thumbs/cheimondodge-death.png",
+    "w": 1760,
+    "h": 657
+   },
+   {
     "name": "DengDeath",
     "full": "images/art/other-misc-drawings/dengdeath.png",
     "thumb": "images/art/other-misc-drawings/thumbs/dengdeath.png",
@@ -2123,11 +2137,25 @@ const ART = [
     "h": 1962
    },
    {
+    "name": "MawuDeath",
+    "full": "images/art/other-misc-drawings/mawudeath.png",
+    "thumb": "images/art/other-misc-drawings/thumbs/mawudeath.png",
+    "w": 280,
+    "h": 387
+   },
+   {
     "name": "OyaDeath",
     "full": "images/art/other-misc-drawings/oyadeath.png",
     "thumb": "images/art/other-misc-drawings/thumbs/oyadeath.png",
     "w": 1565,
     "h": 1814
+   },
+   {
+    "name": "UllrDeath",
+    "full": "images/art/other-misc-drawings/ullrdeath.png",
+    "thumb": "images/art/other-misc-drawings/thumbs/ullrdeath.png",
+    "w": 402,
+    "h": 379
    },
    {
     "name": "UrsitoareAltercation",

@@ -100,6 +100,10 @@ const BIOS = {
         "details": []
       },
       {
+        "text": "He insists he won the duel with Tudi Shen, and that Tudi Shen is just salty about it",
+        "details": []
+      },
+      {
         "text": "He is named after the god of fire and craftsmanship in Etruscan mythology",
         "details": []
       }
@@ -164,6 +168,10 @@ const BIOS = {
       },
       {
         "text": "He once called Cheimon a ball of toothpaste, saying that sometimes things just slip out",
+        "details": []
+      },
+      {
+        "text": "He won’t pick himself over Parvati as the better sibling, even though he thinks he is",
         "details": []
       },
       {
@@ -303,6 +311,10 @@ const BIOS = {
       {
         "text": "How expensive he was to build is classified",
         "details": []
+      },
+      {
+        "text": "All he knows about the Hacker incident comes from Bunzi’s updates to his defenses",
+        "details": []
       }
     ]
   },
@@ -360,6 +372,10 @@ const BIOS = {
       },
       {
         "text": "His name is an alternate spelling of Tudigong",
+        "details": []
+      },
+      {
+        "text": "He doesn’t remember how he convinced Tudigong to buy the sword; he thinks he wanted to brag about it, but has grown since seeing the damage it can cause",
         "details": []
       }
     ]
@@ -495,6 +511,10 @@ const BIOS = {
         "details": []
       },
       {
+        "text": "She is planning to blackmail Asase Yaa back",
+        "details": []
+      },
+      {
         "text": "She is named after the Zulu moon goddess",
         "details": []
       }
@@ -519,6 +539,10 @@ const BIOS = {
         "details": []
       },
       {
+        "text": "He doesn’t think his rings are better than anyone else’s; they just mean more to him",
+        "details": []
+      },
+      {
         "text": "He is named after the Egyptian god of Earth",
         "details": []
       }
@@ -540,6 +564,10 @@ const BIOS = {
       },
       {
         "text": "She doesn’t remember what she blackmailed Nomhoyi with",
+        "details": []
+      },
+      {
+        "text": "She occasionally visits the outer belt to hang out with other asteroids",
         "details": []
       },
       {
@@ -616,6 +644,10 @@ const BIOS = {
         "details": []
       },
       {
+        "text": "Ocasta makes him put the trombone away when the family has to sleep",
+        "details": []
+      },
+      {
         "text": "He is named after a creator god in Hawaiian mythology",
         "details": []
       }
@@ -651,6 +683,10 @@ const BIOS = {
       },
       {
         "text": "She usually gets along with the irregular moons well",
+        "details": []
+      },
+      {
+        "text": "She helped Shu beat up Skadi until the stolen microphone was given back, which she now thinks was a little overkill",
         "details": []
       }
     ]
@@ -691,6 +727,10 @@ const BIOS = {
       },
       {
         "text": "He plays the electric guitar",
+        "details": []
+      },
+      {
+        "text": "He has been grounded by Ocasta 182 times, and has been counting",
         "details": []
       },
       {
@@ -739,6 +779,10 @@ const BIOS = {
             "details": []
           }
         ]
+      },
+      {
+        "text": "She has gotten used to being left out; her siblings at least come to her when they need a flute player",
+        "details": []
       }
     ]
   },
@@ -808,6 +852,10 @@ const BIOS = {
         "details": []
       },
       {
+        "text": "He insists the brass knuckles are real",
+        "details": []
+      },
+      {
         "text": "He is named after a god in Hawaiian mythology associated with the ocean and/or underworld",
         "details": []
       }
@@ -868,6 +916,10 @@ const BIOS = {
         ]
       },
       {
+        "text": "She likes having Skadi look after her",
+        "details": []
+      },
+      {
         "text": "She is named after the Egyptian goddess of fertility",
         "details": []
       }
@@ -902,6 +954,10 @@ const BIOS = {
       },
       {
         "text": "She once got in trouble with Ocasta for stealing Shu’s microphone and holding it for ransom",
+        "details": []
+      },
+      {
+        "text": "Her best crossbow shot was 300 yards, which she admits was probably dumb luck",
         "details": []
       },
       {
@@ -1098,6 +1154,10 @@ const BIOS = {
         ]
       },
       {
+        "text": "She only gets time to herself on vacation",
+        "details": []
+      },
+      {
         "text": "She is named after the female counterpart of the Aztec god Xolotl",
         "details": []
       }
@@ -1125,6 +1185,10 @@ const BIOS = {
       },
       {
         "text": "He absolutely despises Inanna",
+        "details": []
+      },
+      {
+        "text": "He refuses to say whether there is anyone he likes",
         "details": []
       },
       {
@@ -1169,6 +1233,10 @@ const BIOS = {
       },
       {
         "text": "She has a short temper",
+        "details": []
+      },
+      {
+        "text": "Her makeup takes roughly an hour",
         "details": []
       },
       {
@@ -1219,6 +1287,10 @@ const BIOS = {
         "details": []
       },
       {
+        "text": "Their middle lobe is in charge",
+        "details": []
+      },
+      {
         "text": "They are named after the group of four major Aztec gods",
         "details": []
       }
@@ -1260,6 +1332,10 @@ const BIOS = {
         ]
       },
       {
+        "text": "His volcano is about 60 km tall",
+        "details": []
+      },
+      {
         "text": "He is named after a group of Aztec gods that are forms of the god of fire",
         "details": []
       }
@@ -1295,6 +1371,10 @@ const BIOS = {
         "details": []
       },
       {
+        "text": "He compares having a submoon to having a little pet that can talk",
+        "details": []
+      },
+      {
         "text": "He is named after the Hindu/Buddhist god of time",
         "details": []
       }
@@ -1314,6 +1394,10 @@ const BIOS = {
     "trivia": [
       {
         "text": "He became a submoon by orbiting a little too close to Mahakala, allowing him to capture Kala",
+        "details": []
+      },
+      {
+        "text": "He would rather orbit something smaller than something bigger",
         "details": []
       }
     ]
@@ -1352,6 +1436,10 @@ const BIOS = {
       {
         "text": "She is not related to 10370 Hylonome in the Solar System",
         "details": []
+      },
+      {
+        "text": "She once shared a secret of the universe, but it was redacted",
+        "details": []
       }
     ]
   },
@@ -1388,6 +1476,10 @@ const BIOS = {
         "details": []
       },
       {
+        "text": "She plays games with Hylonome, and sometimes with the outer belt objects",
+        "details": []
+      },
+      {
         "text": "She is named after the Queen of the Amazons in Greek mythology",
         "details": []
       }
@@ -1413,6 +1505,10 @@ const BIOS = {
       },
       {
         "text": "He thinks being called the king of the outer belt suits him well",
+        "details": []
+      },
+      {
+        "text": "Hylonome and Hippolyta don’t visit him often, and it is always a treat when they do",
         "details": []
       },
       {
@@ -1497,6 +1593,10 @@ const BIOS = {
         "details": []
       },
       {
+        "text": "He considers the rapping journey the best idea he ever roped Cheimon into",
+        "details": []
+      },
+      {
         "text": "He is named after a Norse god associated with snow, bows, and hunting",
         "details": []
       }
@@ -1572,6 +1672,10 @@ const BIOS = {
         "details": []
       },
       {
+        "text": "She says Cheimon once turned around and slapped Aulanerk across the face, likely by accident, and that he was hurting for weeks",
+        "details": []
+      },
+      {
         "text": "She is named after the sister in the Sun and Moon legend in Inuit folklore",
         "details": []
       }
@@ -1612,6 +1716,10 @@ const BIOS = {
       },
       {
         "text": "His common name is from an Inuit sea god",
+        "details": []
+      },
+      {
+        "text": "His best hiding spot is behind Malina",
         "details": []
       }
     ]
@@ -1670,6 +1778,10 @@ const BIOS = {
         "details": []
       },
       {
+        "text": "The proto-dwarves don’t bother her too often",
+        "details": []
+      },
+      {
         "text": "She is named after the same deity as Mawu",
         "details": []
       }
@@ -1702,6 +1814,10 @@ const BIOS = {
         "details": []
       },
       {
+        "text": "His best friend is Aulanerk",
+        "details": []
+      },
+      {
         "text": "He is named after a minor Shinto deity",
         "details": []
       }
@@ -1729,6 +1845,10 @@ const BIOS = {
       },
       {
         "text": "A smaller object once collided with him, costing him an eye and forming his rings and moon",
+        "details": []
+      },
+      {
+        "text": "Looking after Dosojin has him drinking coffee all the time, which has become a bad habit",
         "details": []
       }
     ]
@@ -1793,6 +1913,10 @@ const BIOS = {
         ]
       },
       {
+        "text": "He misses the other dwarves a little, and finds the comets pretty lame",
+        "details": []
+      },
+      {
         "text": "He is named after a Celtic servant of death",
         "details": []
       }
@@ -1815,6 +1939,10 @@ const BIOS = {
       },
       {
         "text": "He doesn’t think Ankou is in the wrong, as he went through the same thing and is his only supporter",
+        "details": []
+      },
+      {
+        "text": "He and Ankou occasionally talk to the comets",
         "details": []
       },
       {
@@ -3115,6 +3243,10 @@ const BIOS = {
     "aliases": "Ocasta II",
     "trivia": [
       {
+        "text": "She is one of Maui’s main prank targets, which makes Maui the sibling who gets on her nerves the most",
+        "details": []
+      },
+      {
         "text": "She is named after the Egyptian goddess of the Nile's flooding and of the southern border",
         "details": []
       }
@@ -3135,6 +3267,14 @@ const BIOS = {
         "details": []
       },
       {
+        "text": "He expects his pranks to work only around half the time",
+        "details": []
+      },
+      {
+        "text": "He would find Taweret the easiest sibling to prank if Skadi weren’t constantly guarding her",
+        "details": []
+      },
+      {
         "text": "He is named after a Polynesian demigod and trickster",
         "details": []
       }
@@ -3152,6 +3292,10 @@ const BIOS = {
     "trivia": [
       {
         "text": "He’s always happy, simply because he likes existing",
+        "details": []
+      },
+      {
+        "text": "Seeing any of his siblings hurt, especially Taweret, puts him in a bad mood",
         "details": []
       },
       {
@@ -3191,6 +3335,10 @@ const BIOS = {
     "aliases": "Ocasta XXI",
     "trivia": [
       {
+        "text": "She hangs out with Mafdet the most, as the closest irregular moon",
+        "details": []
+      },
+      {
         "text": "She is named after the Egyptian vulture goddess of Upper Egypt",
         "details": []
       }
@@ -3206,6 +3354,14 @@ const BIOS = {
     ],
     "aliases": "Ocasta XXII",
     "trivia": [
+      {
+        "text": "She thinks Shu deserves a trial for what happened to Taweret",
+        "details": []
+      },
+      {
+        "text": "She considers helping anyone common sense",
+        "details": []
+      },
       {
         "text": "She is named after the Egyptian goddess of justice and protection from snakes and scorpions",
         "details": []
@@ -3224,6 +3380,10 @@ const BIOS = {
     "trivia": [
       {
         "text": "Being the 23rd moon, Ocasta has forgotten her name once or twice",
+        "details": []
+      },
+      {
+        "text": "When Ocasta’s memory slips, she gets called “Lily” or “Lil’ Noe”; she prefers “Lily”",
         "details": []
       },
       {
@@ -3248,6 +3408,10 @@ const BIOS = {
         "details": []
       },
       {
+        "text": "She is small enough to sneak away on vacation",
+        "details": []
+      },
+      {
         "text": "She is named after the Aztec goddess of the agave plant and fertility",
         "details": []
       }
@@ -3269,6 +3433,10 @@ const BIOS = {
         "details": []
       },
       {
+        "text": "He keeps a journal that nobody is allowed to look at",
+        "details": []
+      },
+      {
         "text": "He is named after the Maya creator god of the sky, writing, and medicine",
         "details": []
       }
@@ -3285,6 +3453,10 @@ const BIOS = {
     ],
     "aliases": "Patecatl IX",
     "trivia": [
+      {
+        "text": "He thinks Panacea is pretty cool, as probably the best healer in the cluster",
+        "details": []
+      },
       {
         "text": "He is named after the Incan god of death and the underworld",
         "details": []
@@ -3324,6 +3496,10 @@ const BIOS = {
         "details": []
       },
       {
+        "text": "Her siblings call her “Xoch”, which she puts down to laziness",
+        "details": []
+      },
+      {
         "text": "She is named after the Aztec goddess of beauty, love, and flowers",
         "details": []
       }
@@ -3342,6 +3518,14 @@ const BIOS = {
     "trivia": [
       {
         "text": "She, Panacea and Meditrina are healers, and she considers Panacea the best of the three",
+        "details": []
+      },
+      {
+        "text": "The three healer moons mostly treat bad asteroid impacts",
+        "details": []
+      },
+      {
+        "text": "She is in charge of eye injuries, a role she got because of the markings on her own eye",
         "details": []
       },
       {
@@ -3366,6 +3550,10 @@ const BIOS = {
         "details": []
       },
       {
+        "text": "Her most frequent patients are Totec and Inanna, who can’t go a day without fighting",
+        "details": []
+      },
+      {
         "text": "She is named after the Greek goddess of universal remedy",
         "details": []
       }
@@ -3384,6 +3572,14 @@ const BIOS = {
     "trivia": [
       {
         "text": "She is a healer",
+        "details": []
+      },
+      {
+        "text": "The worst injury she has treated was Totec losing an eye to Inanna",
+        "details": []
+      },
+      {
+        "text": "She has a secret wine cellar",
         "details": []
       },
       {
@@ -3407,6 +3603,10 @@ const BIOS = {
         "details": []
       },
       {
+        "text": "He gets along best with Boreas",
+        "details": []
+      },
+      {
         "text": "He is named after the frost giants of Norse mythology",
         "details": []
       }
@@ -3422,6 +3622,10 @@ const BIOS = {
     ],
     "aliases": "Cheimon II",
     "trivia": [
+      {
+        "text": "He has never understood the saying “raining cats and dogs”",
+        "details": []
+      },
       {
         "text": "He is named after the Greek god of the north wind and winter",
         "details": []
@@ -3455,6 +3659,10 @@ const BIOS = {
     "aliases": "Cheimon V",
     "trivia": [
       {
+        "text": "She doesn’t watch movies",
+        "details": []
+      },
+      {
         "text": "She is named after the snow woman spirit of Japanese folklore",
         "details": []
       }
@@ -3475,6 +3683,10 @@ const BIOS = {
         "details": []
       },
       {
+        "text": "She calls up Redrum to deal with anyone who makes the toothpaste joke",
+        "details": []
+      },
+      {
         "text": "She is named after the Greek goddess of snow",
         "details": []
       }
@@ -3491,6 +3703,10 @@ const BIOS = {
     "aliases": "Cheimon VII",
     "trivia": [
       {
+        "text": "She hunts meteors for valuable material, which makes good money",
+        "details": []
+      },
+      {
         "text": "She is named after the Inuit goddess of the hunt, medicine, and the afterlife",
         "details": []
       }
@@ -3506,6 +3722,10 @@ const BIOS = {
     ],
     "aliases": "Cheimon VIII",
     "trivia": [
+      {
+        "text": "She describes her sense of humor as pretty cold",
+        "details": []
+      },
       {
         "text": "She is named after the Slavic goddess of winter and death",
         "details": []
@@ -3527,6 +3747,10 @@ const BIOS = {
         "details": []
       },
       {
+        "text": "She wishes she ruled over something",
+        "details": []
+      },
+      {
         "text": "She is named after the queen of the underworld in Finnish mythology",
         "details": []
       }
@@ -3542,6 +3766,10 @@ const BIOS = {
     ],
     "aliases": "Bardha I",
     "trivia": [
+      {
+        "text": "She likes shiny things",
+        "details": []
+      },
       {
         "text": "She is named after a dragon-like creature in Albanian mythology",
         "details": []
@@ -3563,6 +3791,10 @@ const BIOS = {
         "details": []
       },
       {
+        "text": "Dinner gets awkward whenever Perun is brought up",
+        "details": []
+      },
+      {
         "text": "He is named after a winged, human-like hero who fights dragons in Albanian mythology",
         "details": []
       }
@@ -3578,6 +3810,10 @@ const BIOS = {
     ],
     "aliases": "Bardha III",
     "trivia": [
+      {
+        "text": "He is sure Zana is Bardha’s favorite, though Bardha says she doesn’t pick favorites",
+        "details": []
+      },
       {
         "text": "He is named after the Albanian deity of the sun",
         "details": []
@@ -3599,6 +3835,10 @@ const BIOS = {
         "details": []
       },
       {
+        "text": "She considers herself the cutest thing she has ever seen",
+        "details": []
+      },
+      {
         "text": "She is named after a nature spirit in Albanian mythology",
         "details": []
       }
@@ -3614,6 +3854,10 @@ const BIOS = {
     ],
     "aliases": "Bardha V",
     "trivia": [
+      {
+        "text": "She gives long answers only when she feels like it",
+        "details": []
+      },
       {
         "text": "She is named after the Albanian goddess of the moon",
         "details": []
@@ -3632,6 +3876,10 @@ const BIOS = {
     "trivia": [
       {
         "text": "Her favorite memory is going over to a nearby system for a holiday",
+        "details": []
+      },
+      {
+        "text": "She and Ker fight like any siblings",
         "details": []
       },
       {
@@ -3655,6 +3903,10 @@ const BIOS = {
         "details": []
       },
       {
+        "text": "She has a mean right hook for anyone who insults her family",
+        "details": []
+      },
+      {
         "text": "She is named after the spirits of violent death in Greek mythology",
         "details": []
       }
@@ -3674,6 +3926,10 @@ const BIOS = {
         "details": []
       },
       {
+        "text": "His brother annoyed Perun by leaving for Agneya to hang out with Urd and Ker; he was positive he had a crush on Ker",
+        "details": []
+      },
+      {
         "text": "He is named after the Slavic god of cattle, magic, and the underworld",
         "details": []
       }
@@ -3690,6 +3946,10 @@ const BIOS = {
     "trivia": [
       {
         "text": "He thinks Oya’s storms are awesome",
+        "details": []
+      },
+      {
+        "text": "He says Oya won the rap battle against Ishum",
         "details": []
       },
       {
@@ -3740,6 +4000,10 @@ const BIOS = {
         "details": []
       },
       {
+        "text": "He won’t let Abuk borrow his pacifier",
+        "details": []
+      },
+      {
         "text": "He is named after the first man in Dinka mythology",
         "details": []
       }
@@ -3764,6 +4028,10 @@ const BIOS = {
         "details": []
       },
       {
+        "text": "She reluctantly admits to being a bigger troublemaker than Garang",
+        "details": []
+      },
+      {
         "text": "She is named after the first woman in Dinka mythology, a goddess of women and gardens",
         "details": []
       }
@@ -3780,6 +4048,14 @@ const BIOS = {
     "trivia": [
       {
         "text": "Sobek is nicer to him than to Dogoda, saying he’s too innocent, even though he’s an adult",
+        "details": []
+      },
+      {
+        "text": "He says Sobek is actually chill when nobody else is watching",
+        "details": []
+      },
+      {
+        "text": "He can’t vouch for the way Sobek treats Dogoda",
         "details": []
       },
       {
@@ -3802,6 +4078,14 @@ const BIOS = {
         "details": []
       },
       {
+        "text": "She and Ushas talk about the news from the nearby systems",
+        "details": []
+      },
+      {
+        "text": "She thinks Sobek is a huge meanie, and feels bad for Dogoda",
+        "details": []
+      },
+      {
         "text": "She is named after the Hindu personification of the dawn, charioteer of the sun god Surya",
         "details": []
       }
@@ -3817,6 +4101,10 @@ const BIOS = {
     ],
     "aliases": "Ostara I",
     "trivia": [
+      {
+        "text": "She considers herself more grown-up than Crocus, being the larger one",
+        "details": []
+      },
       {
         "text": "She is named after a young hare, the animal tied to the spring festival of Ostara",
         "details": []
@@ -3834,6 +4122,10 @@ const BIOS = {
     "aliases": "Ostara II",
     "trivia": [
       {
+        "text": "She sometimes corrects Ostara too",
+        "details": []
+      },
+      {
         "text": "She is named after the crocus, one of the first flowers of spring",
         "details": []
       }
@@ -3850,6 +4142,10 @@ const BIOS = {
     "aliases": "Eostre I",
     "trivia": [
       {
+        "text": "She is afraid of what might be lurking under Eostre’s ocean, and would never swim in it",
+        "details": []
+      },
+      {
         "text": "She is named after the Norse goddess of the waves",
         "details": []
       }
@@ -3865,6 +4161,10 @@ const BIOS = {
     ],
     "aliases": "Eostre II",
     "trivia": [
+      {
+        "text": "He thinks the view of Eostre’s ocean is pretty nice",
+        "details": []
+      },
       {
         "text": "He is named after the sea god of Irish and Manx mythology",
         "details": []
@@ -3901,6 +4201,10 @@ const BIOS = {
         "details": []
       },
       {
+        "text": "She would start healing with whatever Maia recommends",
+        "details": []
+      },
+      {
         "text": "She is named after the region of Greece that myth remembers as an unspoiled pastoral paradise",
         "details": []
       }
@@ -3916,6 +4220,10 @@ const BIOS = {
     ],
     "aliases": "Strenua I",
     "trivia": [
+      {
+        "text": "He hasn’t seen Honos bench anything",
+        "details": []
+      },
       {
         "text": "He is named after the Roman personification of strength",
         "details": []
@@ -3933,6 +4241,10 @@ const BIOS = {
     "aliases": "Strenua III",
     "trivia": [
       {
+        "text": "He thinks Robur is the strongest of Strenua’s moons, and jokes that steroids are involved",
+        "details": []
+      },
+      {
         "text": "He is named after the Roman god of honour and military achievement",
         "details": []
       }
@@ -3949,6 +4261,10 @@ const BIOS = {
     "aliases": "Strenua VI",
     "trivia": [
       {
+        "text": "She has given up on dealing with some of her brothers",
+        "details": []
+      },
+      {
         "text": "She is named after the Roman personification of perseverance",
         "details": []
       }
@@ -3964,6 +4280,10 @@ const BIOS = {
     ],
     "aliases": "Mabon I",
     "trivia": [
+      {
+        "text": "She finds Mabon a pretty chill parent",
+        "details": []
+      },
       {
         "text": "She is named after the Welsh mother goddess",
         "details": []
@@ -4004,6 +4324,10 @@ const BIOS = {
         "details": []
       },
       {
+        "text": "She bought Berchta’s bow at the cosmetics shop as a birthday present",
+        "details": []
+      },
+      {
         "text": "She is named after Frau Holle, a winter and snow figure in Germanic folklore",
         "details": []
       }
@@ -4026,6 +4350,10 @@ const BIOS = {
         "details": []
       },
       {
+        "text": "She has some memory of being a protoplanet, which she thinks was pushed into the belt by Aestuan and demolished shortly after",
+        "details": []
+      },
+      {
         "text": "She is named after the Latin word for a lump or mass",
         "details": []
       }
@@ -4039,6 +4367,18 @@ const BIOS = {
       "Massa (Parent)"
     ],
     "trivia": [
+      {
+        "text": "He used to tease Massa with magnets, but has grown out of it",
+        "details": []
+      },
+      {
+        "text": "He finds Massa’s fear of magnets annoying at times",
+        "details": []
+      },
+      {
+        "text": "The silliest question he has been asked is how he has a face",
+        "details": []
+      },
       {
         "text": "He is named after the faceless being of primordial chaos in Chinese myth",
         "details": []
@@ -4062,6 +4402,14 @@ const BIOS = {
       {
         "text": "Her name is a pun on \"ember\"",
         "details": []
+      },
+      {
+        "text": "Being molten sometimes gives her the most painful migraines",
+        "details": []
+      },
+      {
+        "text": "She plans to just keep living her life once she has cooled down",
+        "details": []
       }
     ]
   },
@@ -4076,6 +4424,14 @@ const BIOS = {
       },
       {
         "text": "His name is \"murder\" spelled backwards",
+        "details": []
+      },
+      {
+        "text": "He has been a hitman for 300 years",
+        "details": []
+      },
+      {
+        "text": "He is nice to some people, and insists he is no introverted sociopath",
         "details": []
       }
     ]
@@ -4095,6 +4451,14 @@ const BIOS = {
         ]
       },
       {
+        "text": "She claims to be the fastest thing in the universe, and that nobody could beat her in a race",
+        "details": []
+      },
+      {
+        "text": "To her, spinning makes everything look like a sped-up sunset video",
+        "details": []
+      },
+      {
         "text": "She is named after the Italian racing car",
         "details": []
       }
@@ -4111,6 +4475,10 @@ const BIOS = {
       },
       {
         "text": "His name is a pun on coal and the jazz saxophonist John Coltrane",
+        "details": []
+      },
+      {
+        "text": "He doesn’t play any instrument, and says Ocasta’s moons are the band of the system",
         "details": []
       }
     ]
@@ -4142,6 +4510,10 @@ const BIOS = {
       {
         "text": "Her name is a pun on \"glint\"",
         "details": []
+      },
+      {
+        "text": "She finds Bunzi’s probes annoying",
+        "details": []
       }
     ]
   },
@@ -4159,6 +4531,10 @@ const BIOS = {
       },
       {
         "text": "Her moons mostly behave, but they once threw a bunch of meteors at her and were grounded for months",
+        "details": []
+      },
+      {
+        "text": "She finds keeping her moons behaved the hardest part of raising them",
         "details": []
       },
       {
@@ -4187,6 +4563,14 @@ const BIOS = {
       {
         "text": "His name is a pun on \"steam\"",
         "details": []
+      },
+      {
+        "text": "Throwing the meteors was his idea, on a day he was mad at Pudicitia",
+        "details": []
+      },
+      {
+        "text": "He is too scared of Koyo to ask Bunzi about his name",
+        "details": []
       }
     ]
   },
@@ -4208,6 +4592,10 @@ const BIOS = {
         "details": []
       },
       {
+        "text": "On his fishing trip he slipped past Koyo, but Bunzi noticed him and screamed",
+        "details": []
+      },
+      {
         "text": "He is named after the Japanese god of fishermen and good luck",
         "details": []
       }
@@ -4224,6 +4612,10 @@ const BIOS = {
       },
       {
         "text": "She isn’t royalty, but she wouldn’t mind being treated like it",
+        "details": []
+      },
+      {
+        "text": "She thinks the royalty joke gets old quickly",
         "details": []
       },
       {

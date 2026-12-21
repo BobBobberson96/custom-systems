@@ -857,7 +857,7 @@ const DIALOGUES = [
       { speaker: "Sethlans", text: "Yeah, Ullr, it’s not funny anymore.", pose: "sethlans-3" },
       { speaker: "Ullr", text: "Man sybau bro u got negative aura fr fr", pose: "ullr-8" },
       { speaker: "Titan", text: "That was so frickin’ cringe.", pose: "titan-1" },
-      { speaker: "Iapetus", text: "Exactly, we don’t need this Gen-z crap.", pose: "iapetus-1" },
+      { speaker: "Iapetus", text: "Exactly, we don’t need this Gen Alpha crap.", pose: "iapetus-1" },
       { speaker: "Ullr", text: "Oh really? Want me to say more?", pose: "ullr-3" },
       { speaker: "Rhea", text: "Please don’t", pose: "rhea-1" },
       { speaker: "Ullr", text: "SKIBIDI RIZZLER OHIO GYATT FANU-", pose: "ullr-12", box: "angry" },

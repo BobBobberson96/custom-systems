@@ -544,8 +544,8 @@ const ART = [
     "name": "Aulanerk",
     "full": "images/art/individual-object-drawings/aulanerk.png",
     "thumb": "images/art/individual-object-drawings/thumbs/aulanerk.png",
-    "w": 495,
-    "h": 659
+    "w": 752,
+    "h": 656
    },
    {
     "name": "Aurvandill",
@@ -2080,6 +2080,54 @@ const ART = [
     "thumb": "images/art/moon-drawings/thumbs/holle.png",
     "w": 997,
     "h": 935
+   }
+  ]
+ },
+ {
+  "folder": "Old Character Designs",
+  "depth": 0,
+  "items": [
+   {
+    "name": "AlaOldDesign",
+    "full": "images/art/old-character-designs/alaolddesign.png",
+    "thumb": "images/art/old-character-designs/thumbs/alaolddesign.png",
+    "w": 562,
+    "h": 704
+   },
+   {
+    "name": "AnahitaOldDesign",
+    "full": "images/art/old-character-designs/anahitaolddesign.png",
+    "thumb": "images/art/old-character-designs/thumbs/anahitaolddesign.png",
+    "w": 649,
+    "h": 810
+   },
+   {
+    "name": "AulanerkOldDesign",
+    "full": "images/art/old-character-designs/aulanerkolddesign.png",
+    "thumb": "images/art/old-character-designs/thumbs/aulanerkolddesign.png",
+    "w": 918,
+    "h": 887
+   },
+   {
+    "name": "CheimonOldDesign",
+    "full": "images/art/old-character-designs/cheimonolddesign.png",
+    "thumb": "images/art/old-character-designs/thumbs/cheimonolddesign.png",
+    "w": 1366,
+    "h": 1460
+   },
+   {
+    "name": "KaluluOldDesign",
+    "full": "images/art/old-character-designs/kaluluolddesign.png",
+    "thumb": "images/art/old-character-designs/thumbs/kaluluolddesign.png",
+    "w": 499,
+    "h": 415
+   },
+   {
+    "name": "OizysOldDesign",
+    "full": "images/art/old-character-designs/oizysolddesign.png",
+    "thumb": "images/art/old-character-designs/thumbs/oizysolddesign.png",
+    "w": 2016,
+    "h": 1686
    }
   ]
  },

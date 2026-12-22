@@ -1757,7 +1757,7 @@ const BIOS = {
   "lisa": {
     "pronunciation": "LEE-sah (Fon)",
     "gender": "Female (she/her)",
-    "personality": "Chill, Friendly. Relaxed and casual in how she talks, she puts up with the little ones hanging around her all day, but has no patience at all for her rival moon.",
+    "personality": "Chill, Friendly. Relaxed and casual in how she talks, she puts up with the little ones whenever they come around to bother her, but has no patience at all for her rival moon.",
     "microphone": "None",
     "relationships": [
       "Mawu (Parent)",
@@ -1766,7 +1766,7 @@ const BIOS = {
     "aliases": "Mawu I",
     "trivia": [
       {
-        "text": "She’s usually pestered by the proto-dwarves",
+        "text": "She gets pestered by the proto-dwarves from time to time, though thankfully not too often",
         "details": []
       },
       {
@@ -1775,10 +1775,6 @@ const BIOS = {
       },
       {
         "text": "The proto-dwarves like to toss her around, and she wishes Malina and Tyr would teach them not to",
-        "details": []
-      },
-      {
-        "text": "The proto-dwarves don’t bother her too often",
         "details": []
       },
       {

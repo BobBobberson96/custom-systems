@@ -28,7 +28,8 @@ const SPECIAL_NOTES = [
    "sibling-rivalry",
    "altercation",
    "filicide"
-  ]
+  ],
+  "image": "images/notes/hurt.png"
  },
  {
   "id": "solar",

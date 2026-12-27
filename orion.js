@@ -13,7 +13,7 @@ const DEG = Math.PI / 180;
 const NEBULA = { name: "Orion Nebula", ra: 5.5837, dec: -5.319, dist: 398.5, radiusPc: 6 };
 
 // label: which way the name sits from the dot, per view ([1, 0] = to the right).
-// real: a real star.  core: only named in the close-up of the nebula's heart.
+// real: a real star or nebula.  core: only named in the close-up of the nebula's heart.
 // far: the views it falls outside of (shown as an arrow at the map's edge).
 // skip: the views it is left out of altogether (to keep the edge arrows apart).
 const PLACES = [
@@ -25,7 +25,7 @@ const PLACES = [
   {
     id: "danu", name: "Danu-Aine", ra: 5.5593, dec: -2.8985, dist: 374.352, color: "#ffa64d",
     what: "Two orange giant sisters with five planets each. The closest system to Aurvandill.",
-    label: { sky: [-1, -1], side: [-1, -1] },
+    label: { sky: [1, -1], side: [-1, -1] },
   },
   {
     id: "agneya", name: "Agneya-Uru", ra: 5.5859, dec: -3.564, dist: 385.0, color: "#ffb86b",
@@ -51,7 +51,7 @@ const PLACES = [
   // ---- real stars (catalogue positions; distances are approximate) ----
   {
     id: "trapezium", name: "Trapezium Cluster", ra: 5.5879, dec: -5.39, dist: 398.5, real: true, core: true,
-    what: "A real cluster of young, very hot stars at the heart of the Orion Nebula. Their light is what makes the nebula glow.",
+    what: "A real cluster of young, very hot stars at the heart of the Orion Nebula. Their light is what makes the nebula glow, and most of it comes from one star, Theta1 Orionis C, the brightest of the four that give the cluster its name.",
     label: { sky: [1, 0], side: [1, 0] },
   },
   {
@@ -72,7 +72,7 @@ const PLACES = [
   {
     id: "alnitak", name: "Alnitak", ra: 5.6793, dec: -1.943, dist: 387, real: true,
     what: "A real star: the eastern end of Orion's Belt.",
-    label: { sky: [0, -1], side: [0, -1] },
+    label: { sky: [0, 1], side: [0, -1] },
   },
   {
     id: "rigel", name: "Rigel", ra: 5.2423, dec: -8.2017, dist: 264, real: true, far: ["sky", "side"],
@@ -82,7 +82,7 @@ const PLACES = [
   {
     id: "sigma", name: "Sigma Orionis", ra: 5.6458, dec: -2.6001, dist: 387, real: true,
     what: "A real system of at least five stars just below Orion's Belt. Its light is what makes the gas behind the Horsehead Nebula glow.",
-    label: { sky: [-1, 0], side: [1, 0] },
+    label: { sky: [0, 1], side: [1, 0] },
   },
   {
     id: "iota", name: "Iota Orionis", ra: 5.5906, dec: -5.9099, dist: 412, real: true,
@@ -114,9 +114,55 @@ const PLACES = [
     what: "A real star: the blue supergiant at Orion's knee, opposite Rigel.",
     label: { sky: [0, -1], side: [0, -1] },
   },
+  {
+    id: "bn", name: "BN Object", ra: 5.5873, dec: -5.373, dist: 398.7, real: true, core: true,
+    what: "The real Becklin-Neugebauer Object: a massive newborn star hidden in the dust just behind the Trapezium, seen only in infrared light. It is racing away from the cluster after being flung out of it a few thousand years ago.",
+    label: { sky: [-1, 0], side: [1, 0] },
+  },
+  {
+    id: "m43", name: "M43", ra: 5.592, dec: -5.2674, dist: 398.5, real: true, core: true,
+    what: "A real nebula, also called De Mairan's Nebula: the small round patch on the Orion Nebula's northern edge, split from it by a lane of dark dust. One hot star, NU Orionis, lights it.",
+    label: { sky: [1, 0], side: [1, 0] },
+  },
+  {
+    id: "runningman", name: "Running Man Nebula", ra: 5.5878, dec: -4.78, dist: 400, real: true, skip: ["sky"],
+    what: "A real nebula just north of the Orion Nebula, named for the dark shape of a running figure in its blue glow. From Earth it sits right around 42 Orionis, the star said to light it.",
+    label: { sky: [1, 0], side: [1, 0] },
+  },
+  {
+    id: "v380", name: "V380 Orionis", ra: 5.6071, dec: -6.716, dist: 380, real: true,
+    what: "A real young system of at least three stars south of the Orion Nebula. It lights the little nebula NGC 1999, famous for the keyhole-shaped hole in its middle, which is truly empty space and not a dark cloud.",
+    label: { sky: [0, 1], side: [1, 0] },
+  },
+  {
+    id: "horsehead", name: "Horsehead Nebula", ra: 5.6814, dec: -2.47, dist: 400, real: true,
+    what: "A real dark nebula: a cloud of dust shaped like a horse's head, standing out against the red glow of gas lit by Sigma Orionis.",
+    label: { sky: [-1, 0], side: [1, 0] },
+  },
+  {
+    id: "flame", name: "Flame Nebula", ra: 5.6983, dec: -1.85, dist: 414, real: true,
+    what: "A real nebula right beside Alnitak, glowing like a flame with dark lanes of dust across it. A cluster of newborn stars hides inside.",
+    label: { sky: [-1, 0], side: [0, -1] },
+  },
+  {
+    id: "m78", name: "M78", ra: 5.7796, dec: 0.014, dist: 415, real: true,
+    what: "A real nebula north-east of Orion's Belt: the brightest reflection nebula in the sky, a cloud of dust shining blue with the light of the young stars inside it.",
+    label: { sky: [0, 1], side: [-1, 0] },
+  },
+  {
+    id: "meissa", name: "Meissa", ra: 5.5856, dec: 9.934, dist: 337, real: true, far: ["sky", "side"],
+    what: "A real star, also called Lambda Orionis: the hot blue giant that marks Orion's head.",
+    label: { sky: [0, -1], side: [0, -1] },
+  },
+  {
+    // dist 0 puts it at Earth; its ra and dec only steer its edge arrow clear of 42 Orionis's
+    id: "sun", name: "The Sun", ra: 5.585, dec: 8.9, dist: 0, real: true, far: ["side"], skip: ["sky"],
+    what: "Our own star, far off the map to the left: every view From Earth is the view from here. The Solar System characters Cheimon meets in Part 4 live around it.",
+    label: { sky: [0, -1], side: [0, -1] },
+  },
 ];
 const BY_ID = Object.fromEntries(PLACES.map((p) => [p.id, p]));
-const CORE = ["anjea", "trapezium", "theta2"]; // what the close-up shows
+const CORE = ["anjea", "trapezium", "theta2", "bn", "m43"]; // what the close-up shows
 const BELT = ["mintaka", "alnilam", "alnitak"];
 const SWORD = ["ori42", "trapezium", "iota"];
 
@@ -175,7 +221,7 @@ const isSkipped = (p, view) => (p.skip || []).includes(view);
 // Places outside the frame are pinned to its edge, in their direction.
 function layout(view) {
   const at = VIEWS[view].at;
-  const framed = PLACES.filter((p) => !isFar(p, view));
+  const framed = PLACES.filter((p) => !isFar(p, view) && !isSkipped(p, view));
   const [nx, ny] = at(NEBULA), r = NEBULA.radiusPc;
   const xs = [...framed.map((p) => at(p)[0]), nx - r, nx + r], ys = [...framed.map((p) => at(p)[1]), ny - r, ny + r];
   const minX = Math.min(...xs), maxX = Math.max(...xs), minY = Math.min(...ys), maxY = Math.max(...ys);
@@ -437,7 +483,7 @@ function renderLegs() {
 }
 
 const key = el("p", "orion-key");
-key.append(el("span", "key-system", "●"), " my systems   ", el("span", "key-real", "✦"), " real stars   Click one to read about it.");
+key.append(el("span", "key-system", "●"), " my systems   ", el("span", "key-real", "✦"), " real stars and nebulae   Click one to read about it.");
 
 const heart = el("figure", "orion-heart");
 heart.append(closeup, el("figcaption", null, "The heart of the nebula, enlarged"));

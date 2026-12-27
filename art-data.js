@@ -185,6 +185,13 @@ const ART = [
     "h": 269
    },
    {
+    "name": "Cassini",
+    "full": "images/art/fnf-song-drawings/cassini.png",
+    "thumb": "images/art/fnf-song-drawings/thumbs/cassini.png",
+    "w": 3158,
+    "h": 1397
+   },
+   {
     "name": "Celestial-Alignment",
     "full": "images/art/fnf-song-drawings/celestial-alignment.png",
     "thumb": "images/art/fnf-song-drawings/thumbs/celestial-alignment.png",
@@ -311,6 +318,13 @@ const ART = [
     "h": 611
    },
    {
+    "name": "Galilean",
+    "full": "images/art/fnf-song-drawings/galilean.png",
+    "thumb": "images/art/fnf-song-drawings/thumbs/galilean.png",
+    "w": 3984,
+    "h": 1374
+   },
+   {
     "name": "Hotwired",
     "full": "images/art/fnf-song-drawings/hotwired.png",
     "thumb": "images/art/fnf-song-drawings/thumbs/hotwired.png",
@@ -358,6 +372,13 @@ const ART = [
     "thumb": "images/art/fnf-song-drawings/thumbs/null.png",
     "w": 1776,
     "h": 1007
+   },
+   {
+    "name": "Obliquity",
+    "full": "images/art/fnf-song-drawings/obliquity.png",
+    "thumb": "images/art/fnf-song-drawings/thumbs/obliquity.png",
+    "w": 2808,
+    "h": 891
    },
    {
     "name": "Origin",
@@ -430,6 +451,13 @@ const ART = [
     "h": 561
    },
    {
+    "name": "Satellites",
+    "full": "images/art/fnf-song-drawings/satellites.png",
+    "thumb": "images/art/fnf-song-drawings/thumbs/satellites.png",
+    "w": 1972,
+    "h": 790
+   },
+   {
     "name": "Shinobi",
     "full": "images/art/fnf-song-drawings/shinobi.png",
     "thumb": "images/art/fnf-song-drawings/thumbs/shinobi.png",
@@ -442,6 +470,13 @@ const ART = [
     "thumb": "images/art/fnf-song-drawings/thumbs/sibling-rivalry.png",
     "w": 3794,
     "h": 1892
+   },
+   {
+    "name": "Stalemate",
+    "full": "images/art/fnf-song-drawings/stalemate.png",
+    "thumb": "images/art/fnf-song-drawings/thumbs/stalemate.png",
+    "w": 2069,
+    "h": 781
    },
    {
     "name": "Summer-Solstice",
@@ -2185,6 +2220,27 @@ const ART = [
     "h": 1962
    },
    {
+    "name": "InannaMissandDeath",
+    "full": "images/art/other-misc-drawings/inannamissanddeath.png",
+    "thumb": "images/art/other-misc-drawings/thumbs/inannamissanddeath.png",
+    "w": 1268,
+    "h": 611
+   },
+   {
+    "name": "LonoMissandDeath",
+    "full": "images/art/other-misc-drawings/lonomissanddeath.png",
+    "thumb": "images/art/other-misc-drawings/thumbs/lonomissanddeath.png",
+    "w": 1268,
+    "h": 611
+   },
+   {
+    "name": "MahakalaMissandDeath",
+    "full": "images/art/other-misc-drawings/mahakalamissanddeath.png",
+    "thumb": "images/art/other-misc-drawings/thumbs/mahakalamissanddeath.png",
+    "w": 1268,
+    "h": 611
+   },
+   {
     "name": "MawuDeath",
     "full": "images/art/other-misc-drawings/mawudeath.png",
     "thumb": "images/art/other-misc-drawings/thumbs/mawudeath.png",
@@ -2197,6 +2253,41 @@ const ART = [
     "thumb": "images/art/other-misc-drawings/thumbs/oyadeath.png",
     "w": 1565,
     "h": 1814
+   },
+   {
+    "name": "SethlansMissandDeath",
+    "full": "images/art/other-misc-drawings/sethlansmissanddeath.png",
+    "thumb": "images/art/other-misc-drawings/thumbs/sethlansmissanddeath.png",
+    "w": 1087,
+    "h": 519
+   },
+   {
+    "name": "ShuMissandDeath",
+    "full": "images/art/other-misc-drawings/shumissanddeath.png",
+    "thumb": "images/art/other-misc-drawings/thumbs/shumissanddeath.png",
+    "w": 1087,
+    "h": 519
+   },
+   {
+    "name": "SkadiMissandDeath",
+    "full": "images/art/other-misc-drawings/skadimissanddeath.png",
+    "thumb": "images/art/other-misc-drawings/thumbs/skadimissanddeath.png",
+    "w": 1087,
+    "h": 519
+   },
+   {
+    "name": "TaweretMissandDeath",
+    "full": "images/art/other-misc-drawings/taweretmissanddeath.png",
+    "thumb": "images/art/other-misc-drawings/thumbs/taweretmissanddeath.png",
+    "w": 976,
+    "h": 496
+   },
+   {
+    "name": "TotecMissandDeath",
+    "full": "images/art/other-misc-drawings/totecmissanddeath.png",
+    "thumb": "images/art/other-misc-drawings/thumbs/totecmissanddeath.png",
+    "w": 976,
+    "h": 442
    },
    {
     "name": "UllrDeath",
@@ -2218,6 +2309,13 @@ const ART = [
     "thumb": "images/art/other-misc-drawings/thumbs/ushasdeath.png",
     "w": 449,
     "h": 625
+   },
+   {
+    "name": "XiuhtotontliMissandDeath",
+    "full": "images/art/other-misc-drawings/xiuhtotontlimissanddeath.png",
+    "thumb": "images/art/other-misc-drawings/thumbs/xiuhtotontlimissanddeath.png",
+    "w": 976,
+    "h": 442
    }
   ]
  }

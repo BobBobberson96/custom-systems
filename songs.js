@@ -92,6 +92,11 @@ const SONG_MUSIC = {
   "inst": "sounds/songs/lunacy-inst.ogg",
   "seconds": 183.7
  },
+ "stalemate": {
+  "src": "sounds/songs/stalemate.ogg",
+  "inst": "sounds/songs/stalemate-inst.ogg",
+  "seconds": 188.8
+ },
  "fracture": {
   "src": "sounds/songs/fracture.ogg",
   "inst": "sounds/songs/fracture-inst.ogg",
@@ -181,6 +186,26 @@ const SONG_MUSIC = {
   "src": "sounds/songs/futures.ogg",
   "inst": "sounds/songs/futures-inst.ogg",
   "seconds": 182.2
+ },
+ "satellites": {
+  "src": "sounds/songs/satellites.ogg",
+  "inst": "sounds/songs/satellites-inst.ogg",
+  "seconds": 177.5
+ },
+ "obliquity": {
+  "src": "sounds/songs/obliquity.ogg",
+  "inst": "sounds/songs/obliquity-inst.ogg",
+  "seconds": 195.0
+ },
+ "galilean": {
+  "src": "sounds/songs/galilean.ogg",
+  "inst": "sounds/songs/galilean-inst.ogg",
+  "seconds": 185.9
+ },
+ "cassini": {
+  "src": "sounds/songs/cassini.ogg",
+  "inst": "sounds/songs/cassini-inst.ogg",
+  "seconds": 179.6
  },
  "destinies": {
   "src": "sounds/songs/destinies.ogg",

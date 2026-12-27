@@ -487,6 +487,16 @@ const DIALOGUES = [
     ],
   },
   {
+    id: "stalemate",
+    name: "Stalemate",
+    part: "Part 2",
+    matchup: "Tudi Shen vs. Sethlans",
+    freeplay: true,
+    lines: [
+
+    ],
+  },
+  {
     id: "fracture",
     name: "Fracture",
     part: "Part 3",
@@ -971,6 +981,46 @@ const DIALOGUES = [
     name: "Futures",
     part: "Part 4",
     matchup: "Akna, Taweret, Aulanerk & Dosojin vs. Cheimon",
+    freeplay: true,
+    lines: [
+
+    ],
+  },
+  {
+    id: "satellites",
+    name: "Satellites",
+    part: "Part 4",
+    matchup: "Luna vs. Ullr",
+    freeplay: true,
+    lines: [
+
+    ],
+  },
+  {
+    id: "obliquity",
+    name: "Obliquity",
+    part: "Part 4",
+    matchup: "Triton, Titania, Oberon, Umbriel, Ariel & Miranda vs. Inanna, Totec, Mahakala & Xiuhtotontli",
+    freeplay: true,
+    lines: [
+
+    ],
+  },
+  {
+    id: "galilean",
+    name: "Galilean",
+    part: "Part 4",
+    matchup: "Ganymede, Io, Europa & Callisto vs. Shu, Skadi, Lono & Taweret",
+    freeplay: true,
+    lines: [
+
+    ],
+  },
+  {
+    id: "cassini",
+    name: "Cassini",
+    part: "Part 4",
+    matchup: "Titan, Rhea, Iapetus, Tethys & Dione vs. Sethlans",
     freeplay: true,
     lines: [
 

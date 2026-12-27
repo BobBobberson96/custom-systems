@@ -133,7 +133,8 @@ const MOD_ART = {
      "id": "p2-04-freeplay",
      "name": "Freeplay",
      "songs": [
-      "lunacy"
+      "lunacy",
+      "stalemate"
      ],
      "freeplay": true
     }
@@ -231,7 +232,11 @@ const MOD_ART = {
      "id": "p4-04-freeplay",
      "name": "Freeplay",
      "songs": [
-      "futures"
+      "futures",
+      "satellites",
+      "obliquity",
+      "galilean",
+      "cassini"
      ],
      "freeplay": true
     }
@@ -334,6 +339,7 @@ const MOD_ART = {
   "trajectory": "images/mod/stages/trajectory.jpg",
   "null": "images/mod/stages/null.jpg",
   "lunacy": "images/mod/stages/lunacy.jpg",
+  "stalemate": "images/mod/stages/stalemate.jpg",
   "fracture": "images/mod/stages/fracture.jpg",
   "drift": "images/mod/stages/drift.jpg",
   "formation": "images/mod/stages/formation.jpg",
@@ -352,6 +358,10 @@ const MOD_ART = {
   "origin": "images/mod/stages/origin.jpg",
   "usurp": "images/mod/stages/usurp.jpg",
   "futures": "images/mod/stages/futures.jpg",
+  "satellites": "images/mod/stages/satellites.jpg",
+  "obliquity": "images/mod/stages/obliquity.jpg",
+  "galilean": "images/mod/stages/galilean.jpg",
+  "cassini": "images/mod/stages/cassini.jpg",
   "destinies": "images/mod/stages/destinies.jpg",
   "cyclonic": "images/mod/stages/cyclonic.jpg",
   "binaries": "images/mod/stages/binaries.jpg",

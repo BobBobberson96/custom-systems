@@ -753,6 +753,11 @@ const ANIMATIONS = [
   "id": "ariel",
   "name": "Ariel",
   "poses": {
+   "idle": "images/animations/ariel/idle.webp",
+   "left": "images/animations/ariel/left.webp",
+   "down": "images/animations/ariel/down.webp",
+   "up": "images/animations/ariel/up.webp",
+   "right": "images/animations/ariel/right.webp",
    "background": "images/animations/ariel/background.webp"
   }
  },
@@ -784,6 +789,11 @@ const ANIMATIONS = [
   "id": "callisto",
   "name": "Callisto",
   "poses": {
+   "idle": "images/animations/callisto/idle.webp",
+   "left": "images/animations/callisto/left.webp",
+   "down": "images/animations/callisto/down.webp",
+   "up": "images/animations/callisto/up.webp",
+   "right": "images/animations/callisto/right.webp",
    "background": "images/animations/callisto/background.webp"
   }
  },
@@ -791,6 +801,11 @@ const ANIMATIONS = [
   "id": "dione",
   "name": "Dione",
   "poses": {
+   "idle": "images/animations/dione/idle.webp",
+   "left": "images/animations/dione/left.webp",
+   "down": "images/animations/dione/down.webp",
+   "up": "images/animations/dione/up.webp",
+   "right": "images/animations/dione/right.webp",
    "background": "images/animations/dione/background.webp"
   }
  },
@@ -821,6 +836,11 @@ const ANIMATIONS = [
   "id": "europa",
   "name": "Europa",
   "poses": {
+   "idle": "images/animations/europa/idle.webp",
+   "left": "images/animations/europa/left.webp",
+   "down": "images/animations/europa/down.webp",
+   "up": "images/animations/europa/up.webp",
+   "right": "images/animations/europa/right.webp",
    "background": "images/animations/europa/background.webp"
   }
  },
@@ -828,6 +848,11 @@ const ANIMATIONS = [
   "id": "ganymede",
   "name": "Ganymede",
   "poses": {
+   "idle": "images/animations/ganymede/idle.webp",
+   "left": "images/animations/ganymede/left.webp",
+   "down": "images/animations/ganymede/down.webp",
+   "up": "images/animations/ganymede/up.webp",
+   "right": "images/animations/ganymede/right.webp",
    "background": "images/animations/ganymede/background.webp"
   }
  },
@@ -835,6 +860,11 @@ const ANIMATIONS = [
   "id": "iapetus",
   "name": "Iapetus",
   "poses": {
+   "idle": "images/animations/iapetus/idle.webp",
+   "left": "images/animations/iapetus/left.webp",
+   "down": "images/animations/iapetus/down.webp",
+   "up": "images/animations/iapetus/up.webp",
+   "right": "images/animations/iapetus/right.webp",
    "background": "images/animations/iapetus/background.webp"
   }
  },
@@ -842,6 +872,11 @@ const ANIMATIONS = [
   "id": "io",
   "name": "Io",
   "poses": {
+   "idle": "images/animations/io/idle.webp",
+   "left": "images/animations/io/left.webp",
+   "down": "images/animations/io/down.webp",
+   "up": "images/animations/io/up.webp",
+   "right": "images/animations/io/right.webp",
    "background": "images/animations/io/background.webp"
   }
  },
@@ -917,6 +952,11 @@ const ANIMATIONS = [
   "id": "miranda",
   "name": "Miranda",
   "poses": {
+   "idle": "images/animations/miranda/idle.webp",
+   "left": "images/animations/miranda/left.webp",
+   "down": "images/animations/miranda/down.webp",
+   "up": "images/animations/miranda/up.webp",
+   "right": "images/animations/miranda/right.webp",
    "background": "images/animations/miranda/background.webp"
   }
  },
@@ -947,6 +987,11 @@ const ANIMATIONS = [
   "id": "oberon",
   "name": "Oberon",
   "poses": {
+   "idle": "images/animations/oberon/idle.webp",
+   "left": "images/animations/oberon/left.webp",
+   "down": "images/animations/oberon/down.webp",
+   "up": "images/animations/oberon/up.webp",
+   "right": "images/animations/oberon/right.webp",
    "background": "images/animations/oberon/background.webp"
   }
  },
@@ -978,6 +1023,11 @@ const ANIMATIONS = [
   "id": "rhea",
   "name": "Rhea",
   "poses": {
+   "idle": "images/animations/rhea/idle.webp",
+   "left": "images/animations/rhea/left.webp",
+   "down": "images/animations/rhea/down.webp",
+   "up": "images/animations/rhea/up.webp",
+   "right": "images/animations/rhea/right.webp",
    "background": "images/animations/rhea/background.webp"
   }
  },
@@ -1019,6 +1069,11 @@ const ANIMATIONS = [
   "id": "tethys",
   "name": "Tethys",
   "poses": {
+   "idle": "images/animations/tethys/idle.webp",
+   "left": "images/animations/tethys/left.webp",
+   "down": "images/animations/tethys/down.webp",
+   "up": "images/animations/tethys/up.webp",
+   "right": "images/animations/tethys/right.webp",
    "background": "images/animations/tethys/background.webp"
   }
  },
@@ -1026,6 +1081,11 @@ const ANIMATIONS = [
   "id": "titan",
   "name": "Titan",
   "poses": {
+   "idle": "images/animations/titan/idle.webp",
+   "left": "images/animations/titan/left.webp",
+   "down": "images/animations/titan/down.webp",
+   "up": "images/animations/titan/up.webp",
+   "right": "images/animations/titan/right.webp",
    "background": "images/animations/titan/background.webp"
   }
  },
@@ -1033,6 +1093,11 @@ const ANIMATIONS = [
   "id": "titania",
   "name": "Titania",
   "poses": {
+   "idle": "images/animations/titania/idle.webp",
+   "left": "images/animations/titania/left.webp",
+   "down": "images/animations/titania/down.webp",
+   "up": "images/animations/titania/up.webp",
+   "right": "images/animations/titania/right.webp",
    "background": "images/animations/titania/background.webp"
   }
  },
@@ -1040,6 +1105,11 @@ const ANIMATIONS = [
   "id": "triton",
   "name": "Triton",
   "poses": {
+   "idle": "images/animations/triton/idle.webp",
+   "left": "images/animations/triton/left.webp",
+   "down": "images/animations/triton/down.webp",
+   "up": "images/animations/triton/up.webp",
+   "right": "images/animations/triton/right.webp",
    "background": "images/animations/triton/background.webp"
   }
  },
@@ -1059,6 +1129,11 @@ const ANIMATIONS = [
   "id": "umbriel",
   "name": "Umbriel",
   "poses": {
+   "idle": "images/animations/umbriel/idle.webp",
+   "left": "images/animations/umbriel/left.webp",
+   "down": "images/animations/umbriel/down.webp",
+   "up": "images/animations/umbriel/up.webp",
+   "right": "images/animations/umbriel/right.webp",
    "background": "images/animations/umbriel/background.webp"
   }
  },

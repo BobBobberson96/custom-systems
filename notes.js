@@ -145,6 +145,18 @@ const SPECIAL_NOTES = [
   "image": "images/notes/instakill.png"
  },
  {
+  "id": "flashbang",
+  "name": "Flashbang Note",
+  "kind": "note",
+  "rule": "Must hit",
+  "what": "Like the flash note of Aureole in Pluto's Reprisal Part 4, but turned around: this one has to be hit. Missing one sets it off: the whole screen goes white and takes six seconds to fade back, with a bang and ringing ears. They only come while the opponent is singing, never during your own lines.",
+  "songs": [
+   "radiance",
+   "origin"
+  ],
+  "image": "images/notes/flashbang.png"
+ },
+ {
   "id": "storm",
   "name": "Storm Prompt",
   "kind": "prompt",

@@ -64,6 +64,7 @@ function renderList() {
   });
   content.replaceChildren(featured(), ...sections);
   if (typeof SPECIAL_NOTES !== "undefined") content.append(specialNotes());
+  if (typeof MOD_UI !== "undefined") content.append(modLook());
 }
 
 // ---------- Special notes (notes.js, tools/import_notes.py) ----------
@@ -103,6 +104,31 @@ function specialNotes() {
       body.append(songs);
     }
     card.append(art, body);
+    list.append(card);
+  }
+  section.append(list);
+  return section;
+}
+
+// ---------- Look and sound (ui.js, tools/import_ui.py) ----------
+// The mod's own interface, sounds and singer-coloured notes, under the special notes.
+function modLook() {
+  const section = el("section", "part notes-summary");
+  section.id = "look-and-sound";
+  section.append(el("h2", "part-title", "Look and sound"));
+  const list = el("div", "note-list");
+  for (const u of MOD_UI) {
+    const card = el("article", "note-card ui-card");
+    const body = el("div", "note-body");
+    body.append(el("h3", "note-name", u.name), el("p", "note-what", u.what));
+    card.append(body);
+    if (u.image) {
+      const img = el("img", "ui-art");
+      img.src = u.image;
+      img.alt = "";
+      img.loading = "lazy";
+      card.append(img);
+    }
     list.append(card);
   }
   section.append(list);

@@ -20,7 +20,8 @@ const ASTEROIDS = {
       "Surface gravity": "0.121 m/s²",
       "Albedo": "0.25",
       "Rotation period": "23.6 hours",
-      "Composition": "85% iron, 15% silicate"
+      "Composition": "85% iron, 15% silicate",
+      "Aliases": "6 Massa"
     },
     "description": "Massa is a metal asteroid in the inner belt, the bare iron core of a shattered protoplanet. Named after the Latin word for a lump or mass. Drawn for Beltbreaker."
   },
@@ -43,7 +44,8 @@ const ASTEROIDS = {
       "Surface gravity": "0.0103 m/s²",
       "Albedo": "0.15",
       "Rotation period": "14.2 hours",
-      "Composition": "90% silicate, 10% iron"
+      "Composition": "90% silicate, 10% iron",
+      "Aliases": "Massa I"
     },
     "description": "Hundun is Massa's only moon. Named after the faceless being of primordial chaos in Chinese myth. Drawn for Beltbreaker."
   },
@@ -66,7 +68,8 @@ const ASTEROIDS = {
       "Surface gravity": "0.00071 m/s²",
       "Albedo": "0.15",
       "Rotation period": "20.1 hours",
-      "Composition": "90% silicate, 10% iron"
+      "Composition": "90% silicate, 10% iron",
+      "Aliases": "1404 Embera"
     },
     "description": "Embera is a small inner belt asteroid, hit by another rock not long ago and still molten from the impact. Its name is a pun on \"ember\". Drawn for Beltbreaker."
   },
@@ -89,7 +92,8 @@ const ASTEROIDS = {
       "Surface gravity": "0.00136 m/s²",
       "Albedo": "0.1",
       "Rotation period": "27.1 hours",
-      "Composition": "90% silicate, 10% iron"
+      "Composition": "90% silicate, 10% iron",
+      "Aliases": "133 Redrum"
     },
     "description": "Redrum is a small inner belt asteroid stained blood-red. Its name is \"murder\" spelled backwards. Drawn for Beltbreaker."
   },
@@ -112,7 +116,8 @@ const ASTEROIDS = {
       "Surface gravity": "0.000777 m/s²",
       "Albedo": "0.15",
       "Rotation period": "90 seconds",
-      "Composition": "90% silicate, 10% iron"
+      "Composition": "90% silicate, 10% iron",
+      "Aliases": "1036 Ferrari"
     },
     "description": "Ferrari is the fastest spinner in the system: it turns once every 90 seconds. Named after the Italian racing car. Drawn for Beltbreaker."
   },
@@ -135,7 +140,8 @@ const ASTEROIDS = {
       "Surface gravity": "0.000699 m/s²",
       "Albedo": "0.015",
       "Rotation period": "12.8 hours",
-      "Composition": "90% silicate, 10% iron"
+      "Composition": "90% silicate, 10% iron",
+      "Aliases": "1468 Coaltrane"
     },
     "description": "Coaltrane is the darkest asteroid in the system, a tiny inner belt asteroid as black as coal. Its name is a pun on coal and the jazz saxophonist John Coltrane. Drawn for Beltbreaker."
   },
@@ -158,7 +164,8 @@ const ASTEROIDS = {
       "Surface gravity": "0.0201 m/s²",
       "Albedo": "0.5",
       "Rotation period": "13.3 hours",
-      "Composition": "55% ice, 45% silicate"
+      "Composition": "55% ice, 45% silicate",
+      "Aliases": "62 Luminara"
     },
     "description": "Luminara is a ringed asteroid in the outer belt, one of the biggest of the ones drawn. Its name is a pun on \"luminous\". Drawn for Drift."
   },
@@ -181,7 +188,8 @@ const ASTEROIDS = {
       "Surface gravity": "0.0076 m/s²",
       "Albedo": "0.95",
       "Rotation period": "16.3 hours",
-      "Composition": "55% ice, 45% silicate"
+      "Composition": "55% ice, 45% silicate",
+      "Aliases": "278 Glinta"
     },
     "description": "Glinta is covered in fresh ice like a mirror, the brightest object in the outer belt. Her name is a pun on \"glint\". Drawn for Drift."
   },
@@ -204,7 +212,8 @@ const ASTEROIDS = {
       "Surface gravity": "0.0368 m/s²",
       "Albedo": "0.5",
       "Rotation period": "20.4 hours",
-      "Composition": "55% ice, 45% silicate"
+      "Composition": "55% ice, 45% silicate",
+      "Aliases": "35 Pudicitia"
     },
     "description": "Pudicitia is a triple asteroid in the outer belt: two small moons, Steamium and Ebisu, circle her. Named after the Roman goddess of modesty. Drawn for Drift."
   },
@@ -226,7 +235,8 @@ const ASTEROIDS = {
       "Surface gravity": "0.00255 m/s²",
       "Albedo": "0.5",
       "Rotation period": "22.5 hours",
-      "Composition": "55% ice, 45% silicate"
+      "Composition": "55% ice, 45% silicate",
+      "Aliases": "Pudicitia I"
     },
     "description": "Steamium is one of Pudicitia's two moons. His name is a pun on \"steam\". Drawn for Drift."
   },
@@ -248,7 +258,8 @@ const ASTEROIDS = {
       "Surface gravity": "0.0021 m/s²",
       "Albedo": "0.5",
       "Rotation period": "3.78 days",
-      "Composition": "55% ice, 45% silicate"
+      "Composition": "55% ice, 45% silicate",
+      "Aliases": "Pudicitia II"
     },
     "description": "Ebisu is one of Pudicitia's two moons. Named after the Japanese god of fishermen and good luck. Drawn for Drift."
   },
@@ -270,7 +281,8 @@ const ASTEROIDS = {
       "Surface gravity": "0.00969 m/s²",
       "Albedo": "0.5",
       "Rotation period": "14.4 hours",
-      "Composition": "55% ice, 45% silicate"
+      "Composition": "55% ice, 45% silicate",
+      "Aliases": "225 Xiwangmu"
     },
     "description": "Xiwangmu is a ringed asteroid in the outer belt. Named after the Queen Mother of the West, a Chinese goddess. Drawn for Drift."
   }

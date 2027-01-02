@@ -11,7 +11,7 @@ const BIOS = {
       "All the Planets (Children)",
       "Ixtlilton (Captured planet)"
     ],
-    "aliases": "Aurvy",
+    "aliases": "Aurvy, HD 360117",
     "trivia": [
       {
         "text": "He holds a grudge against Aestuan for killing / ejecting multiple proto-planets",
@@ -46,7 +46,7 @@ const BIOS = {
       "Aurvandill (Parent)",
       "Murugan, Bunzi, Tudigong, Akna, Ocasta, Patecatl, Cheimon (Siblings)"
     ],
-    "aliases": "Aurvandill B",
+    "aliases": "Aurvandill B, HD 360117 b",
     "trivia": [
       {
         "text": "She was originally a purple gas planet",
@@ -121,7 +121,7 @@ const BIOS = {
       "Aestuan, Bunzi, Tudigong, Akna, Ocasta, Patecatl, Cheimon (Siblings)",
       "Aurvandill (Parent)"
     ],
-    "aliases": "Aurvandill C",
+    "aliases": "Aurvandill C, HD 360117 c",
     "trivia": [
       {
         "text": "He despises Aestuan as she caused the formation of his crater and axial tilt",
@@ -221,7 +221,7 @@ const BIOS = {
       "Earth (Enemy)",
       "Hacker (Enemy)"
     ],
-    "aliases": "Aurvandill D",
+    "aliases": "Aurvandill D, HD 360117 d",
     "trivia": [
       {
         "text": "She’s a tech wiz, she constructed the mechanical eyepatch after she lost an eye",
@@ -328,7 +328,7 @@ const BIOS = {
       "Aestuan, Murugan, Bunzi, Akna, Ocasta, Patecatl, Cheimon (Siblings)",
       "Venus & Mars (Enemies)"
     ],
-    "aliases": "Aurvandill E, Tudi (By Ullr & Cheimon)",
+    "aliases": "Aurvandill E, HD 360117 e, Tudi (By Ullr & Cheimon)",
     "trivia": [
       {
         "text": "He’s the smallest planet in the system, with even Akna being ever so slightly larger",
@@ -389,7 +389,7 @@ const BIOS = {
       "Aestuan, Murugan, Bunzi, Tudigong, Ocasta, Patecatl, Cheimon (Siblings)",
       "Aurvandill (Parent)"
     ],
-    "aliases": "Aurvandill F",
+    "aliases": "Aurvandill F, HD 360117 f",
     "trivia": [
       {
         "text": "She was formed from a recent collision between two unstable binaries, usually referred to as “Akh” and “Knah”",
@@ -528,7 +528,7 @@ const BIOS = {
     "relationships": [
       "Ala, Athos, Asase Yaa, Nomhoyi (Friends)"
     ],
-    "aliases": "7 Geb",
+    "aliases": "4 Geb",
     "trivia": [
       {
         "text": "His rings and inclined orbit was caused by an ancient collision with an asteroid similar in size to Asase Yaa",
@@ -556,7 +556,7 @@ const BIOS = {
     "relationships": [
       "Ala, Athos, Nomhoyi, Geb (Friends)"
     ],
-    "aliases": "10 Asase Yaa, Afua",
+    "aliases": "5 Asase Yaa, Afua",
     "trivia": [
       {
         "text": "She blackmailed Nomhoyi to play blackjack with the others because… why not",
@@ -587,7 +587,7 @@ const BIOS = {
       "Aurvandill (Parent)",
       "Jupiter (Enemy)"
     ],
-    "aliases": "Aurvandill G",
+    "aliases": "Aurvandill G, HD 360117 g",
     "trivia": [
       {
         "text": "He is overly protective of his moons, even more after Taweret formed",
@@ -1053,7 +1053,7 @@ const BIOS = {
       "Mahakala, Tezcatlipoca, Xiuhtotontli, Gula, Panacea, Meditrina (Indirect Moons, Children)",
       "Kala (Indirect Submoon)"
     ],
-    "aliases": "Aurvandill Ha, Lovebird (By Cheimon)",
+    "aliases": "Aurvandill Ha, HD 360117 ha, Lovebird (By Cheimon)",
     "trivia": [
       {
         "text": "Her and Ixtlilton are engaged",
@@ -1099,7 +1099,7 @@ const BIOS = {
       "Kala (Submoon)",
       "Cuaxolotl, Mayahuel, Totec, Itzamna, Inanna, Supay, Ixchel, Xochiquetzal (Indirect Moons, children)"
     ],
-    "aliases": "Aurvandill Hb, Ix (By Multiple)",
+    "aliases": "Aurvandill Hb, HD 360117 hb, Ix (By Multiple)",
     "trivia": [
       {
         "text": "He and Patecatl are engaged",
@@ -1410,7 +1410,7 @@ const BIOS = {
     "relationships": [
       "Hippolyta (Fellow Centaur)"
     ],
-    "aliases": "1937 Hylonome, Hylo (By Hippolyta)",
+    "aliases": "125 Hylonome, Hylo (By Hippolyta)",
     "trivia": [
       {
         "text": "She and Hippolyta don’t open their eyes",
@@ -1451,7 +1451,7 @@ const BIOS = {
     "relationships": [
       "Hylonome (Fellow Centaur)"
     ],
-    "aliases": "1928 Hippolyta",
+    "aliases": "54 Hippolyta",
     "trivia": [
       {
         "text": "She and Hylonome don’t open their eyes",
@@ -1493,7 +1493,7 @@ const BIOS = {
     "relationships": [
       "Hylonome & Hippolyta (Friends)"
     ],
-    "aliases": "1634 Hastur",
+    "aliases": "7 Hastur",
     "trivia": [
       {
         "text": "His atmosphere has traces of mustard gas, making it the most toxic object in the system",
@@ -1529,7 +1529,7 @@ const BIOS = {
       "Aestuan, Murugan, Bunzi, Akna, Tudigong, Ocasta, Patecatl (Siblings)",
       "Hrimthurs, Boreas, Morozko, Yukionna, Chione, Pinga, Marzanna, Tuonetar (Moons, Children)"
     ],
-    "aliases": "Aurvandill I, Gas Dwarf (By Multiple), Chei (By Multiple), Chei Chei (By Aestuan)",
+    "aliases": "Aurvandill I, HD 360117 i, Gas Dwarf (By Multiple), Chei (By Multiple), Chei Chei (By Aestuan)",
     "trivia": [
       {
         "text": "She and Aestuan are great friends, despite their contrasting temperatures",
@@ -1610,7 +1610,7 @@ const BIOS = {
     "relationships": [
       "Mawu, Ala, Tyr, Dosojin, Aulanerk, Malina, Ankou, Hastur (Fellow Dwarves)"
     ],
-    "aliases": "8563 Anahita",
+    "aliases": "9 Anahita",
     "trivia": [
       {
         "text": "She’s easily manipulated by cute things",
@@ -1653,7 +1653,7 @@ const BIOS = {
       "Mawu, Anahita, Ala, Tyr, Dosojin, Ankou, Hastur (Fellow Dwarves)",
       "Cheimon (Sort of Enemy)"
     ],
-    "aliases": "5842 Malina",
+    "aliases": "18 Malina",
     "trivia": [
       {
         "text": "She used to be a separate dwarf before she captured Aulanerk shortly after he formed",
@@ -1690,7 +1690,7 @@ const BIOS = {
       "Malina (Binary Partner, Sister)",
       "Mawu, Anahita, Ala, Tyr, Dosojin, Ankou, Hastur (Fellow Dwarves)"
     ],
-    "aliases": "5843 Aulanerk, Aningaat",
+    "aliases": "19 Aulanerk, Aningaat",
     "trivia": [
       {
         "text": "He is pretty reckless and mischievous, often fleeing from Malina’s sight",
@@ -1734,7 +1734,7 @@ const BIOS = {
       "Lisa (Moon, Daughter)",
       "Ankou, Donn (Rivals)"
     ],
-    "aliases": "3857 Mawu",
+    "aliases": "20 Mawu",
     "trivia": [
       {
         "text": "She’s sometimes pretty bossy, being the largest of the dwarves",
@@ -1791,7 +1791,7 @@ const BIOS = {
     "relationships": [
       "Ala, Anahita, Tyr, Mawu, Aulanerk, Malina, Ankou (Fellow Dwarves)"
     ],
-    "aliases": "14827 Dosojin",
+    "aliases": "348 Dosojin",
     "trivia": [
       {
         "text": "He’s the youngest object in the system, at a few thousand years old",
@@ -1828,7 +1828,7 @@ const BIOS = {
       "Mawu, Ala, Anahita, Malina, Aulanerk, Dosojin, Ankou (Fellow Dwarves)",
       "Tyr I (Moon, Son)"
     ],
-    "aliases": "7957 Tyr",
+    "aliases": "61 Tyr",
     "trivia": [
       {
         "text": "He’s the closest to Dosojin, so he decided to volunteer to take care of Dosojin",
@@ -1892,7 +1892,7 @@ const BIOS = {
       "Mawu, Lisa (Rivals)",
       "Donn (Moon, Son)"
     ],
-    "aliases": "28394 Ankou",
+    "aliases": "3473 Ankou",
     "trivia": [
       {
         "text": "He used to hang out with the dwarves, but when Dosojin and Aulanerk formed, he was seen as a bad influence and was promptly exiled",
@@ -2008,7 +2008,7 @@ const BIOS = {
       "Aurvandill (Binary Partner)",
       "Oizys (Adoptive Daughter)"
     ],
-    "aliases": "None, Really",
+    "aliases": "PSR J0533-0300",
     "trivia": [
       {
         "text": "His supernova formed Aurvandill",
@@ -2049,7 +2049,7 @@ const BIOS = {
       "Gilean (Star)",
       "Hemera (Former moon, Friend)"
     ],
-    "aliases": "Gilean B",
+    "aliases": "Gilean B, PSR J0533-0300 b",
     "trivia": [
       {
         "text": "She is constantly depressed, missing when she used to orbit Aurvandill before being ejected by Aestuan",
@@ -2134,7 +2134,7 @@ const BIOS = {
       "Uru (Binary Partner)",
       "Ora, Fatia, Bardha (Children)"
     ],
-    "aliases": "None, really",
+    "aliases": "2MASS J05350924-0333504 A",
     "trivia": [
       {
         "text": "Despite being extroverted, she still gets timid from stars larger than her",
@@ -2165,7 +2165,7 @@ const BIOS = {
       "Ora, Fatia (Siblings)",
       "Bolla, Drangue, Dielli, Zana, Hena (Moons, Children)"
     ],
-    "aliases": "Agneya B",
+    "aliases": "Agneya B, 2MASS J05350924-0333504 A b",
     "trivia": [
       {
         "text": "She almost was killed by Perun, making her extremely scared of going even close to Uru",
@@ -2191,7 +2191,7 @@ const BIOS = {
       "Bardha, Ora (Fellow Planets)",
       "Urd, Ker (Moons, Children)"
     ],
-    "aliases": "Agneya C",
+    "aliases": "Agneya C, 2MASS J05350924-0333504 A c",
     "trivia": [
       {
         "text": "She used to love singing, but after being threatened by Perun, she stopped",
@@ -2216,7 +2216,7 @@ const BIOS = {
       "Agneya (Star)",
       "Bardha, Fatia (Fellow Planets)"
     ],
-    "aliases": "Agneya D",
+    "aliases": "Agneya D, 2MASS J05350924-0333504 A d",
     "trivia": [
       {
         "text": "She’s always wanted a moon",
@@ -2237,7 +2237,7 @@ const BIOS = {
       "Agneya (Binary Partner)",
       "Perun (Son)"
     ],
-    "aliases": "None",
+    "aliases": "2MASS J05350924-0333504 B",
     "trivia": [
       {
         "text": "He got matching microphones for him and Agneya, but since Agneya never ended up using it, he just ended up using both of them",
@@ -2272,7 +2272,7 @@ const BIOS = {
       "Uru (Parent)",
       "Volos (Moon, Son)"
     ],
-    "aliases": "Uru B",
+    "aliases": "Uru B, 2MASS J05350924-0333504 B b",
     "trivia": [
       {
         "text": "He despises Fatia’s singing, and once threatened her to stop singing",
@@ -2310,7 +2310,7 @@ const BIOS = {
     "relationships": [
       "Ishum, Oya (Children)"
     ],
-    "aliases": "None",
+    "aliases": "HR 9118",
     "trivia": [
       {
         "text": "She is the largest character in the mod",
@@ -2339,7 +2339,7 @@ const BIOS = {
       "Marici (Parent)",
       "Oya (Sister)"
     ],
-    "aliases": "Marici B",
+    "aliases": "Marici B, HR 9118 b",
     "trivia": [
       {
         "text": "He was mistook for a protoplanet because of his molten surface",
@@ -2379,7 +2379,7 @@ const BIOS = {
       "Ishum (Brother)",
       "Shango (Moon, Son)"
     ],
-    "aliases": "Marici C",
+    "aliases": "Marici C, HR 9118 c",
     "trivia": [
       {
         "text": "She talks robotically, it is unknown why",
@@ -2407,7 +2407,7 @@ const BIOS = {
     "relationships": [
       "Asherah, Gede, Rauni, Deng (Children)"
     ],
-    "aliases": "None",
+    "aliases": "HBC 771",
     "trivia": [
       {
         "text": "Her system is relatively young, with every object being hot and in a proto-stage",
@@ -2441,7 +2441,7 @@ const BIOS = {
       "Gede, Rauni, Deng (Siblings)",
       "Anat (Moon, Daughter)"
     ],
-    "aliases": "Anjea B",
+    "aliases": "Anjea B, HBC 771 b",
     "trivia": [
       {
         "text": "She personally knows Akna, but they almost never see each other",
@@ -2475,7 +2475,7 @@ const BIOS = {
       "Anjea (Parent)",
       "Asherah, Rauni, Deng (Siblings)"
     ],
-    "aliases": "Anjea C",
+    "aliases": "Anjea C, HBC 771 c",
     "trivia": [
       {
         "text": "He’s easily startled, especially by planets larger than him",
@@ -2500,7 +2500,7 @@ const BIOS = {
       "Anjea (Parent)",
       "Asherah, Gede, Deng (Siblings)"
     ],
-    "aliases": "Anjea D",
+    "aliases": "Anjea D, HBC 771 d",
     "trivia": [
       {
         "text": "She doesn’t understand personal space",
@@ -2531,7 +2531,7 @@ const BIOS = {
       "Asherah, Gede, Rauni (Fellow Planets)",
       "Garang, Abuk (Moons, Children)"
     ],
-    "aliases": "Anjea E",
+    "aliases": "Anjea E, HBC 771 e",
     "trivia": [
       {
         "text": "He deeply cares for the younger protoplanets in his system",
@@ -2564,7 +2564,7 @@ const BIOS = {
     "relationships": [
       "Radha, Dogoda (Objects orbiting him)"
     ],
-    "aliases": "None",
+    "aliases": "4U 0533-06",
     "trivia": [
       {
         "text": "He is an intermediate mass black hole",
@@ -2605,7 +2605,7 @@ const BIOS = {
       "Sobek (Planet, Son)",
       "Ursitoare (Planet, Son)"
     ],
-    "aliases": "None",
+    "aliases": "WD 0533-060",
     "trivia": [
       {
         "text": "She’s not good at standing up for herself, hence her being controlled by Sobek",
@@ -2641,7 +2641,7 @@ const BIOS = {
       "Ursitoare (Fellow Planet, Brother)",
       "Khonsu (Moon, Son)"
     ],
-    "aliases": "Dogoda B",
+    "aliases": "Dogoda B, WD 0533-060 b",
     "trivia": [
       {
         "text": "He’s extremely mean to Dogoda, taking advantage over her inability to defend herself",
@@ -2673,7 +2673,7 @@ const BIOS = {
       "Ushas (Planet)",
       "Ursitoare (Sometimes orbits her, not related)"
     ],
-    "aliases": "None",
+    "aliases": "WISE J0535-0559",
     "trivia": [
       {
         "text": "She has a short temper",
@@ -2703,7 +2703,7 @@ const BIOS = {
       "Ursitoare (Sometimes orbits Radha too, not related)",
       "Aruna (Moon, Daughter)"
     ],
-    "aliases": "Radha B",
+    "aliases": "Radha B, WISE J0535-0559 b",
     "trivia": [
       {
         "text": "She can get very annoying at times",
@@ -2743,7 +2743,7 @@ const BIOS = {
       "Sobek (Fellow Planet, Brother)",
       "Ushas (Planet of Radha, not related)"
     ],
-    "aliases": "None",
+    "aliases": "WD 0533-060 c",
     "trivia": [
       {
         "text": "He is Dogoda’s child, and isn’t related to Radha or Ushas",
@@ -2783,7 +2783,7 @@ const BIOS = {
       "Ostara, Eostre, Maia, Februa, Strenua (Planets, children)",
       "Elpis, Mabon, Lamashtu, Phosop, Berchta (Nieces and Nephews)"
     ],
-    "aliases": "None",
+    "aliases": "HIP 121190 A",
     "trivia": [
       {
         "text": "She loves to organize family get-togethers with her sister often",
@@ -2820,7 +2820,7 @@ const BIOS = {
       "Elpis, Mabon, Lamashtu, Phosop, Berchta (Cousins)",
       "Leveret, Crocus (Moons, Children)"
     ],
-    "aliases": "None",
+    "aliases": "HIP 121190 A b",
     "trivia": [
       {
         "text": "She is based off the month of March",
@@ -2853,7 +2853,7 @@ const BIOS = {
       "Elpis, Mabon, Lamashtu, Phosop, Berchta (Cousins)",
       "Kolga, Manannan, Nehalennia (Moons, Children)"
     ],
-    "aliases": "None",
+    "aliases": "HIP 121190 A c",
     "trivia": [
       {
         "text": "She is based off the month of April",
@@ -2891,7 +2891,7 @@ const BIOS = {
       "Elpis, Mabon, Lamashtu, Phosop, Berchta (Cousins)",
       "Arcadia (Moon, Daughter)"
     ],
-    "aliases": "None",
+    "aliases": "HIP 121190 A d",
     "trivia": [
       {
         "text": "She is based off the month of May",
@@ -2928,7 +2928,7 @@ const BIOS = {
       "Ostara, Eostre, Maia, Strenua (Fellow planets, siblings)",
       "Elpis, Mabon, Lamashtu, Phosop, Berchta (Cousins)"
     ],
-    "aliases": "None",
+    "aliases": "HIP 121190 A e",
     "trivia": [
       {
         "text": "She is based off the month of February",
@@ -2960,7 +2960,7 @@ const BIOS = {
       "Elpis, Mabon, Lamashtu, Phosop, Berchta (Cousins)",
       "Robur, Honos, Perseverantia (Moons, Children)"
     ],
-    "aliases": "None",
+    "aliases": "HIP 121190 A f",
     "trivia": [
       {
         "text": "She is based off the month of January",
@@ -2995,7 +2995,7 @@ const BIOS = {
       "Elpis, Mabon, Lamashtu, Phosop, Berchta (Planets, children)",
       "Ostara, Eostre, Maia, Februa, Strenua (Nieces)"
     ],
-    "aliases": "None",
+    "aliases": "HIP 121190 B",
     "trivia": [
       {
         "text": "She is based off the month of July",
@@ -3026,7 +3026,7 @@ const BIOS = {
       "Mabon, Lamashtu, Phosop, Berchta (Fellow planets, siblings)",
       "Ostara, Eostre, Maia, Februa, Strenua (Cousins)"
     ],
-    "aliases": "None",
+    "aliases": "HIP 121190 B b",
     "trivia": [
       {
         "text": "She is based off the month of August",
@@ -3055,7 +3055,7 @@ const BIOS = {
       "Ostara, Eostre, Maia, Februa, Strenua (Cousins)",
       "Modron, Culhwch (Moons, Children)"
     ],
-    "aliases": "None",
+    "aliases": "HIP 121190 B c",
     "trivia": [
       {
         "text": "He is based off the month of September",
@@ -3088,7 +3088,7 @@ const BIOS = {
       "Ostara, Eostre, Maia, Februa, Strenua (Cousins)",
       "Hasis (Former moon, Son)"
     ],
-    "aliases": "Lama",
+    "aliases": "Lama, HIP 121190 B d",
     "trivia": [
       {
         "text": "She is based off the month of October",
@@ -3170,7 +3170,7 @@ const BIOS = {
       "Elpis, Mabon, Lamashtu, Berchta (Fellow planets, siblings)",
       "Ostara, Eostre, Maia, Februa, Strenua (Cousins)"
     ],
-    "aliases": "None",
+    "aliases": "HIP 121190 B e",
     "trivia": [
       {
         "text": "He is based off the month of November",
@@ -3207,7 +3207,7 @@ const BIOS = {
       "Ostara, Eostre, Maia, Februa, Strenua (Cousins)",
       "Holle (Moons, Children)"
     ],
-    "aliases": "None",
+    "aliases": "HIP 121190 B f",
     "trivia": [
       {
         "text": "She is based off the month of December",
